@@ -1,5 +1,142 @@
 [
   {
+    "message_id": "1a27bb363b5205df",
+    "date": "2026-12-15 13:54",
+    "from": "Sydney Miller <Zone.07Z@indoormedia.com>",
+    "subject": "Your Digital Boost Ad Proof from IndoorMedia, B & G Tire & Auto - J431565E",
+    "client_name": "B & G Tire & Auto",
+    "contact_name": "Ryan Gutenberger",
+    "client_email": "bandgtireandauto@gmail.com",
+    "location": "J431565E",
+    "zone": "",
+    "cycle": "",
+    "contract_number": "",
+    "store": "",
+    "ad_size": "",
+    "install_month": "",
+    "run_months": "",
+    "image_url": "",
+    "review_deadline": "",
+    "recipients": [
+      "richard.leibowitz@rtui.com",
+      "sd.dhill@gmail.com",
+      "megan.wink@indoormedia.com",
+      "bandgtireandauto@gmail.com",
+      "tyler.vansant@rtui.com"
+    ],
+    "reps": [
+      {
+        "email": "megan.wink@indoormedia.com",
+        "name": "Megan Wink"
+      },
+      {
+        "email": "tyler.vansant@rtui.com",
+        "name": "Tyler Van Sant"
+      }
+    ]
+  },
+  {
+    "message_id": "1a27a980e03c3746",
+    "date": "2026-12-15 08:44",
+    "from": "Zone 07Z - Sydney Miller <zone.07z@indoormedia.com>",
+    "subject": "Re: Ad Proof from IndoorMedia , Sushi Dash [07Z - A1 - J437533E]",
+    "client_name": "Sushi Dash",
+    "contact_name": "Good morning",
+    "client_email": "carmenlianchin@yahoo.com",
+    "location": "",
+    "zone": "07Z",
+    "cycle": "A1",
+    "contract_number": "J437533E",
+    "store": "> Tape Ad at Safeway 1523, 4515 SE Woodstock Blvd, Portland, OR",
+    "ad_size": "Single",
+    "install_month": "",
+    "run_months": "",
+    "image_url": "https://lh3.googleusercontent.com/d/1S3brspjeNwrW_2BqcKI7I5ifZHfIg1xY",
+    "review_deadline": "11/30/2026",
+    "recipients": [
+      "tyler.vansant@rtui.com",
+      "richard.leibowitz@rtui.com",
+      "kari.weller@indoormedia.com",
+      "carmenlianchin@yahoo.com"
+    ],
+    "reps": [
+      {
+        "email": "tyler.vansant@rtui.com",
+        "name": "Tyler Van Sant"
+      }
+    ]
+  },
+  {
+    "message_id": "1a27a4e84207663c",
+    "date": "2026-12-15 07:24",
+    "from": "Sydney Miller <Zone.07Z@indoormedia.com>",
+    "subject": "Ad Proof from IndoorMedia , The Farm Stand [07Z - A1 - J442492E]",
+    "client_name": "The Farm Stand",
+    "contact_name": "Bethany Stelzer",
+    "client_email": "betsstelzer@gmail.com",
+    "location": "",
+    "zone": "07Z",
+    "cycle": "A1",
+    "contract_number": "J442492E",
+    "store": "Tape Ad at Fred Meyer 0372, 1215 W 6Th St, The Dalles, OR",
+    "ad_size": "Single",
+    "install_month": "",
+    "run_months": "",
+    "image_url": "https://lh3.googleusercontent.com/d/1VkrgUZbsVfwR4ZYrLQwjIm5sNX4rLAWj",
+    "review_deadline": "12/18/2026",
+    "recipients": [
+      "tyler.vansant@rtui.com",
+      "betsstelzer@gmail.com",
+      "richard.leibowitz@rtui.com",
+      "megan.wink@indoormedia.com"
+    ],
+    "reps": [
+      {
+        "email": "tyler.vansant@rtui.com",
+        "name": "Tyler Van Sant"
+      },
+      {
+        "email": "megan.wink@indoormedia.com",
+        "name": "Megan Wink"
+      }
+    ]
+  },
+  {
+    "message_id": "1a27a4b1bdf6ec0a",
+    "date": "2026-12-15 07:20",
+    "from": "Zone 07Y - Sydney Miller <zone.07y@indoormedia.com>",
+    "subject": "Re: Ad Proof from IndoorMedia , Si Senor [07Y - A1 - J425353E]",
+    "client_name": "Si Senor",
+    "contact_name": "Good morning",
+    "client_email": "mysisenor@gmail.com",
+    "location": "",
+    "zone": "07Y",
+    "cycle": "A1",
+    "contract_number": "J425353E",
+    "store": ">> Tape Ad at Safeway 2631, 14555 SW Teal Blvd, Beaverton, OR",
+    "ad_size": "Double",
+    "install_month": "",
+    "run_months": "",
+    "image_url": "https://lh3.googleusercontent.com/d/12mJeNvXNhHt5fR-wbdEvyIj8-ejB-wR2",
+    "review_deadline": "11/30/2026",
+    "recipients": [
+      "tyler.vansant@rtui.com",
+      "richard.leibowitz@rtui.com",
+      "amy.dixon@indoormedia.com",
+      "mysisenor@gmail.com"
+    ],
+    "reps": [
+      {
+        "email": "tyler.vansant@rtui.com",
+        "name": "Tyler Van Sant"
+      },
+      {
+        "email": "amy.dixon@indoormedia.com",
+        "name": "Amy Dixon"
+      }
+    ]
+  },
+  {
     "message_id": "1a2766773b0fff40",
     "date": "2026-12-14 13:13",
     "from": "Sydney Miller <Zone.07Z@indoormedia.com>",
