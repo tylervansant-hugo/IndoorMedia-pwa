@@ -26,7 +26,7 @@
     search: '🔎 Search', quickactions: '⚡ Quick Actions', shortcuts: '⭐ Shortcuts',
     callin: '📞 Call-In Leads', activity: '📝 Last Activity', today: '📅 Today',
     revenue: '💰 Revenue', stats: '📊 Stats', goal: '🎯 Goal',
-    outreach: '🌡️ Outreach Meter',
+    outreach: '🌡 Outreach Meter',
   };
   function loadDashOrder() { dashOrder = getWidgetOrder(DASH_CARDS_DEFAULT); dashHidden = getHiddenWidgets(); }
   function isDashHidden(id) { return dashHidden.includes(id); }
@@ -1896,7 +1896,7 @@
             on:contextmenu|preventDefault
           >
             {#if quoteCopied}
-              <p class="quote-copied-toast">✅ Copied to clipboard!</p>
+              <p class="quote-copied-toast"><Icon name="check-circle" size={14} color="#2e7d32" /> Copied to clipboard!</p>
             {:else}
               <p class="quote-text">"{quote.text}"</p>
               <p class="quote-author">— {quote.author}</p>
@@ -2165,7 +2165,7 @@
             {/if}
             <button class="book-appt-btn" on:click={() => bookAppointment()}><Icon name="calendar" size={16} /> Book New Appointment</button>
             <div class="sync-bar">
-              <button class="sync-refresh-btn" on:click={refreshAppointments}>🔄 Sync Now</button>
+              <button class="sync-refresh-btn" on:click={refreshAppointments}><Icon name="refresh" size={14} /> Sync Now</button>
               {#if syncStatus}<span class="sync-status">{syncStatus}</span>{/if}
             </div>
           </div>
@@ -2196,13 +2196,13 @@
           {/if}
           <div class="week-revenue">This Week: <strong>${thisWeekRevenue.toLocaleString()}</strong> ({thisWeekContracts.length} deal{thisWeekContracts.length !== 1 ? 's' : ''})</div>
           {#if leaderboardPosition > 0}
-            <div class="leaderboard-badge">🏆 #{leaderboardPosition} of {leaderboardTotal} reps this month</div>
+            <div class="leaderboard-badge"><Icon name="trophy" size={13} /> #{leaderboardPosition} of {leaderboardTotal} reps this month</div>
           {/if}
         </button>
 
         {#if showRevenueDetail}
           <div class="drill-down">
-            <h4>📅 Weekly Breakdown</h4>
+            <h4><Icon name="calendar" size={16} /> Weekly Breakdown</h4>
             <div class="week-breakdown">
               {#each weeklyBreakdown as week}
                 <div class="week-row" class:current-week={week.isCurrent}>
@@ -2292,13 +2292,13 @@
         {/if}
         <div class="dashboard-grid">
           <button class="stat-card clickable" on:click={() => { showProspectDetail = !showProspectDetail; showStreakDetail = false; }}>
-            <div class="stat-icon">🎯</div>
+            <div class="stat-icon"><Icon name="target" size={22} /></div>
             <h3>Prospects</h3>
             <p class="stat-value">{prospectsThisWeek}</p>
             <p class="stat-label">This Week — tap for breakdown</p>
           </button>
           <button class="stat-card clickable" on:click={() => { showStreakDetail = !showStreakDetail; showProspectDetail = false; }}>
-            <div class="stat-icon">🔥</div>
+            <div class="stat-icon"><Icon name="fire" size={22} color="#e2561d" /></div>
             <h3>Streak</h3>
             <p class="stat-value">{streak}</p>
             <p class="stat-label">{streak === 1 ? 'Day' : 'Days'} Active</p>
@@ -2307,24 +2307,24 @@
 
         {#if showProspectDetail}
           <div class="drill-down">
-            <h4>🎯 Prospect Activity — This Week</h4>
+            <h4><Icon name="target" size={16} /> Prospect Activity — This Week</h4>
             <div class="prospect-breakdown-grid">
               <div class="breakdown-card">
                 <div class="breakdown-value">{prospectBreakdown.searches}</div>
-                <div class="breakdown-label">🔍 Searches</div>
+                <div class="breakdown-label"><Icon name="search" size={13} /> Searches</div>
               </div>
               <div class="breakdown-card">
                 <div class="breakdown-value">{prospectBreakdown.calls}</div>
-                <div class="breakdown-label">📞 Calls</div>
+                <div class="breakdown-label"><Icon name="phone" size={13} /> Calls</div>
               </div>
               <div class="breakdown-card">
                 <div class="breakdown-value">{prospectBreakdown.saved}</div>
-                <div class="breakdown-label">💾 Saved</div>
+                <div class="breakdown-label"><Icon name="save" size={13} /> Saved</div>
               </div>
             </div>
 
             {#if prospectBreakdown.callNames.length > 0}
-              <h5 style="margin: 16px 0 8px;">📞 Recent Calls</h5>
+              <h5 style="margin: 16px 0 8px;"><Icon name="phone" size={14} /> Recent Calls</h5>
               {#each prospectBreakdown.callNames as call}
                 <div class="breakdown-row">
                   <span>{call.name || 'Unknown'}</span>
@@ -2334,7 +2334,7 @@
             {/if}
 
             {#if prospectBreakdown.savedNames.length > 0}
-              <h5 style="margin: 16px 0 8px;">💾 Saved Prospects</h5>
+              <h5 style="margin: 16px 0 8px;"><Icon name="save" size={14} /> Saved Prospects</h5>
               {#each prospectBreakdown.savedNames as prospect}
                 <div class="breakdown-row">
                   <span>{prospect.name}</span>
@@ -2344,7 +2344,7 @@
             {/if}
 
             {#if prospectBreakdown.searchTerms.length > 0}
-              <h5 style="margin: 16px 0 8px;">🔍 Searches</h5>
+              <h5 style="margin: 16px 0 8px;"><Icon name="search" size={14} /> Searches</h5>
               {#each prospectBreakdown.searchTerms as search}
                 <div class="breakdown-row">
                   <span>{search.category || 'Search'}{search.store ? ` @ ${search.store}` : ''}</span>
@@ -2354,14 +2354,14 @@
             {/if}
 
             <button class="drill-goto-btn" on:click={() => { storesView = 'rates'; currentTab = 'stores'; }}>
-              🎯 Go to Prospects →
+              <Icon name="target" size={14} /> Go to Prospects →
             </button>
           </div>
         {/if}
 
         {#if showStreakDetail}
           <div class="drill-down">
-            <h4>🔥 Activity History (Last 14 Days)</h4>
+            <h4><Icon name="fire" size={16} color="#e2561d" /> Activity History (Last 14 Days)</h4>
             {#if streakDays.length === 0}
               <p class="drill-empty">No activity recorded yet. Search prospects or make calls to build your streak!</p>
             {:else}
@@ -2382,7 +2382,7 @@
         {#if summerPromoActive()}
         <button class="summer-sales-hero clickable" on:click={() => showSummerSalesDetail = !showSummerSalesDetail}>
           <div class="summer-sales-header">
-            <span class="summer-sales-icon">☀️🏆</span>
+            <span class="summer-sales-icon">☀🏆</span>
             <h3>Summer Sales Contest</h3>
             <span class="summer-sales-dates">May 27 – Sep 1</span>
           </div>
@@ -2402,7 +2402,7 @@
 
         {#if showSummerSalesDetail}
           <div class="drill-down summer-detail">
-            <h4>☀️ Summer Sales Details</h4>
+            <h4>☀ Summer Sales Details</h4>
             <p class="summer-rules">1 pt/deal • Paid in Full = +1 bonus pt • Renewal tape = 0 pts • Company lead = half total pts</p>
             {#each summerSalesData as entry, idx}
               <div class="summer-rep-section">
@@ -2431,7 +2431,7 @@
             <!-- Manager: Tag Company Leads -->
             {#if ($user?.name || '').toLowerCase().includes('tyler') || $user?.role === 'manager' || $user?.role === 'admin'}
               <div class="company-lead-tagger">
-                <h4>🏢 Tag Company Leads (half points)</h4>
+                <h4><Icon name="briefcase" size={16} /> Tag Company Leads (half points)</h4>
                 <p class="tagger-hint">Toggle contracts that were call-in/TM leads</p>
                 {#each summerSalesData as entry}
                   {#each entry.details as deal}
@@ -2467,7 +2467,7 @@
         <div class="goal-section">
           <div class="goal-card">
             <div class="goal-header-row">
-              <h3 class="goal-title">📋 Daily Goal</h3>
+              <h3 class="goal-title"><Icon name="clipboard" size={16} /> Daily Goal</h3>
               <div class="goal-count-inline">{dailyGoal.calls} / {dailyGoal.target || 20}</div>
             </div>
             <div class="goal-progress">
@@ -2476,9 +2476,9 @@
               </div>
             </div>
             {#if dailyGoal.calls >= (dailyGoal.target || 20)}
-              <p class="goal-achieved">🎉 Goal reached! Keep crushing it!</p>
+              <p class="goal-achieved"><Icon name="trophy" size={14} /> Goal reached! Keep crushing it!</p>
             {:else if dailyGoal.calls >= (dailyGoal.target || 20) * 0.5}
-              <p class="goal-halfway">💪 Halfway there! Keep pushing!</p>
+              <p class="goal-halfway"><Icon name="trending-up" size={14} /> Halfway there! Keep pushing!</p>
             {/if}
             <div class="goal-actions">
               <button class="goal-btn increment" on:click={incrementCalls}>+ Log Call / Walk-in</button>
@@ -2499,7 +2499,7 @@
     <div style:display={currentTab === 'stores' ? 'block' : 'none'}>
       <div class="stores-view-toggle">
         <button class="view-toggle-btn" class:active={storesView === 'rates' || storesView === 'prospects'} on:click={() => storesView = 'rates'}>🏪 Stores</button>
-        <button class="view-toggle-btn" class:active={storesView === 'map'} on:click={() => { storesView = 'map'; setTimeout(() => document.dispatchEvent(new CustomEvent('map-focus-store')), 200); }}>🗺️ Map</button>
+        <button class="view-toggle-btn" class:active={storesView === 'map'} on:click={() => { storesView = 'map'; setTimeout(() => document.dispatchEvent(new CustomEvent('map-focus-store')), 200); }}>🗺 Map</button>
       </div>
       {#if storesView === 'prospects'}
         <button class="prospect-back-btn" on:click={() => storesView = 'rates'}>← Back to Stores</button>
