@@ -67,6 +67,33 @@
     "creator": "tyler.vansant@indoormedia.com"
   },
   {
+    "event_id": "71i32e1gc4o3gbb469gj6b9kc8rmabb2copj6bb16osj8p1g6gpm8chp60",
+    "title": "Tenney Fred Meyer Featuring Three Creeks Veterinary Clinic \u2013 Urgent Care to Their Shoppers Michelle",
+    "start": "2026-12-16T16:30:00-08:00",
+    "end": "2026-12-16T17:30:00-08:00",
+    "location": "800 NE Tenney Rd Ste 101, Vancouver, WA 98685, USA",
+    "description": "Prospect: Three Creeks Veterinary Clinic \u2013 Urgent Care\nAddress: 800 NE Tenney Rd Ste 101, Vancouver, WA 98685, USA\nBusiness Phone: (360) 546-0055\nWebsite: https://www.thrivepetcare.com/locations/washington/vancouver/three-creeks-veterinary-clinic?utm_source=google&utm_medium=gmb\nOwner/Decision Maker: Michelle Mgr\nStore: Fred Meyer FME07Z-0460\nRep: Megan Wink",
+    "prospect_name": "Three Creeks Veterinary Clinic \u2013 Urgent Care",
+    "phone": "",
+    "address": "800 NE Tenney Rd Ste 101, Vancouver, WA 98685, USA",
+    "store": "Fred Meyer FME07Z-0460",
+    "rep": "Megan Wink",
+    "attendees": [
+      {
+        "email": "megan.wink@indoormedia.com",
+        "name": "",
+        "status": "accepted"
+      },
+      {
+        "email": "tyler.vansant@indoormedia.com",
+        "name": "",
+        "status": "needsAction"
+      }
+    ],
+    "is_prospect_visit": false,
+    "creator": "megan.wink@indoormedia.com"
+  },
+  {
     "event_id": "_70sk2g9p8p23ib9l6p1jgb9k8op30ba160qkab9n852j8ga660rj0ghj6k_20261217T020000Z",
     "title": "Basketball practice",
     "start": "2026-12-16T18:00:00-08:00",
@@ -1268,6 +1295,33 @@
     ],
     "is_prospect_visit": true,
     "creator": "tyler.vansant@indoormedia.com"
+  },
+  {
+    "event_id": "9ft1rov9i8jnk81qc6n0jt6g6c",
+    "title": "Goods Automotive- Will owner",
+    "start": "2026-12-21T12:00:00-08:00",
+    "end": "2026-12-21T13:00:00-08:00",
+    "location": "",
+    "description": "In person meeting",
+    "prospect_name": "",
+    "phone": "",
+    "address": "",
+    "store": "",
+    "rep": "Tyler VanSant",
+    "attendees": [
+      {
+        "email": "estevan.aguirre@indoormedia.com",
+        "name": "",
+        "status": "accepted"
+      },
+      {
+        "email": "tyler.vansant@indoormedia.com",
+        "name": "",
+        "status": "needsAction"
+      }
+    ],
+    "is_prospect_visit": false,
+    "creator": "estevan.aguirre@indoormedia.com"
   },
   {
     "event_id": "74rjcphl6csjeb9o65i68b9k64sj0bb164om4bb360sjgdpl6hi6cd9m60",
