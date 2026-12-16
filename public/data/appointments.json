@@ -1,21 +1,5 @@
 [
   {
-    "event_id": "_60qjichg8h336b9o84sjcb9k6kpjeb9p61346b9i6l2k6dhk74q46gq36o_20261216T020000Z",
-    "title": "Basketball practice",
-    "start": "2026-12-15T18:00:00-08:00",
-    "end": "2026-12-15T19:00:00-08:00",
-    "location": "",
-    "description": "",
-    "prospect_name": "",
-    "phone": "",
-    "address": "",
-    "store": "",
-    "rep": "Tyler VanSant",
-    "attendees": [],
-    "is_prospect_visit": false,
-    "creator": "tyler.vansant@indoormedia.com"
-  },
-  {
     "event_id": "_70sk2g9p8p23ib9l6p1jgb9k8op30ba160qkab9n852j8ga660rj0ghj6k_20261217T020000Z",
     "title": "Basketball practice",
     "start": "2026-12-16T18:00:00-08:00",
@@ -2701,6 +2685,28 @@
     "creator": "tyler.vansant@indoormedia.com"
   },
   {
+    "event_id": "1el0tn4dtlj1qnc9lm2lrcsvs4",
+    "title": "\ud83d\udce6 Install Q1: Bottom line book keeping at Smiths, Salt Lake City, Smiths-0133",
+    "start": "2026-12-28T11:00:00-08:00",
+    "end": "2026-12-28T11:45:00-08:00",
+    "location": "",
+    "description": "INSTALL QUARTER 1 (0 days in)\nContract: J430438E\nBusiness: Bottom line book keeping\nCustomer: Randy Hamilton\nRep: Cameron Gould\nStore: Smiths Smiths-0133, Salt Lake City\nEst. Start: 01/24/2027\nTerm: 1Q (3 months)\n\nInstall tape at Bottom line book keeping.",
+    "prospect_name": "",
+    "phone": "",
+    "address": "",
+    "store": "Smiths Smiths-0133, Salt Lake City",
+    "rep": "Cameron Gould",
+    "attendees": [
+      {
+        "email": "cameron.gould@indoormedia.com",
+        "name": "",
+        "status": "needsAction"
+      }
+    ],
+    "is_prospect_visit": true,
+    "creator": "tyler.vansant@indoormedia.com"
+  },
+  {
     "event_id": "_60qjichg8h336b9o84sjcb9k6kpjeb9p61346b9i6l2k6dhk74q46gq36o_20261230T020000Z",
     "title": "Basketball practice",
     "start": "2026-12-29T18:00:00-08:00",
@@ -3883,6 +3889,22 @@
     "title": "Basketball practice",
     "start": "2027-01-13T18:00:00-08:00",
     "end": "2027-01-13T19:00:00-08:00",
+    "location": "",
+    "description": "",
+    "prospect_name": "",
+    "phone": "",
+    "address": "",
+    "store": "",
+    "rep": "Tyler VanSant",
+    "attendees": [],
+    "is_prospect_visit": false,
+    "creator": "tyler.vansant@indoormedia.com"
+  },
+  {
+    "event_id": "_8d13ihhk8l336b9h74p38b9k8opk2ba27534ab9k71142cpl6kqjgh9j70_20270115T040000Z",
+    "title": "Take out garbage - STOP what I\u2019m doing or I will forget",
+    "start": "2027-01-14T20:00:00-08:00",
+    "end": "2027-01-14T21:00:00-08:00",
     "location": "",
     "description": "",
     "prospect_name": "",
