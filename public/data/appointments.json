@@ -2548,6 +2548,28 @@
     "creator": "tyler.vansant@indoormedia.com"
   },
   {
+    "event_id": "nc4c7lnhuvduc4f650rd8amu88",
+    "title": "\ud83d\udce6 Install Q1: Papa Murphy's at Safeway, Lincoln City, Safeway-0415",
+    "start": "2026-12-25T11:00:00-08:00",
+    "end": "2026-12-25T11:45:00-08:00",
+    "location": "",
+    "description": "INSTALL QUARTER 1 (0 days in)\nContract: J443161E\nBusiness: Papa Murphy's\nCustomer: Jerry Kenney\nRep: Megan Wink\nStore: Safeway Safeway-0415, Lincoln City\nEst. Start: 01/17/2027\nTerm: 4Q (12 months)\n\nInstall tape at Papa Murphy's.",
+    "prospect_name": "",
+    "phone": "",
+    "address": "",
+    "store": "Safeway Safeway-0415, Lincoln City",
+    "rep": "Megan Wink",
+    "attendees": [
+      {
+        "email": "megan.wink@indoormedia.com",
+        "name": "",
+        "status": "needsAction"
+      }
+    ],
+    "is_prospect_visit": true,
+    "creator": "tyler.vansant@indoormedia.com"
+  },
+  {
     "event_id": "umjme24saubufg6gk329303d58",
     "title": "\ud83d\udce6 Install Q3: ChouChou Tea at Smiths, Ogden, Smiths-0030",
     "start": "2026-12-25T11:00:00-08:00",
