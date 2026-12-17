@@ -1,5 +1,107 @@
 [
   {
+    "message_id": "1a284b62ac8203fc",
+    "date": "2026-12-17 07:54",
+    "from": "Sydney Miller <Zone.07Z@indoormedia.com>",
+    "subject": "Ad Proof from IndoorMedia , Resilience Learning Center [07Z - A1 - J442681E]",
+    "client_name": "Resilience Learning Center",
+    "contact_name": "Denise Charlien",
+    "client_email": "resiliencelearningcenter@gmail.com",
+    "location": "",
+    "zone": "07Z",
+    "cycle": "A1",
+    "contract_number": "J442681E",
+    "store": "Tape Ad at Safeway 1645, 10223 Gravelly Lake Dr SW, Lakewood, WA",
+    "ad_size": "Single",
+    "install_month": "",
+    "run_months": "",
+    "image_url": "https://lh3.googleusercontent.com/d/1dHdafbyS88LnEK3zKOp9JJIQMjYhvTMD",
+    "review_deadline": "12/17/2026",
+    "recipients": [
+      "estevan.aguirre@indoormedia.com",
+      "richard.leibowitz@rtui.com",
+      "tyler.vansant@rtui.com",
+      "resiliencelearningcenter@gmail.com"
+    ],
+    "reps": [
+      {
+        "email": "tyler.vansant@rtui.com",
+        "name": "Tyler Van Sant"
+      }
+    ]
+  },
+  {
+    "message_id": "1a284922dfc00c3d",
+    "date": "2026-12-17 07:15",
+    "from": "Sydney Miller <Zone.07Y@indoormedia.com>",
+    "subject": "Ad Proof from IndoorMedia , Papa Murphy's [07Y - A1 - J443161E]",
+    "client_name": "Papa Murphy's",
+    "contact_name": "Jerry Kenney",
+    "client_email": "pizzapride.jk@gmail.com",
+    "location": "",
+    "zone": "07Y",
+    "cycle": "A1",
+    "contract_number": "J443161E",
+    "store": "Tape Ad at Safeway 0415, 4101 NW Logan Road, Lincoln City, OR",
+    "ad_size": "Single",
+    "install_month": "",
+    "run_months": "",
+    "image_url": "https://lh3.googleusercontent.com/d/1MLOCzf5_I6SLEHahI-YYJDKVDMnAD8qI",
+    "review_deadline": "12/17/2026",
+    "recipients": [
+      "richard.leibowitz@rtui.com",
+      "megan.wink@indoormedia.com",
+      "allison.pizzapride@gmail.com",
+      "tyler.vansant@rtui.com",
+      "pizzapride.jk@gmail.com"
+    ],
+    "reps": [
+      {
+        "email": "megan.wink@indoormedia.com",
+        "name": "Megan Wink"
+      },
+      {
+        "email": "tyler.vansant@rtui.com",
+        "name": "Tyler Van Sant"
+      }
+    ]
+  },
+  {
+    "message_id": "1a2844295c165579",
+    "date": "2026-12-17 05:47",
+    "from": "Zone 07Z - Sydney Miller <zone.07z@indoormedia.com>",
+    "subject": "Re: Ad Proof from IndoorMedia , The Farm Stand [07Z - A1 - J442492E]",
+    "client_name": "The Farm Stand",
+    "contact_name": "Good morning",
+    "client_email": "betsstelzer@gmail.com",
+    "location": "",
+    "zone": "07Z",
+    "cycle": "A1",
+    "contract_number": "J442492E",
+    "store": ">>>>>>> Tape Ad at Fred Meyer 0372, 1215 W 6Th St, The Dalles, OR",
+    "ad_size": "Single",
+    "install_month": "",
+    "run_months": "",
+    "image_url": "https://lh3.googleusercontent.com/d/1VkrgUZbsVfwR4ZYrLQwjIm5sNX4rLAWj",
+    "review_deadline": "12/18/2026",
+    "recipients": [
+      "richard.leibowitz@rtui.com",
+      "megan.wink@indoormedia.com",
+      "tyler.vansant@rtui.com",
+      "betsstelzer@gmail.com"
+    ],
+    "reps": [
+      {
+        "email": "megan.wink@indoormedia.com",
+        "name": "Megan Wink"
+      },
+      {
+        "email": "tyler.vansant@rtui.com",
+        "name": "Tyler Van Sant"
+      }
+    ]
+  },
+  {
     "message_id": "1a280de35736c142",
     "date": "2026-12-16 13:58",
     "from": "Zone 07Z - Sydney Miller <zone.07z@indoormedia.com>",
