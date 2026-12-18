@@ -594,6 +594,38 @@
     "creator": "tyler.vansant@indoormedia.com"
   },
   {
+    "event_id": "o51oi94gh4hjtbci7q4ea9p6g0",
+    "title": "Mayari wellness by Djoy Gomez",
+    "start": "2026-12-18T12:30:00-08:00",
+    "end": "2026-12-18T13:30:00-08:00",
+    "location": "",
+    "description": "",
+    "prospect_name": "",
+    "phone": "",
+    "address": "",
+    "store": "",
+    "rep": "Tyler VanSant",
+    "attendees": [
+      {
+        "email": "estevan.aguirre@indoormedia.com",
+        "name": "",
+        "status": "accepted"
+      },
+      {
+        "email": "tyler.vansant@indoormedia.com",
+        "name": "",
+        "status": "needsAction"
+      },
+      {
+        "email": "mayaribeauty23@gmail.com",
+        "name": "",
+        "status": "needsAction"
+      }
+    ],
+    "is_prospect_visit": false,
+    "creator": "estevan.aguirre@indoormedia.com"
+  },
+  {
     "event_id": "g7ru2bkqloi6j3gs54sm0tjrk8",
     "title": "\ud83d\udd0d Audit #3: Safeway, Belfair, Safeway-1571 \u2014 check in w/ Noel Martinez/Taqueria El Guero 2",
     "start": "2026-12-21T09:00:00-08:00",
