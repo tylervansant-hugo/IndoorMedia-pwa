@@ -11990,6 +11990,28 @@
       "start_date": "2027-01-17 00:00"
     },
     {
+      "contract_number": "J441851E",
+      "date": "2027-03-17 00:00",
+      "business_name": "The Laundromutt Self-Service Dog",
+      "contact_name": "Wash ( Space Theme )",
+      "contact_email": "Thelaundromuttdogwash@gmail.com",
+      "contact_phone": "(541) 870-8061",
+      "sales_rep": "Matthew Boozer",
+      "store_name": "Fred Meyer",
+      "store_number": "0005",
+      "zone": "07Y",
+      "product_description": "Single Ad",
+      "total_amount": 2650.0,
+      "payment_date": "12/18/2026",
+      "address": "2500 Santiam Highway Southeast, Albany, 97322",
+      "extracted_at": "2026-12-18T20:00:27.578653",
+      "quarters": 2,
+      "term_months": 6,
+      "is_renewal": false,
+      "paid_in_full": false,
+      "start_date": "2027-03-17 00:00"
+    },
+    {
       "contract_number": "J442446E",
       "date": "2027-03-17 00:00",
       "business_name": "Qdoba Oregon",
@@ -20346,5 +20368,5 @@
       "years_with_company": "3"
     }
   ],
-  "last_scan": "2026-12-17T20:00:09.809043"
+  "last_scan": "2026-12-18T20:00:27.724563"
 }
