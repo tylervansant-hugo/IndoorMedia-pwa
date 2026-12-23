@@ -1,5 +1,819 @@
 [
   {
+    "message_id": "1a2a3f9c418d204e",
+    "date": "2026-12-23 09:36",
+    "from": "Sydney Miller <Zone.07Y@indoormedia.com>",
+    "subject": "Ad Proof from IndoorMedia , La Sierra Mexican Restaurant & Cantina [07Y - B1 - J428880E]",
+    "client_name": "La Sierra Mexican Restaurant & Cantina",
+    "contact_name": "Rigo Lopez",
+    "client_email": "lasierranewberg@gmail.com",
+    "location": "",
+    "zone": "07Y",
+    "cycle": "B1",
+    "contract_number": "J428880E",
+    "store": "Tape Ad at Safeway 2623, 1140 North Springbrook Road, Newberg, OR",
+    "ad_size": "Double",
+    "install_month": "",
+    "run_months": "",
+    "image_url": "https://lh3.googleusercontent.com/d/1brFG44PeVidibce1RvfjHNsJN-SqBb0p",
+    "review_deadline": "12/28/2026",
+    "recipients": [
+      "richard.leibowitz@rtui.com",
+      "tyler.vansant@rtui.com",
+      "lasierranewberg@gmail.com"
+    ],
+    "reps": [
+      {
+        "email": "tyler.vansant@rtui.com",
+        "name": "Tyler Van Sant"
+      }
+    ]
+  },
+  {
+    "message_id": "1a2a3f9499650f8c",
+    "date": "2026-12-23 09:35",
+    "from": "Sydney Miller <Zone.07W@indoormedia.com>",
+    "subject": "Ad Proof from IndoorMedia , InterMountain Education Service District [07Y - B1 - J437109E]",
+    "client_name": "InterMountain Education Service District",
+    "contact_name": "Mark Mulvihill, IMESD",
+    "client_email": "michelle.gomez@imesd.k12.or.us",
+    "location": "",
+    "zone": "07Y",
+    "cycle": "B1",
+    "contract_number": "J437109E",
+    "store": "Tape Ad at Safeway 1827, 2111 Adams Avenue, La Grande, OR",
+    "ad_size": "Single",
+    "install_month": "",
+    "run_months": "",
+    "image_url": "https://lh3.googleusercontent.com/d/1eEewH5V4uGtluL1ATRKEEpZnZe-UfDda",
+    "review_deadline": "12/28/2026",
+    "recipients": [
+      "richard.leibowitz@rtui.com",
+      "dave.boring@indoormedia.com",
+      "michelle.gomez@imesd.k12.or.us",
+      "tyler.vansant@rtui.com"
+    ],
+    "reps": [
+      {
+        "email": "dave.boring@indoormedia.com",
+        "name": "Dave Boring"
+      },
+      {
+        "email": "tyler.vansant@rtui.com",
+        "name": "Tyler Van Sant"
+      }
+    ]
+  },
+  {
+    "message_id": "1a2a3f8853ffc751",
+    "date": "2026-12-23 09:35",
+    "from": "Sydney Miller <Zone.07Y@indoormedia.com>",
+    "subject": "Ad Proof from IndoorMedia , La Fiesta Mexican restaurant [07Y - B1 - J427093E]",
+    "client_name": "La Fiesta Mexican restaurant",
+    "contact_name": "Armando Robles",
+    "client_email": "lafiestalagrande1802@yahoo.com",
+    "location": "",
+    "zone": "07Y",
+    "cycle": "B1",
+    "contract_number": "J427093E",
+    "store": "Tape Ad at Safeway 1827, 2111 Adams Avenue, La Grande, OR",
+    "ad_size": "Double",
+    "install_month": "",
+    "run_months": "",
+    "image_url": "https://lh3.googleusercontent.com/d/1KADUXISAioeGI4uJ7JXJkiTg4Me6KBka",
+    "review_deadline": "12/28/2026",
+    "recipients": [
+      "richard.leibowitz@rtui.com",
+      "lafiestalagrande1802@yahoo.com",
+      "tyler.vansant@indoormedia.com",
+      "tyler.vansant@rtui.com"
+    ],
+    "reps": [
+      {
+        "email": "tyler.vansant@indoormedia.com",
+        "name": "Tyler Van Sant"
+      },
+      {
+        "email": "tyler.vansant@rtui.com",
+        "name": "Tyler Van Sant"
+      }
+    ]
+  },
+  {
+    "message_id": "1a2a3f80ab052d24",
+    "date": "2026-12-23 09:34",
+    "from": "Sydney Miller <Zone.07Y@indoormedia.com>",
+    "subject": "Ad Proof from IndoorMedia , Bolt on Motors [07Y - B1 - J429244E]",
+    "client_name": "Bolt on Motors",
+    "contact_name": "Mary Vega",
+    "client_email": "boltonmotors@hotmail.com",
+    "location": "",
+    "zone": "07Y",
+    "cycle": "B1",
+    "contract_number": "J429244E",
+    "store": "Tape Ad at Safeway 1800, 20685 SW Roy Rogers Road, Sherwood, OR",
+    "ad_size": "Single",
+    "install_month": "",
+    "run_months": "",
+    "image_url": "https://lh3.googleusercontent.com/d/1rp8U2je6JBpaXD_avLEmBbiiwHWKPSRJ",
+    "review_deadline": "12/28/2026",
+    "recipients": [
+      "richard.leibowitz@rtui.com",
+      "jan.banks@indoormedia.com",
+      "tyler.vansant@rtui.com",
+      "boltonmotors@hotmail.com"
+    ],
+    "reps": [
+      {
+        "email": "jan.banks@indoormedia.com",
+        "name": "Jan Banks"
+      },
+      {
+        "email": "tyler.vansant@rtui.com",
+        "name": "Tyler Van Sant"
+      }
+    ]
+  },
+  {
+    "message_id": "1a2a3f7a74f036c0",
+    "date": "2026-12-23 09:34",
+    "from": "Sydney Miller <Zone.07Y@indoormedia.com>",
+    "subject": "Ad Proof from IndoorMedia , Hacienda [07Y - B1 - J427671E]",
+    "client_name": "Hacienda",
+    "contact_name": "Carlos Lepe",
+    "client_email": "carlosmlepe0524@yahoo.com",
+    "location": "",
+    "zone": "07Y",
+    "cycle": "B1",
+    "contract_number": "J427671E",
+    "store": "Tape Ad at Safeway 1666, 1539 NE Stephens St., Roseburg, OR",
+    "ad_size": "Single",
+    "install_month": "",
+    "run_months": "",
+    "image_url": "https://lh3.googleusercontent.com/d/1qNnrlekNmWxmVoj8-yAy--hipGSc1cLR",
+    "review_deadline": "12/28/2026",
+    "recipients": [
+      "richard.leibowitz@rtui.com",
+      "carlosmlepe0524@yahoo.com",
+      "tyler.vansant@rtui.com",
+      "kenneth.abbay@indoormedia.com"
+    ],
+    "reps": [
+      {
+        "email": "tyler.vansant@rtui.com",
+        "name": "Tyler Van Sant"
+      }
+    ]
+  },
+  {
+    "message_id": "1a2a3f6d7db856ae",
+    "date": "2026-12-23 09:33",
+    "from": "Sydney Miller <Zone.07Y@indoormedia.com>",
+    "subject": "Ad Proof from IndoorMedia , Bark Avenue Luxury Dog Care [07Y - B1 - J428189E]",
+    "client_name": "Bark Avenue Luxury Dog Care",
+    "contact_name": "Beth Drake",
+    "client_email": "barkavenuepdx@gmail.com",
+    "location": "",
+    "zone": "07Y",
+    "cycle": "B1",
+    "contract_number": "J428189E",
+    "store": "Tape Ad at Safeway 1478, 15570 SW Pacific Hwy, King City, OR",
+    "ad_size": "Single",
+    "install_month": "",
+    "run_months": "",
+    "image_url": "https://lh3.googleusercontent.com/d/1pyN0SM90Z14s2wY6YHI6VabMseSQCX9u",
+    "review_deadline": "12/28/2026",
+    "recipients": [
+      "barkavenuepdx@gmail.com",
+      "richard.leibowitz@rtui.com",
+      "megan.wink@indoormedia.com",
+      "tyler.vansant@rtui.com"
+    ],
+    "reps": [
+      {
+        "email": "megan.wink@indoormedia.com",
+        "name": "Megan Wink"
+      },
+      {
+        "email": "tyler.vansant@rtui.com",
+        "name": "Tyler Van Sant"
+      }
+    ]
+  },
+  {
+    "message_id": "1a2a3f673a1adc6e",
+    "date": "2026-12-23 09:32",
+    "from": "Sydney Miller <Zone.07Y@indoormedia.com>",
+    "subject": "Ad Proof from IndoorMedia , La Sierra [07Y - B1 - J407631E]",
+    "client_name": "La Sierra",
+    "contact_name": "Jerry Lopez",
+    "client_email": "jerardollopez@gmail.com",
+    "location": "",
+    "zone": "07Y",
+    "cycle": "B1",
+    "contract_number": "J407631E",
+    "store": "Tape Ad at Safeway 0406, 2836 Pacific Ave, Forest Grove, OR",
+    "ad_size": "Double",
+    "install_month": "",
+    "run_months": "",
+    "image_url": "https://lh3.googleusercontent.com/d/19dk6U9700qC1oa11CttQo4xMbx6FW2_4",
+    "review_deadline": "12/28/2026",
+    "recipients": [
+      "richard.leibowitz@rtui.com",
+      "jerardollopez@gmail.com",
+      "tyler.vansant@rtui.com"
+    ],
+    "reps": [
+      {
+        "email": "tyler.vansant@rtui.com",
+        "name": "Tyler Van Sant"
+      }
+    ]
+  },
+  {
+    "message_id": "1a2a3f5a58a099e2",
+    "date": "2026-12-23 09:31",
+    "from": "Sydney Miller <Zone.07Y@indoormedia.com>",
+    "subject": "Ad Proofs from IndoorMedia , Qdoba Oregon [07Y - B1 - J423227E]",
+    "client_name": "Qdoba Oregon",
+    "contact_name": "Doug Kramer",
+    "client_email": "angela@energizemarketingservices.com",
+    "location": "",
+    "zone": "07Y",
+    "cycle": "B1",
+    "contract_number": "J423227E",
+    "store": "",
+    "ad_size": "Single",
+    "install_month": "",
+    "run_months": "",
+    "image_url": "https://lh3.googleusercontent.com/d/1dZtlLmQcmk67vS-FnNJoRg9TtHms-YpF",
+    "review_deadline": "12/28/2026",
+    "recipients": [
+      "richard.leibowitz@rtui.com",
+      "angela@energizemarketingservices.com",
+      "amy.dixon@indoormedia.com",
+      "tyler.vansant@rtui.com"
+    ],
+    "reps": [
+      {
+        "email": "amy.dixon@indoormedia.com",
+        "name": "Amy Dixon"
+      },
+      {
+        "email": "tyler.vansant@rtui.com",
+        "name": "Tyler Van Sant"
+      }
+    ]
+  },
+  {
+    "message_id": "1a2a3f4d5ee0f43e",
+    "date": "2026-12-23 09:31",
+    "from": "Sydney Miller <Zone.07Y@indoormedia.com>",
+    "subject": "Ad Proof from IndoorMedia , Burrito Vaquero [07Y - B1 - J423621E]",
+    "client_name": "Burrito Vaquero",
+    "contact_name": "Carmina Rodriguez",
+    "client_email": "burritovaquero11@gmail.com",
+    "location": "",
+    "zone": "07Y",
+    "cycle": "B1",
+    "contract_number": "J423621E",
+    "store": "Tape Ad at Fred Meyer 0281, 929 NW Garden Valley Blvd, Roseburg, OR",
+    "ad_size": "Single",
+    "install_month": "",
+    "run_months": "",
+    "image_url": "https://lh3.googleusercontent.com/d/1onQRPqyNXHzoP0kfckFFtkq6bZZkC3FW",
+    "review_deadline": "12/28/2026",
+    "recipients": [
+      "richard.leibowitz@rtui.com",
+      "burritovaquero11@gmail.com",
+      "tyler.vansant@rtui.com",
+      "kenneth.abbay@indoormedia.com"
+    ],
+    "reps": [
+      {
+        "email": "tyler.vansant@rtui.com",
+        "name": "Tyler Van Sant"
+      }
+    ]
+  },
+  {
+    "message_id": "1a2a3f40656ea6d5",
+    "date": "2026-12-23 09:30",
+    "from": "Sydney Miller <Zone.07Y@indoormedia.com>",
+    "subject": "Ad Proof from IndoorMedia , La Real [07Y - B1 - J428190E]",
+    "client_name": "La Real",
+    "contact_name": "Nayeli Sanchez",
+    "client_email": "larealinc@icloud.com",
+    "location": "",
+    "zone": "07Y",
+    "cycle": "B1",
+    "contract_number": "J428190E",
+    "store": "Tape Ad at Fred Meyer 0040, 7555 SW Barbur Blvd, Portland, OR",
+    "ad_size": "Single",
+    "install_month": "",
+    "run_months": "",
+    "image_url": "https://lh3.googleusercontent.com/d/1rEfRJshD8p52C7LjXPrShafwwp7aDLk5",
+    "review_deadline": "12/28/2026",
+    "recipients": [
+      "richard.leibowitz@rtui.com",
+      "megan.wink@indoormedia.com",
+      "larealinc@icloud.com",
+      "tyler.vansant@rtui.com"
+    ],
+    "reps": [
+      {
+        "email": "megan.wink@indoormedia.com",
+        "name": "Megan Wink"
+      },
+      {
+        "email": "tyler.vansant@rtui.com",
+        "name": "Tyler Van Sant"
+      }
+    ]
+  },
+  {
+    "message_id": "1a2a3f34e6669fcc",
+    "date": "2026-12-23 09:29",
+    "from": "Sydney Miller <Zone.07Y@indoormedia.com>",
+    "subject": "Ad Proof from IndoorMedia , Si Senor [07Y - B1 - J425353E]",
+    "client_name": "Si Senor",
+    "contact_name": "Lazaro Villasenor",
+    "client_email": "mysisenor@gmail.com",
+    "location": "",
+    "zone": "07Y",
+    "cycle": "B1",
+    "contract_number": "J425353E",
+    "store": "Tape Ad at Fred Meyer 0035, 11425 SW Beaverton Hillsdale Hwy, Beaverton, OR",
+    "ad_size": "Double",
+    "install_month": "",
+    "run_months": "",
+    "image_url": "https://lh3.googleusercontent.com/d/19O5ohZIWNjJoQvG-DFf_ok5wq8xamHEm",
+    "review_deadline": "12/28/2026",
+    "recipients": [
+      "richard.leibowitz@rtui.com",
+      "mysisenor@gmail.com",
+      "amy.dixon@indoormedia.com",
+      "tyler.vansant@rtui.com"
+    ],
+    "reps": [
+      {
+        "email": "amy.dixon@indoormedia.com",
+        "name": "Amy Dixon"
+      },
+      {
+        "email": "tyler.vansant@rtui.com",
+        "name": "Tyler Van Sant"
+      }
+    ]
+  },
+  {
+    "message_id": "1a2a3f2d1ae6384d",
+    "date": "2026-12-23 09:28",
+    "from": "Sydney Miller <Zone.07Y@indoormedia.com>",
+    "subject": "Ad Proof from IndoorMedia , Taqueria La Flama [07Y - B1 - J427612E]",
+    "client_name": "Taqueria La Flama",
+    "contact_name": "Ignacio Medina",
+    "client_email": "medina851ig@hotmail.com",
+    "location": "",
+    "zone": "07Y",
+    "cycle": "B1",
+    "contract_number": "J427612E",
+    "store": "Tape Ad at Albertsons 3593, 113 Ross Lane, Medford, OR",
+    "ad_size": "Single",
+    "install_month": "",
+    "run_months": "",
+    "image_url": "https://lh3.googleusercontent.com/d/1EDg0cVgccJCUjdjnnl2TCsa0LVsb4RLO",
+    "review_deadline": "12/28/2026",
+    "recipients": [
+      "richard.leibowitz@rtui.com",
+      "medina851ig@hotmail.com",
+      "tyler.vansant@rtui.com",
+      "kenneth.abbay@indoormedia.com"
+    ],
+    "reps": [
+      {
+        "email": "tyler.vansant@rtui.com",
+        "name": "Tyler Van Sant"
+      }
+    ]
+  },
+  {
+    "message_id": "1a2a3f2676904586",
+    "date": "2026-12-23 09:28",
+    "from": "Sydney Miller <Zone.07Y@indoormedia.com>",
+    "subject": "Ad Proof from IndoorMedia , Graze Craze [07Y - B1 - J426886E]",
+    "client_name": "Graze Craze",
+    "contact_name": "Corin Ignatieff",
+    "client_email": "corinn.ignatieff@grazecraze.com",
+    "location": "",
+    "zone": "07Y",
+    "cycle": "B1",
+    "contract_number": "J426886E",
+    "store": "Tape Ad at Albertsons 3508, 910 N Phoenix Road, Medford, OR",
+    "ad_size": "Double",
+    "install_month": "",
+    "run_months": "",
+    "image_url": "https://lh3.googleusercontent.com/d/1ox1T8JoIyxFvc61JPowtstkoeYsv2IuW",
+    "review_deadline": "12/28/2026",
+    "recipients": [
+      "richard.leibowitz@rtui.com",
+      "kenneth.abbay@indoormedia.com",
+      "tyler.vansant@rtui.com",
+      "corinn.ignatieff@grazecraze.com"
+    ],
+    "reps": [
+      {
+        "email": "tyler.vansant@rtui.com",
+        "name": "Tyler Van Sant"
+      }
+    ]
+  },
+  {
+    "message_id": "1a2a3eba9ea0dd9c",
+    "date": "2026-12-23 09:20",
+    "from": "Sydney Miller <Zone.07Y@indoormedia.com>",
+    "subject": "Ad Proof from IndoorMedia , Mochi Donut House [07Y - B1 - J425411E]",
+    "client_name": "Mochi Donut House",
+    "contact_name": "Mike Gardner",
+    "client_email": "mochidonuthouse@gmail.com",
+    "location": "",
+    "zone": "07Y",
+    "cycle": "B1",
+    "contract_number": "J425411E",
+    "store": "Tape Ad at Albertsons 0595, 1360 Plaza Blvd, Central Point, OR",
+    "ad_size": "Single",
+    "install_month": "",
+    "run_months": "",
+    "image_url": "https://lh3.googleusercontent.com/d/1Qhij1aOPAW7ibM9BWpOT1Bdr7QgG8too",
+    "review_deadline": "12/28/2026",
+    "recipients": [
+      "richard.leibowitz@rtui.com",
+      "tyler.vansant@rtui.com",
+      "mochidonuthouse@gmail.com",
+      "kenneth.abbay@indoormedia.com"
+    ],
+    "reps": [
+      {
+        "email": "tyler.vansant@rtui.com",
+        "name": "Tyler Van Sant"
+      }
+    ]
+  },
+  {
+    "message_id": "1a2a3eb4400ba60a",
+    "date": "2026-12-23 09:20",
+    "from": "Sydney Miller <Zone.07Y@indoormedia.com>",
+    "subject": "Ad Proofs from IndoorMedia , Papa Murphy's [07Y - B1 - J414665E]",
+    "client_name": "Papa Murphy's",
+    "contact_name": "Micki",
+    "client_email": "micki.waters@comcast.net",
+    "location": "",
+    "zone": "07Y",
+    "cycle": "B1",
+    "contract_number": "J414665E",
+    "store": "",
+    "ad_size": "Single",
+    "install_month": "",
+    "run_months": "",
+    "image_url": "https://lh3.googleusercontent.com/d/1VR2cWP6VL-q2BFkueIJbMnJByPc2VTtK",
+    "review_deadline": "12/28/2026",
+    "recipients": [
+      "richard.leibowitz@rtui.com",
+      "micki.waters@comcast.net",
+      "tyler.vansant@rtui.com"
+    ],
+    "reps": [
+      {
+        "email": "tyler.vansant@rtui.com",
+        "name": "Tyler Van Sant"
+      }
+    ]
+  },
+  {
+    "message_id": "1a2a3e9a1dcb2660",
+    "date": "2026-12-23 09:18",
+    "from": "Sydney Miller <Zone.07Y@indoormedia.com>",
+    "subject": "Ad Proof from IndoorMedia , Galaxy Car Wash LLC [07Y - B1 - J433870E]",
+    "client_name": "Galaxy Car Wash LLC",
+    "contact_name": "Jonathan Allen",
+    "client_email": "icwsnw@comcast.net",
+    "location": "",
+    "zone": "07Y",
+    "cycle": "B1",
+    "contract_number": "J433870E",
+    "store": "Tape Ad at Safeway 1230, 2177 NW 185th Avenue, Hillsboro, OR",
+    "ad_size": "Single",
+    "install_month": "",
+    "run_months": "",
+    "image_url": "https://lh3.googleusercontent.com/d/1Wj0bRR33tNXVJ0imESBdQSXO6JLb_9C8",
+    "review_deadline": "12/28/2026",
+    "recipients": [
+      "icwsnw@comcast.net",
+      "tyler.vansant@rtui.com",
+      "richard.leibowitz@rtui.com"
+    ],
+    "reps": [
+      {
+        "email": "tyler.vansant@rtui.com",
+        "name": "Tyler Van Sant"
+      }
+    ]
+  },
+  {
+    "message_id": "1a2a3e982abd6ff5",
+    "date": "2026-12-23 09:18",
+    "from": "Sydney Miller <Zone.07Y@indoormedia.com>",
+    "subject": "Ad Proof from IndoorMedia , El Rinconcito Los Flores [07Y - B1 - J432617E]",
+    "client_name": "El Rinconcito Los Flores",
+    "contact_name": "Juan Flores",
+    "client_email": "73charascas34@gmail.com",
+    "location": "",
+    "zone": "07Y",
+    "cycle": "B1",
+    "contract_number": "J432617E",
+    "store": "Tape Ad at Safeway 0429, 3380 Lancaster Drive Northeast, Salem, OR",
+    "ad_size": "Single",
+    "install_month": "",
+    "run_months": "",
+    "image_url": "https://lh3.googleusercontent.com/d/1Crgdv5XLOdUAkYLrPN8UwQHq_NcehXb8",
+    "review_deadline": "12/28/2026",
+    "recipients": [
+      "richard.leibowitz@rtui.com",
+      "73charascas34@gmail.com",
+      "tyler.vansant@rtui.com",
+      "megan.wink@indoormedia.com"
+    ],
+    "reps": [
+      {
+        "email": "tyler.vansant@rtui.com",
+        "name": "Tyler Van Sant"
+      },
+      {
+        "email": "megan.wink@indoormedia.com",
+        "name": "Megan Wink"
+      }
+    ]
+  },
+  {
+    "message_id": "1a2a3e8b850f5b45",
+    "date": "2026-12-23 09:17",
+    "from": "Sydney Miller <Zone.07Y@indoormedia.com>",
+    "subject": "Ad Proof from IndoorMedia , Ginza Sushi & Ramen [07Y - B3 - J432460E]",
+    "client_name": "Ginza Sushi & Ramen",
+    "contact_name": "Jiaxin Li",
+    "client_email": "osakasushialbany@gmail.com",
+    "location": "",
+    "zone": "07Y",
+    "cycle": "B3",
+    "contract_number": "J432460E",
+    "store": "Tape Ad at Fred Meyer 0355, 3450 Commercial St SE, Salem, OR",
+    "ad_size": "Double",
+    "install_month": "",
+    "run_months": "",
+    "image_url": "https://lh3.googleusercontent.com/d/1IbGExwPRLIsQPT00Twdp1HyiO2X7eWSy",
+    "review_deadline": "12/28/2026",
+    "recipients": [
+      "richard.leibowitz@rtui.com",
+      "osakasushialbany@gmail.com",
+      "tyler.vansant@rtui.com"
+    ],
+    "reps": [
+      {
+        "email": "tyler.vansant@rtui.com",
+        "name": "Tyler Van Sant"
+      }
+    ]
+  },
+  {
+    "message_id": "1a2a3e7c29d240da",
+    "date": "2026-12-23 09:16",
+    "from": "Sydney Miller <Zone.07Y@indoormedia.com>",
+    "subject": "Ad Proof from IndoorMedia , La Hacienda Real [07Y - B1 - J433242E]",
+    "client_name": "La Hacienda Real",
+    "contact_name": "Erika Vera",
+    "client_email": "laha.restaurant@gmail.com",
+    "location": "",
+    "zone": "07Y",
+    "cycle": "B1",
+    "contract_number": "J433242E",
+    "store": "Tape Ad at Fred Meyer 0355, 3450 Commercial St SE, Salem, OR",
+    "ad_size": "Single",
+    "install_month": "",
+    "run_months": "",
+    "image_url": "https://lh3.googleusercontent.com/d/1gJMIDWzl7e6pSg7iJK63nj7L-Cyah-Lf",
+    "review_deadline": "12/28/2026",
+    "recipients": [
+      "laha.restaurant@gmail.com",
+      "richard.leibowitz@rtui.com",
+      "megan.wink@indoormedia.com",
+      "tyler.vansant@rtui.com"
+    ],
+    "reps": [
+      {
+        "email": "megan.wink@indoormedia.com",
+        "name": "Megan Wink"
+      },
+      {
+        "email": "tyler.vansant@rtui.com",
+        "name": "Tyler Van Sant"
+      }
+    ]
+  },
+  {
+    "message_id": "1a2a3e78d31a208d",
+    "date": "2026-12-23 09:16",
+    "from": "Sydney Miller <Zone.07Y@indoormedia.com>",
+    "subject": "Ad Proof from IndoorMedia , Habanero's [07Y - B1 - J430883E]",
+    "client_name": "Habanero's",
+    "contact_name": "Cristina Sanchez",
+    "client_email": "criss@habanerosmex.com",
+    "location": "",
+    "zone": "07Y",
+    "cycle": "B1",
+    "contract_number": "J430883E",
+    "store": "Tape Ad at Fred Meyer 0355, 3450 Commercial St SE, Salem, OR",
+    "ad_size": "Double",
+    "install_month": "",
+    "run_months": "",
+    "image_url": "https://lh3.googleusercontent.com/d/1O2-hgllzwQfRtvl8afgnKn2J64xTFwK2",
+    "review_deadline": "12/28/2026",
+    "recipients": [
+      "richard.leibowitz@rtui.com",
+      "criss@habanerosmex.com",
+      "megan.wink@indoormedia.com",
+      "tyler.vansant@rtui.com"
+    ],
+    "reps": [
+      {
+        "email": "megan.wink@indoormedia.com",
+        "name": "Megan Wink"
+      },
+      {
+        "email": "tyler.vansant@rtui.com",
+        "name": "Tyler Van Sant"
+      }
+    ]
+  },
+  {
+    "message_id": "1a2a3e6c5dc931d4",
+    "date": "2026-12-23 09:15",
+    "from": "Sydney Miller <Zone.07Y@indoormedia.com>",
+    "subject": "Ad Proof from IndoorMedia , Amazon Creek Dental [07Y - B1 - J435441E]",
+    "client_name": "Amazon Creek Dental",
+    "contact_name": "Edward Costa",
+    "client_email": "admin@amazoncreekdental.com",
+    "location": "",
+    "zone": "07Y",
+    "cycle": "B1",
+    "contract_number": "J435441E",
+    "store": "Tape Ad at Safeway 4288, 145 E 18th Ave, Eugene, OR",
+    "ad_size": "Double",
+    "install_month": "",
+    "run_months": "",
+    "image_url": "https://lh3.googleusercontent.com/d/1N4wD1ymdA-YQfWy3G7cbTWoFhialdDZ3",
+    "review_deadline": "12/28/2026",
+    "recipients": [
+      "richard.leibowitz@rtui.com",
+      "matthew.boozer@indoormedia.com",
+      "admin@amazoncreekdental.com",
+      "tyler.vansant@rtui.com"
+    ],
+    "reps": [
+      {
+        "email": "matthew.boozer@indoormedia.com",
+        "name": "Matthew Boozer"
+      },
+      {
+        "email": "tyler.vansant@rtui.com",
+        "name": "Tyler Van Sant"
+      }
+    ]
+  },
+  {
+    "message_id": "1a2a3d7e0b0bfc2e",
+    "date": "2026-12-23 08:59",
+    "from": "Sydney Miller <Zone.07W@indoormedia.com>",
+    "subject": "Ad Proof from IndoorMedia , Banano Smoothies/Spinners Frozen Yogurt [07W - B1 - J428093E]",
+    "client_name": "Banano Smoothies/Spinners Frozen Yogurt",
+    "contact_name": "Dave Diehl",
+    "client_email": "dave@bottleshopmt.com",
+    "location": "",
+    "zone": "07W",
+    "cycle": "B1",
+    "contract_number": "J428093E",
+    "store": "Tape Ad at Albertsons 4041, 3137 Grand Ave, Billings, MT",
+    "ad_size": "Single",
+    "install_month": "",
+    "run_months": "",
+    "image_url": "https://lh3.googleusercontent.com/d/1kT-A2qxRc-k5PWHY8WYZQQuhnfALDRxb",
+    "review_deadline": "12/28/2026",
+    "recipients": [
+      "richard.leibowitz@rtui.com",
+      "tyler.vansant@indoormedia.com",
+      "dave@bottleshopmt.com"
+    ],
+    "reps": [
+      {
+        "email": "tyler.vansant@indoormedia.com",
+        "name": "Tyler Van Sant"
+      }
+    ]
+  },
+  {
+    "message_id": "1a2a3ba65a8a0ae7",
+    "date": "2026-12-23 08:26",
+    "from": "Zone 07Z - Sydney Miller <zone.07z@indoormedia.com>",
+    "subject": "Fwd: Ad Proof from IndoorMedia , Pro Prick Body Piercing [07Z - A1 - J442607E]",
+    "client_name": "Pro Prick Body Piercing",
+    "contact_name": "Hi Tyler",
+    "client_email": "tyler.vansant@indoormedia.com",
+    "location": "",
+    "zone": "07Z",
+    "cycle": "A1",
+    "contract_number": "J442607E",
+    "store": "> Tape Ad at Albertsons 0493, 104 Military Rd S, Tacoma, WA",
+    "ad_size": "Single",
+    "install_month": "",
+    "run_months": "",
+    "image_url": "https://lh3.googleusercontent.com/d/1UH2Eb8wmu4HDz98ngOAGbZkBTrg1ExVM",
+    "review_deadline": "12/21/2026",
+    "recipients": [
+      "tyler.vansant@indoormedia.com"
+    ],
+    "reps": [
+      {
+        "email": "tyler.vansant@indoormedia.com",
+        "name": "Tyler Van Sant"
+      }
+    ]
+  },
+  {
+    "message_id": "1a2a3a26a2f28cbd",
+    "date": "2026-12-23 08:00",
+    "from": "Sydney Miller <Zone.07Z@indoormedia.com>",
+    "subject": "Ad Proof from IndoorMedia , Subway [07Z - C1 - J442439E]",
+    "client_name": "Subway",
+    "contact_name": "Larry Dennis",
+    "client_email": "lwdjr@msn.com",
+    "location": "",
+    "zone": "07Z",
+    "cycle": "C1",
+    "contract_number": "J442439E",
+    "store": "Tape Ad at Safeway 1123, 2249 Cascade Avenue, Hood River, OR",
+    "ad_size": "Single",
+    "install_month": "",
+    "run_months": "",
+    "image_url": "https://lh3.googleusercontent.com/d/1SMy17BfdHy2eccBTvVl4KiPOhjhPQAzj",
+    "review_deadline": "12/28/2026",
+    "recipients": [
+      "lwdjr@msn.com",
+      "megan.wink@indoormedia.com",
+      "tyler.vansant@rtui.com",
+      "richard.leibowitz@rtui.com"
+    ],
+    "reps": [
+      {
+        "email": "megan.wink@indoormedia.com",
+        "name": "Megan Wink"
+      },
+      {
+        "email": "tyler.vansant@rtui.com",
+        "name": "Tyler Van Sant"
+      }
+    ]
+  },
+  {
+    "message_id": "1a2a3a1f83538284",
+    "date": "2026-12-23 08:00",
+    "from": "Sydney Miller <Zone.07Z@indoormedia.com>",
+    "subject": "Ad Proof from IndoorMedia , RJM Auto Repair & Tire [07Z - C1 - J442718E]",
+    "client_name": "RJM Auto Repair & Tire",
+    "contact_name": "Christian Vannoy",
+    "client_email": "christian@rjmautorepair.com",
+    "location": "",
+    "zone": "07Z",
+    "cycle": "C1",
+    "contract_number": "J442718E",
+    "store": "Tape Ad at Safeway 1464, 3215 Harrison Ave NW, Olympia, WA",
+    "ad_size": "Single",
+    "install_month": "",
+    "run_months": "",
+    "image_url": "https://lh3.googleusercontent.com/d/1pMVhuNgU7VohUFla5cJHya4eqHD158yQ",
+    "review_deadline": "12/28/2026",
+    "recipients": [
+      "richard.leibowitz@rtui.com",
+      "johnna.wesley@indoormedia.com",
+      "christian@rjmautorepair.com",
+      "tyler.vansant@rtui.com"
+    ],
+    "reps": [
+      {
+        "email": "tyler.vansant@rtui.com",
+        "name": "Tyler Van Sant"
+      }
+    ]
+  },
+  {
     "message_id": "1a29f4d043e9b399",
     "date": "2026-12-22 11:49",
     "from": "Sydney Miller <Zone.07Z@indoormedia.com>",
@@ -26,34 +840,6 @@
     "reps": [
       {
         "email": "tyler.vansant@rtui.com",
-        "name": "Tyler Van Sant"
-      }
-    ]
-  },
-  {
-    "message_id": "1a29e3937af21e48",
-    "date": "2026-12-22 06:47",
-    "from": "Zone 07Z - Sydney Miller <zone.07z@indoormedia.com>",
-    "subject": "Fwd: Ad Proof from IndoorMedia , Pro Prick Body Piercing [07Z - A1 - J442607E]",
-    "client_name": "Pro Prick Body Piercing",
-    "contact_name": "Hi Tyler",
-    "client_email": "tyler.vansant@indoormedia.com",
-    "location": "",
-    "zone": "07Z",
-    "cycle": "A1",
-    "contract_number": "J442607E",
-    "store": "> Tape Ad at Albertsons 0493, 104 Military Rd S, Tacoma, WA",
-    "ad_size": "Single",
-    "install_month": "",
-    "run_months": "",
-    "image_url": "https://lh3.googleusercontent.com/d/1UH2Eb8wmu4HDz98ngOAGbZkBTrg1ExVM",
-    "review_deadline": "12/21/2026",
-    "recipients": [
-      "tyler.vansant@indoormedia.com"
-    ],
-    "reps": [
-      {
-        "email": "tyler.vansant@indoormedia.com",
         "name": "Tyler Van Sant"
       }
     ]
@@ -90,41 +876,6 @@
       {
         "email": "megan.wink@indoormedia.com",
         "name": "Megan Wink"
-      }
-    ]
-  },
-  {
-    "message_id": "1a2996f3e80f0050",
-    "date": "2026-12-21 08:28",
-    "from": "Sydney Miller <Zone.07Z@indoormedia.com>",
-    "subject": "Ad Proof from IndoorMedia , Subway [07Z - C1 - J442439E]",
-    "client_name": "Subway",
-    "contact_name": "Larry Dennis",
-    "client_email": "lwdjr@msn.com",
-    "location": "",
-    "zone": "07Z",
-    "cycle": "C1",
-    "contract_number": "J442439E",
-    "store": "Tape Ad at Safeway 1123, 2249 Cascade Avenue, Hood River, OR",
-    "ad_size": "Single",
-    "install_month": "",
-    "run_months": "",
-    "image_url": "https://lh3.googleusercontent.com/d/1C9CVIR2jpMQCUJ5B4TbbfAQXsQO04QLf",
-    "review_deadline": "12/24/2026",
-    "recipients": [
-      "richard.leibowitz@rtui.com",
-      "megan.wink@indoormedia.com",
-      "lwdjr@msn.com",
-      "tyler.vansant@rtui.com"
-    ],
-    "reps": [
-      {
-        "email": "megan.wink@indoormedia.com",
-        "name": "Megan Wink"
-      },
-      {
-        "email": "tyler.vansant@rtui.com",
-        "name": "Tyler Van Sant"
       }
     ]
   },
@@ -4609,36 +5360,6 @@
     ]
   },
   {
-    "message_id": "1a188c9e9eafff96",
-    "date": "2026-10-29 10:51",
-    "from": "Sydney Miller <Zone.07Y@indoormedia.com>",
-    "subject": "Ad Proofs from IndoorMedia , Papa Murphy's [07Y - C4 - J414665E]",
-    "client_name": "Papa Murphy's",
-    "contact_name": "Micki",
-    "client_email": "micki.waters@comcast.net",
-    "location": "",
-    "zone": "07Y",
-    "cycle": "C4",
-    "contract_number": "J414665E",
-    "store": "",
-    "ad_size": "Single",
-    "install_month": "",
-    "run_months": "",
-    "image_url": "https://lh3.googleusercontent.com/d/1abQur2OMDC5JscpmcGceNWSsJGw_dDck",
-    "review_deadline": "11/03/2026",
-    "recipients": [
-      "richard.leibowitz@rtui.com",
-      "micki.waters@comcast.net",
-      "tyler.vansant@rtui.com"
-    ],
-    "reps": [
-      {
-        "email": "tyler.vansant@rtui.com",
-        "name": "Tyler Van Sant"
-      }
-    ]
-  },
-  {
     "message_id": "1a188c9483701537",
     "date": "2026-10-29 10:50",
     "from": "Zone 07Y - Sydney Miller <zone.07y@indoormedia.com>",
@@ -7086,37 +7807,6 @@
     ]
   },
   {
-    "message_id": "1a15a518b20df1cd",
-    "date": "2026-10-20 10:17",
-    "from": "Sydney Miller <Zone.07Y@indoormedia.com>",
-    "subject": "Ad Proof from IndoorMedia , Hacienda [07Y - B4 - J427671E]",
-    "client_name": "Hacienda",
-    "contact_name": "Carlos Lepe",
-    "client_email": "carlosmlepe0524@yahoo.com",
-    "location": "",
-    "zone": "07Y",
-    "cycle": "B4",
-    "contract_number": "J427671E",
-    "store": "Tape Ad at Safeway 1666, 1539 NE Stephens St., Roseburg, OR",
-    "ad_size": "Single",
-    "install_month": "",
-    "run_months": "",
-    "image_url": "https://lh3.googleusercontent.com/d/1Lk7azOMgApm9-2pRuW_4kc4drlGbWd3k",
-    "review_deadline": "10/20/2026",
-    "recipients": [
-      "carlosmlepe0524@yahoo.com",
-      "kenneth.abbay@indoormedia.com",
-      "tyler.vansant@rtui.com",
-      "richard.leibowitz@rtui.com"
-    ],
-    "reps": [
-      {
-        "email": "tyler.vansant@rtui.com",
-        "name": "Tyler Van Sant"
-      }
-    ]
-  },
-  {
     "message_id": "1a159f5c79227484",
     "date": "2026-10-20 08:37",
     "from": "Sydney Miller <Zone.07Z@indoormedia.com>",
@@ -7889,41 +8579,6 @@
     ]
   },
   {
-    "message_id": "1a0f42f492b6416a",
-    "date": "2026-09-30 14:18",
-    "from": "Sydney Miller <Zone.07Y@indoormedia.com>",
-    "subject": "Ad Proofs from IndoorMedia , Qdoba Oregon [07Y - B4 - J423227E]",
-    "client_name": "Qdoba Oregon",
-    "contact_name": "Doug Kramer",
-    "client_email": "angela@energizemarketingservices.com",
-    "location": "",
-    "zone": "07Y",
-    "cycle": "B4",
-    "contract_number": "J423227E",
-    "store": "",
-    "ad_size": "Single",
-    "install_month": "",
-    "run_months": "",
-    "image_url": "https://lh3.googleusercontent.com/d/1sOu_v3FkDpbCysYvhG8xO-GfIrmvxRe0",
-    "review_deadline": "10/05/2026",
-    "recipients": [
-      "amy.dixon@indoormedia.com",
-      "angela@energizemarketingservices.com",
-      "richard.leibowitz@rtui.com",
-      "tyler.vansant@rtui.com"
-    ],
-    "reps": [
-      {
-        "email": "amy.dixon@indoormedia.com",
-        "name": "Amy Dixon"
-      },
-      {
-        "email": "tyler.vansant@rtui.com",
-        "name": "Tyler Van Sant"
-      }
-    ]
-  },
-  {
     "message_id": "1a0f3de7b8881001",
     "date": "2026-09-30 12:50",
     "from": "Zone 07Y - Sydney Miller <zone.07y@indoormedia.com>",
@@ -8078,37 +8733,6 @@
       "lamichoacananw2017@gmail.com",
       "richard.leibowitz@rtui.com",
       "tyler.vansant@rtui.com"
-    ],
-    "reps": [
-      {
-        "email": "tyler.vansant@rtui.com",
-        "name": "Tyler Van Sant"
-      }
-    ]
-  },
-  {
-    "message_id": "1a0eef8427a05744",
-    "date": "2026-09-29 14:00",
-    "from": "Sydney Miller <Zone.07Y@indoormedia.com>",
-    "subject": "Ad Proof from IndoorMedia , La Sierra Mexican Restaurant & Cantina [07Y - B4 - J428880E]",
-    "client_name": "La Sierra Mexican Restaurant & Cantina",
-    "contact_name": "Rigo Lopez",
-    "client_email": "lasierranewberg@gmail.com",
-    "location": "",
-    "zone": "07Y",
-    "cycle": "B4",
-    "contract_number": "J428880E",
-    "store": "Tape Ad at Safeway 2623, 1140 North Springbrook Road, Newberg, OR",
-    "ad_size": "Double",
-    "install_month": "",
-    "run_months": "",
-    "image_url": "https://lh3.googleusercontent.com/d/1SJQpfLQE416nyqykPBJx468NWuqQ51qA",
-    "review_deadline": "10/02/2026",
-    "recipients": [
-      "lasierranewberg@gmail.com",
-      "tyler.vansant@rtui.com",
-      "richard.leibowitz@rtui.com",
-      "anthony.eng@indoormedia.com"
     ],
     "reps": [
       {
@@ -9460,267 +10084,6 @@
     ]
   },
   {
-    "message_id": "1a0d5291b3bc2e8f",
-    "date": "2026-09-24 13:43",
-    "from": "Sydney Miller <Zone.07Y@indoormedia.com>",
-    "subject": "Ad Proof from IndoorMedia , La Sierra [07Y - B4 - J407631E]",
-    "client_name": "La Sierra",
-    "contact_name": "Jerry Lopez",
-    "client_email": "jerardollopez@gmail.com",
-    "location": "",
-    "zone": "07Y",
-    "cycle": "B4",
-    "contract_number": "J407631E",
-    "store": "Tape Ad at Safeway 0406, 2836 Pacific Ave, Forest Grove, OR",
-    "ad_size": "Double",
-    "install_month": "",
-    "run_months": "",
-    "image_url": "https://lh3.googleusercontent.com/d/1taj6gIdaL_4483JhdNOCRGggBK64glO7",
-    "review_deadline": "10/01/2026",
-    "recipients": [
-      "anthony.eng@indoormedia.com",
-      "richard.leibowitz@indoormedia.com",
-      "jerardollopez@gmail.com",
-      "tyler.vansant@rtui.com"
-    ],
-    "reps": [
-      {
-        "email": "richard.leibowitz@indoormedia.com",
-        "name": "Rick Leibowitz"
-      },
-      {
-        "email": "tyler.vansant@rtui.com",
-        "name": "Tyler Van Sant"
-      }
-    ]
-  },
-  {
-    "message_id": "1a0d525f307962e7",
-    "date": "2026-09-24 13:40",
-    "from": "Sydney Miller <Zone.07Y@indoormedia.com>",
-    "subject": "Ad Proof from IndoorMedia , La Fiesta Mexican restaurant [07Y - B4 - J427093E]",
-    "client_name": "La Fiesta Mexican restaurant",
-    "contact_name": "Armando Robles",
-    "client_email": "lafiestalagrande1802@yahoo.com",
-    "location": "",
-    "zone": "07Y",
-    "cycle": "B4",
-    "contract_number": "J427093E",
-    "store": "Tape Ad at Safeway 1827, 2111 Adams Avenue, La Grande, OR",
-    "ad_size": "Double",
-    "install_month": "",
-    "run_months": "",
-    "image_url": "https://lh3.googleusercontent.com/d/1LZoZ2Y6-rUzIQTxc8YhvZsPj465mJCm1",
-    "review_deadline": "10/01/2026",
-    "recipients": [
-      "richard.leibowitz@indoormedia.com",
-      "tyler.vansant@indoormedia.com",
-      "lafiestalagrande1802@yahoo.com",
-      "tyler.vansant@rtui.com"
-    ],
-    "reps": [
-      {
-        "email": "richard.leibowitz@indoormedia.com",
-        "name": "Rick Leibowitz"
-      },
-      {
-        "email": "tyler.vansant@indoormedia.com",
-        "name": "Tyler Van Sant"
-      },
-      {
-        "email": "tyler.vansant@rtui.com",
-        "name": "Tyler Van Sant"
-      }
-    ]
-  },
-  {
-    "message_id": "1a0d521b270228af",
-    "date": "2026-09-24 13:35",
-    "from": "Sydney Miller <Zone.07Y@indoormedia.com>",
-    "subject": "Ad Proof from IndoorMedia , Bark Avenue Luxury Dog Care [07Y - B4 - J428189E]",
-    "client_name": "Bark Avenue Luxury Dog Care",
-    "contact_name": "Beth Drake",
-    "client_email": "barkavenuepdx@gmail.com",
-    "location": "",
-    "zone": "07Y",
-    "cycle": "B4",
-    "contract_number": "J428189E",
-    "store": "Tape Ad at Safeway 1478, 15570 SW Pacific Hwy, King City, OR",
-    "ad_size": "Single",
-    "install_month": "",
-    "run_months": "",
-    "image_url": "https://lh3.googleusercontent.com/d/1tnp5J9IkwYiC8fFulKavLDKVdBoil3Oc",
-    "review_deadline": "10/01/2026",
-    "recipients": [
-      "megan.wink@indoormedia.com",
-      "barkavenuepdx@gmail.com",
-      "richard.leibowitz@indoormedia.com",
-      "tyler.vansant@rtui.com"
-    ],
-    "reps": [
-      {
-        "email": "megan.wink@indoormedia.com",
-        "name": "Megan Wink"
-      },
-      {
-        "email": "richard.leibowitz@indoormedia.com",
-        "name": "Rick Leibowitz"
-      },
-      {
-        "email": "tyler.vansant@rtui.com",
-        "name": "Tyler Van Sant"
-      }
-    ]
-  },
-  {
-    "message_id": "1a0d51ee3471090e",
-    "date": "2026-09-24 13:32",
-    "from": "Sydney Miller <Zone.07Y@indoormedia.com>",
-    "subject": "Ad Proof from IndoorMedia , Burrito Vaquero [07Y - B4 - J423621E]",
-    "client_name": "Burrito Vaquero",
-    "contact_name": "Carmina Rodriguez",
-    "client_email": "burritovaquero11@gmail.com",
-    "location": "",
-    "zone": "07Y",
-    "cycle": "B4",
-    "contract_number": "J423621E",
-    "store": "Tape Ad at Fred Meyer 0281, 929 NW Garden Valley Blvd, Roseburg, OR",
-    "ad_size": "Single",
-    "install_month": "",
-    "run_months": "",
-    "image_url": "https://lh3.googleusercontent.com/d/1w0I3B0rTPsfgXay2t8ZDikeTvIv5d2q4",
-    "review_deadline": "10/01/2026",
-    "recipients": [
-      "burritovaquero11@gmail.com",
-      "kenneth.abbay@indoormedia.com",
-      "richard.leibowitz@indoormedia.com",
-      "tyler.vansant@rtui.com"
-    ],
-    "reps": [
-      {
-        "email": "richard.leibowitz@indoormedia.com",
-        "name": "Rick Leibowitz"
-      },
-      {
-        "email": "tyler.vansant@rtui.com",
-        "name": "Tyler Van Sant"
-      }
-    ]
-  },
-  {
-    "message_id": "1a0d51abfbe378c5",
-    "date": "2026-09-24 13:28",
-    "from": "Sydney Miller <Zone.07Y@indoormedia.com>",
-    "subject": "Ad Proof from IndoorMedia , La Real [07Y - B4 - J428190E]",
-    "client_name": "La Real",
-    "contact_name": "Nayeli Sanchez",
-    "client_email": "larealinc@icloud.com",
-    "location": "",
-    "zone": "07Y",
-    "cycle": "B4",
-    "contract_number": "J428190E",
-    "store": "Tape Ad at Fred Meyer 0040, 7555 SW Barbur Blvd, Portland, OR",
-    "ad_size": "Single",
-    "install_month": "",
-    "run_months": "",
-    "image_url": "https://lh3.googleusercontent.com/d/1KYmJ4eC0buX1oV-RsIXB6ljwt-B7UrxV",
-    "review_deadline": "10/01/2026",
-    "recipients": [
-      "megan.wink@indoormedia.com",
-      "larealinc@icloud.com",
-      "richard.leibowitz@indoormedia.com",
-      "tyler.vansant@rtui.com"
-    ],
-    "reps": [
-      {
-        "email": "megan.wink@indoormedia.com",
-        "name": "Megan Wink"
-      },
-      {
-        "email": "richard.leibowitz@indoormedia.com",
-        "name": "Rick Leibowitz"
-      },
-      {
-        "email": "tyler.vansant@rtui.com",
-        "name": "Tyler Van Sant"
-      }
-    ]
-  },
-  {
-    "message_id": "1a0d4fdc3586f9fa",
-    "date": "2026-09-24 12:56",
-    "from": "Sydney Miller <Zone.07Y@indoormedia.com>",
-    "subject": "Ad Proof from IndoorMedia , Si Senor [07Y - B4 - J425353E]",
-    "client_name": "Si Senor",
-    "contact_name": "Lazaro Villasenor",
-    "client_email": "mysisenor@gmail.com",
-    "location": "",
-    "zone": "07Y",
-    "cycle": "B4",
-    "contract_number": "J425353E",
-    "store": "Tape Ad at Fred Meyer 0035, 11425 SW Beaverton Hillsdale Hwy, Beaverton, OR",
-    "ad_size": "Double",
-    "install_month": "",
-    "run_months": "",
-    "image_url": "https://lh3.googleusercontent.com/d/1N3_Tn4J6PdATkud4FY7rnNPDj7EFWhTp",
-    "review_deadline": "10/01/2026",
-    "recipients": [
-      "mysisenor@gmail.com",
-      "amy.dixon@indoormedia.com",
-      "richard.leibowitz@indoormedia.com",
-      "tyler.vansant@rtui.com"
-    ],
-    "reps": [
-      {
-        "email": "amy.dixon@indoormedia.com",
-        "name": "Amy Dixon"
-      },
-      {
-        "email": "richard.leibowitz@indoormedia.com",
-        "name": "Rick Leibowitz"
-      },
-      {
-        "email": "tyler.vansant@rtui.com",
-        "name": "Tyler Van Sant"
-      }
-    ]
-  },
-  {
-    "message_id": "1a0d4fc16a05f8dd",
-    "date": "2026-09-24 12:54",
-    "from": "Sydney Miller <Zone.07Y@indoormedia.com>",
-    "subject": "Ad Proof from IndoorMedia , Mochi Donut House [07Y - B4 - J425411E]",
-    "client_name": "Mochi Donut House",
-    "contact_name": "Mike Gardner",
-    "client_email": "mochidonuthouse@gmail.com",
-    "location": "",
-    "zone": "07Y",
-    "cycle": "B4",
-    "contract_number": "J425411E",
-    "store": "Tape Ad at Albertsons 0595, 1360 Plaza Blvd, Central Point, OR",
-    "ad_size": "Single",
-    "install_month": "",
-    "run_months": "",
-    "image_url": "https://lh3.googleusercontent.com/d/1lUOY4Sl4ZNVKXou0mcRWSddIbIfIAu80",
-    "review_deadline": "10/01/2026",
-    "recipients": [
-      "mochidonuthouse@gmail.com",
-      "kenneth.abbay@indoormedia.com",
-      "richard.leibowitz@indoormedia.com",
-      "tyler.vansant@rtui.com"
-    ],
-    "reps": [
-      {
-        "email": "richard.leibowitz@indoormedia.com",
-        "name": "Rick Leibowitz"
-      },
-      {
-        "email": "tyler.vansant@rtui.com",
-        "name": "Tyler Van Sant"
-      }
-    ]
-  },
-  {
     "message_id": "1a0d4fb4826669b1",
     "date": "2026-09-24 12:53",
     "from": "Sydney Miller <Zone.07Y@indoormedia.com>",
@@ -9791,262 +10154,6 @@
       {
         "email": "tyler.vansant@rtui.com",
         "name": "Tyler Van Sant"
-      }
-    ]
-  },
-  {
-    "message_id": "1a0d4f9bc3e82a39",
-    "date": "2026-09-24 12:52",
-    "from": "Sydney Miller <Zone.07Y@indoormedia.com>",
-    "subject": "Ad Proof from IndoorMedia , El Rinconcito Los Flores [07Y - B4 - J432617E]",
-    "client_name": "El Rinconcito Los Flores",
-    "contact_name": "Juan Flores",
-    "client_email": "73charascas34@gmail.com",
-    "location": "",
-    "zone": "07Y",
-    "cycle": "B4",
-    "contract_number": "J432617E",
-    "store": "Tape Ad at Safeway 0429, 3380 Lancaster Drive Northeast, Salem, OR",
-    "ad_size": "Single",
-    "install_month": "",
-    "run_months": "",
-    "image_url": "https://lh3.googleusercontent.com/d/1jkqkfeNxVwEy_NHy0xmWAwrOj1seyuKf",
-    "review_deadline": "10/01/2026",
-    "recipients": [
-      "73charascas34@gmail.com",
-      "megan.wink@indoormedia.com",
-      "richard.leibowitz@indoormedia.com",
-      "tyler.vansant@rtui.com"
-    ],
-    "reps": [
-      {
-        "email": "megan.wink@indoormedia.com",
-        "name": "Megan Wink"
-      },
-      {
-        "email": "richard.leibowitz@indoormedia.com",
-        "name": "Rick Leibowitz"
-      },
-      {
-        "email": "tyler.vansant@rtui.com",
-        "name": "Tyler Van Sant"
-      }
-    ]
-  },
-  {
-    "message_id": "1a0d4f8fab8774f4",
-    "date": "2026-09-24 12:51",
-    "from": "Sydney Miller <Zone.07Y@indoormedia.com>",
-    "subject": "Ad Proof from IndoorMedia , Ginza Sushi & Ramen [07Y - B4 - J432460E]",
-    "client_name": "Ginza Sushi & Ramen",
-    "contact_name": "Jiaxin Li",
-    "client_email": "osakasushialbany@gmail.com",
-    "location": "",
-    "zone": "07Y",
-    "cycle": "B4",
-    "contract_number": "J432460E",
-    "store": "Tape Ad at Fred Meyer 0355, 3450 Commercial St SE, Salem, OR",
-    "ad_size": "Double",
-    "install_month": "",
-    "run_months": "",
-    "image_url": "https://lh3.googleusercontent.com/d/1mxDQZJq1staR7NEbEsuLmR0yN2dM9bo8",
-    "review_deadline": "10/01/2026",
-    "recipients": [
-      "osakasushialbany@gmail.com",
-      "anthony.eng@indoormedia.com",
-      "richard.leibowitz@indoormedia.com",
-      "tyler.vansant@rtui.com"
-    ],
-    "reps": [
-      {
-        "email": "richard.leibowitz@indoormedia.com",
-        "name": "Rick Leibowitz"
-      },
-      {
-        "email": "tyler.vansant@rtui.com",
-        "name": "Tyler Van Sant"
-      }
-    ]
-  },
-  {
-    "message_id": "1a0d4f826ab61a25",
-    "date": "2026-09-24 12:50",
-    "from": "Sydney Miller <Zone.07Y@indoormedia.com>",
-    "subject": "Ad Proof from IndoorMedia , La Hacienda Real [07Y - B4 - J433242E]",
-    "client_name": "La Hacienda Real",
-    "contact_name": "Erika Vera",
-    "client_email": "laha.restaurant@gmail.com",
-    "location": "",
-    "zone": "07Y",
-    "cycle": "B4",
-    "contract_number": "J433242E",
-    "store": "Tape Ad at Fred Meyer 0355, 3450 Commercial St SE, Salem, OR",
-    "ad_size": "Single",
-    "install_month": "",
-    "run_months": "",
-    "image_url": "https://lh3.googleusercontent.com/d/109iUJLWT1sJ2AEFBwdp-4TRUYu5bjSUi",
-    "review_deadline": "10/01/2026",
-    "recipients": [
-      "megan.wink@indoormedia.com",
-      "laha.restaurant@gmail.com",
-      "richard.leibowitz@indoormedia.com",
-      "tyler.vansant@rtui.com"
-    ],
-    "reps": [
-      {
-        "email": "megan.wink@indoormedia.com",
-        "name": "Megan Wink"
-      },
-      {
-        "email": "richard.leibowitz@indoormedia.com",
-        "name": "Rick Leibowitz"
-      },
-      {
-        "email": "tyler.vansant@rtui.com",
-        "name": "Tyler Van Sant"
-      }
-    ]
-  },
-  {
-    "message_id": "1a0d4f75f29c8902",
-    "date": "2026-09-24 12:49",
-    "from": "Sydney Miller <Zone.07Y@indoormedia.com>",
-    "subject": "Ad Proof from IndoorMedia , Habanero's [07Y - B4 - J430883E]",
-    "client_name": "Habanero's",
-    "contact_name": "Cristina Sanchez",
-    "client_email": "criss@habanerosmex.com",
-    "location": "",
-    "zone": "07Y",
-    "cycle": "B4",
-    "contract_number": "J430883E",
-    "store": "Tape Ad at Fred Meyer 0355, 3450 Commercial St SE, Salem, OR",
-    "ad_size": "Double",
-    "install_month": "",
-    "run_months": "",
-    "image_url": "https://lh3.googleusercontent.com/d/1eoYvV6MgHegnYm106KovGYUrCG7xZQ0O",
-    "review_deadline": "10/01/2026",
-    "recipients": [
-      "megan.wink@indoormedia.com",
-      "tyler.vansant@rtui.com",
-      "richard.leibowitz@indoormedia.com",
-      "criss@habanerosmex.com"
-    ],
-    "reps": [
-      {
-        "email": "megan.wink@indoormedia.com",
-        "name": "Megan Wink"
-      },
-      {
-        "email": "tyler.vansant@rtui.com",
-        "name": "Tyler Van Sant"
-      },
-      {
-        "email": "richard.leibowitz@indoormedia.com",
-        "name": "Rick Leibowitz"
-      }
-    ]
-  },
-  {
-    "message_id": "1a0d4f6ef9c5bbe9",
-    "date": "2026-09-24 12:49",
-    "from": "Sydney Miller <Zone.07Y@indoormedia.com>",
-    "subject": "Ad Proof from IndoorMedia , Taqueria La Flama [07Y - B4 - J427612E]",
-    "client_name": "Taqueria La Flama",
-    "contact_name": "Ignacio Medina",
-    "client_email": "medina851ig@hotmail.com",
-    "location": "",
-    "zone": "07Y",
-    "cycle": "B4",
-    "contract_number": "J427612E",
-    "store": "Tape Ad at Albertsons 3593, 113 Ross Lane, Medford, OR",
-    "ad_size": "Single",
-    "install_month": "",
-    "run_months": "",
-    "image_url": "https://lh3.googleusercontent.com/d/15mfAHvRYIDgXtcYxcUmrjc-8Zbd3UBcF",
-    "review_deadline": "10/01/2026",
-    "recipients": [
-      "medina851ig@hotmail.com",
-      "kenneth.abbay@indoormedia.com",
-      "richard.leibowitz@indoormedia.com",
-      "tyler.vansant@rtui.com"
-    ],
-    "reps": [
-      {
-        "email": "richard.leibowitz@indoormedia.com",
-        "name": "Rick Leibowitz"
-      },
-      {
-        "email": "tyler.vansant@rtui.com",
-        "name": "Tyler Van Sant"
-      }
-    ]
-  },
-  {
-    "message_id": "1a0d4f2858490035",
-    "date": "2026-09-24 12:44",
-    "from": "Sydney Miller <Zone.07Y@indoormedia.com>",
-    "subject": "Ad Proof from IndoorMedia , Graze Craze [07Y - B4 - J426886E]",
-    "client_name": "Graze Craze",
-    "contact_name": "Corin Ignatieff",
-    "client_email": "corinn.ignatieff@grazecraze.com",
-    "location": "",
-    "zone": "07Y",
-    "cycle": "B4",
-    "contract_number": "J426886E",
-    "store": "Tape Ad at Albertsons 3508, 910 N Phoenix Road, Medford, OR",
-    "ad_size": "Double",
-    "install_month": "",
-    "run_months": "",
-    "image_url": "https://lh3.googleusercontent.com/d/1v6yfTeto4j-aN5zqkvR8p1hkwAA6wMjg",
-    "review_deadline": "10/01/2026",
-    "recipients": [
-      "richard.leibowitz@indoormedia.com",
-      "kenneth.abbay@indoormedia.com",
-      "corinn.ignatieff@grazecraze.com",
-      "tyler.vansant@rtui.com"
-    ],
-    "reps": [
-      {
-        "email": "richard.leibowitz@indoormedia.com",
-        "name": "Rick Leibowitz"
-      },
-      {
-        "email": "tyler.vansant@rtui.com",
-        "name": "Tyler Van Sant"
-      }
-    ]
-  },
-  {
-    "message_id": "1a0d4462734caca8",
-    "date": "2026-09-24 09:35",
-    "from": "Sydney Miller <Zone.07W@indoormedia.com>",
-    "subject": "Ad Proof from IndoorMedia , Banano Smoothies/Spinners Frozen Yogurt [07W - B4 - J428093E]",
-    "client_name": "Banano Smoothies/Spinners Frozen Yogurt",
-    "contact_name": "Dave Diehl",
-    "client_email": "dave@bottleshopmt.com",
-    "location": "",
-    "zone": "07W",
-    "cycle": "B4",
-    "contract_number": "J428093E",
-    "store": "Tape Ad at Albertsons 4041, 3137 Grand Ave, Billings, MT",
-    "ad_size": "Single",
-    "install_month": "",
-    "run_months": "",
-    "image_url": "https://lh3.googleusercontent.com/d/1A51yQwbg8UwLxOZjaGUGfrUe9F8I2_jP",
-    "review_deadline": "10/01/2026",
-    "recipients": [
-      "tyler.vansant@indoormedia.com",
-      "dave@bottleshopmt.com",
-      "richard.leibowitz@indoormedia.com"
-    ],
-    "reps": [
-      {
-        "email": "tyler.vansant@indoormedia.com",
-        "name": "Tyler Van Sant"
-      },
-      {
-        "email": "richard.leibowitz@indoormedia.com",
-        "name": "Rick Leibowitz"
       }
     ]
   },
@@ -11469,41 +11576,6 @@
     ]
   },
   {
-    "message_id": "19ffcb6c78075cd5",
-    "date": "2026-08-13 13:01",
-    "from": "Sydney Miller <Zone.07Y@indoormedia.com>",
-    "subject": "Ad Proof from IndoorMedia , Bolt on Motors [07Y - B4 - J429244E]",
-    "client_name": "Bolt on Motors",
-    "contact_name": "Mary Vega",
-    "client_email": "boltonmotors@hotmail.com",
-    "location": "",
-    "zone": "07Y",
-    "cycle": "B4",
-    "contract_number": "J429244E",
-    "store": "Tape Ad at Safeway 1800, 20685 SW Roy Rogers Road, Sherwood, OR",
-    "ad_size": "Single",
-    "install_month": "",
-    "run_months": "",
-    "image_url": "https://lh3.googleusercontent.com/d/1ieMa74Qig2o8YaK2b3gd3ryVHsEHbAPX",
-    "review_deadline": "08/18/2026",
-    "recipients": [
-      "jan.banks@indoormedia.com",
-      "boltonmotors@hotmail.com",
-      "tyler.vansant@rtui.com",
-      "richard.leibowitz@rtui.com"
-    ],
-    "reps": [
-      {
-        "email": "jan.banks@indoormedia.com",
-        "name": "Jan Banks"
-      },
-      {
-        "email": "tyler.vansant@rtui.com",
-        "name": "Tyler Van Sant"
-      }
-    ]
-  },
-  {
     "message_id": "19ffc07c5bff404d",
     "date": "2026-08-13 09:49",
     "from": "Zone 07Y - Sydney Miller <zone.07y@indoormedia.com>",
@@ -12010,37 +12082,6 @@
       {
         "email": "daniel.whiteford@indoormedia.com",
         "name": "Daniel Whiteford"
-      }
-    ]
-  },
-  {
-    "message_id": "19ff17868ef690d3",
-    "date": "2026-08-11 08:37",
-    "from": "Sydney Miller <Zone.07Y@indoormedia.com>",
-    "subject": "Ad Proof from IndoorMedia , Galaxy Car Wash LLC [07Y - B4 - J433870E]",
-    "client_name": "Galaxy Car Wash LLC",
-    "contact_name": "Jonathan Allen",
-    "client_email": "icwsnw@comcast.net",
-    "location": "",
-    "zone": "07Y",
-    "cycle": "B4",
-    "contract_number": "J433870E",
-    "store": "Tape Ad at Safeway 1230, 2177 NW 185th Avenue, Hillsboro, OR",
-    "ad_size": "Single",
-    "install_month": "",
-    "run_months": "",
-    "image_url": "https://lh3.googleusercontent.com/d/1tycuKnTHorsQMhujQyD9_rd9p7zFD_-7",
-    "review_deadline": "08/14/2026",
-    "recipients": [
-      "anthony.eng@indoormedia.com",
-      "icwsnw@comcast.net",
-      "tyler.vansant@rtui.com",
-      "richard.leibowitz@rtui.com"
-    ],
-    "reps": [
-      {
-        "email": "tyler.vansant@rtui.com",
-        "name": "Tyler Van Sant"
       }
     ]
   },
