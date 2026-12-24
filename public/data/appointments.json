@@ -1,175 +1,5 @@
 [
   {
-    "event_id": "2r6u3kvud6j51i0at6e06sojjs",
-    "title": "\ud83d\udce6 Install Q2: Menchies Frozen Yogurt at Safeway, Roseville, Safeway-1617",
-    "start": "2026-12-23T09:00:00-08:00",
-    "end": "2026-12-23T09:45:00-08:00",
-    "location": "",
-    "description": "INSTALL QUARTER 2 (90 days in)\nContract: J434000E\nBusiness: Menchies Frozen Yogurt\nCustomer: Barinder Kaur\nRep: Tyler VanSant\nStore: Safeway Safeway-1617, Roseville\nEst. Start: 10/04/2026\nTerm: 4Q (12 months)\n\nInstall tape at Menchies Frozen Yogurt.",
-    "prospect_name": "",
-    "phone": "",
-    "address": "",
-    "store": "Safeway Safeway-1617, Roseville",
-    "rep": "Tyler VanSant",
-    "attendees": [
-      {
-        "email": "tyler.vansant@indoormedia.com",
-        "name": "",
-        "status": "needsAction"
-      }
-    ],
-    "is_prospect_visit": true,
-    "creator": "tyler.vansant@indoormedia.com"
-  },
-  {
-    "event_id": "1pqfogk0k6nt515pitgfv7o444",
-    "title": "\ud83d\udce6 Install Q4: Autotek International LLC at Quality Food Center, Portland, Quality Food Center-0206",
-    "start": "2026-12-23T10:00:00-08:00",
-    "end": "2026-12-23T10:45:00-08:00",
-    "location": "",
-    "description": "INSTALL QUARTER 4 (270 days in)\nContract: J426747E\nBusiness: Autotek International LLC\nCustomer: Zack Hager\nRep: Tyler VanSant\nStore: Quality Food Center Quality Food Center-0206, Portland\nEst. Start: 04/17/2026\n\nInstall tape at Autotek International LLC.",
-    "prospect_name": "",
-    "phone": "",
-    "address": "",
-    "store": "Quality Food Center Quality Food Center-0206, Portland",
-    "rep": "Tyler VanSant",
-    "attendees": [
-      {
-        "email": "tyler.vansant@indoormedia.com",
-        "name": "",
-        "status": "needsAction"
-      }
-    ],
-    "is_prospect_visit": true,
-    "creator": "tyler.vansant@indoormedia.com"
-  },
-  {
-    "event_id": "6nupn8au0kdrn6tb3dmsqnjnh8",
-    "title": "\ud83d\udce6 Install Q3: Ginn Imm at Safeway, Silverdale, Safeway-1680",
-    "start": "2026-12-23T11:00:00-08:00",
-    "end": "2026-12-23T11:45:00-08:00",
-    "location": "",
-    "description": "INSTALL QUARTER 3 (180 days in)\nContract: J430678E\nBusiness: Ginn Imm\nCustomer: Jirawat Wichyasomboon\nRep: Tyler VanSant\nStore: Safeway Safeway-1680, Silverdale\nEst. Start: 07/17/2026\n\nInstall tape at Ginn Imm.",
-    "prospect_name": "",
-    "phone": "",
-    "address": "",
-    "store": "Safeway Safeway-1680, Silverdale",
-    "rep": "Tyler VanSant",
-    "attendees": [
-      {
-        "email": "tyler.vansant@indoormedia.com",
-        "name": "",
-        "status": "needsAction"
-      }
-    ],
-    "is_prospect_visit": true,
-    "creator": "tyler.vansant@indoormedia.com"
-  },
-  {
-    "event_id": "_70sk2g9p8p23ib9l6p1jgb9k8op30ba160qkab9n852j8ga660rj0ghj6k_20261224T020000Z",
-    "title": "Basketball practice",
-    "start": "2026-12-23T18:00:00-08:00",
-    "end": "2026-12-23T19:00:00-08:00",
-    "location": "",
-    "description": "",
-    "prospect_name": "",
-    "phone": "",
-    "address": "",
-    "store": "",
-    "rep": "Tyler VanSant",
-    "attendees": [],
-    "is_prospect_visit": false,
-    "creator": "tyler.vansant@indoormedia.com"
-  },
-  {
-    "event_id": "hrq961qrige4mgh993dndgf4dk",
-    "title": "\ud83d\udce6 Install Q2: Spray N shine Car Wash at Safeway, Dallas, Safeway-4404",
-    "start": "2026-12-24T09:00:00-08:00",
-    "end": "2026-12-24T09:45:00-08:00",
-    "location": "",
-    "description": "INSTALL QUARTER 2 (90 days in)\nContract: J438286E\nBusiness: Spray N shine Car Wash\nCustomer: Clyde King\nRep: Tyler VanSant\nStore: Safeway Safeway-4404, Dallas\nEst. Start: 10/17/2026\nTerm: 4Q (12 months)\n\nInstall tape at Spray N shine Car Wash.",
-    "prospect_name": "",
-    "phone": "",
-    "address": "",
-    "store": "Safeway Safeway-4404, Dallas",
-    "rep": "Tyler VanSant",
-    "attendees": [
-      {
-        "email": "tyler.vansant@indoormedia.com",
-        "name": "",
-        "status": "needsAction"
-      }
-    ],
-    "is_prospect_visit": true,
-    "creator": "tyler.vansant@indoormedia.com"
-  },
-  {
-    "event_id": "cgk7glb9d73k762r2t6bdnfu6s",
-    "title": "\ud83d\udce6 Install Q1: Pro Prick Body Piercing at Albertsons, Tacoma, Albertsons-0493",
-    "start": "2026-12-24T10:00:00-08:00",
-    "end": "2026-12-24T10:45:00-08:00",
-    "location": "",
-    "description": "INSTALL QUARTER 1 (0 days in)\nContract: J442607E\nBusiness: Pro Prick Body Piercing\nCustomer: Maxwell Dannen\nRep: Tyler VanSant\nStore: Albertsons Albertsons-0493, Tacoma\nEst. Start: 01/17/2027\nTerm: 4Q (12 months)\n\nInstall tape at Pro Prick Body Piercing.",
-    "prospect_name": "",
-    "phone": "",
-    "address": "",
-    "store": "Albertsons Albertsons-0493, Tacoma",
-    "rep": "Tyler VanSant",
-    "attendees": [
-      {
-        "email": "tyler.vansant@indoormedia.com",
-        "name": "",
-        "status": "needsAction"
-      }
-    ],
-    "is_prospect_visit": true,
-    "creator": "tyler.vansant@indoormedia.com"
-  },
-  {
-    "event_id": "5f7d05t6egul2vr1jglcjkicdk",
-    "title": "\ud83d\udd0d Audit #3: Safeway, Kingston, Safeway-0186 \u2014 check in w/ Toni Houck/Toni\u2019s Ponies",
-    "start": "2026-12-24T11:00:00-08:00",
-    "end": "2026-12-24T11:45:00-08:00",
-    "location": "",
-    "description": "AUDIT & CHECK-IN #3 (225 days in)\nContract: J430393E\nBusiness: Toni\u2019s Ponies\nCustomer: Toni Houck\nRep: Tyler VanSant\nStore: Safeway Safeway-0186, Kingston\nEst. Start: 06/17/2026\n\nVerify tape display. Check in with Toni Houck at Toni\u2019s Ponies.",
-    "prospect_name": "",
-    "phone": "",
-    "address": "",
-    "store": "Safeway Safeway-0186, Kingston",
-    "rep": "Tyler VanSant",
-    "attendees": [
-      {
-        "email": "tyler.vansant@indoormedia.com",
-        "name": "",
-        "status": "needsAction"
-      }
-    ],
-    "is_prospect_visit": false,
-    "creator": "tyler.vansant@indoormedia.com"
-  },
-  {
-    "event_id": "mt301g3lc2h7udurtupgaohmgk",
-    "title": "\ud83d\udd0d Audit #3: Safeway, Kingston, Safeway-0186 \u2014 check in w/ Roberto Garcia/Tres Compadres Taqueria",
-    "start": "2026-12-24T11:00:00-08:00",
-    "end": "2026-12-24T11:45:00-08:00",
-    "location": "",
-    "description": "AUDIT & CHECK-IN #3 (225 days in)\nContract: J430429E\nBusiness: Tres Compadres Taqueria\nCustomer: Roberto Garcia\nRep: Tyler VanSant\nStore: Safeway Safeway-0186, Kingston\nEst. Start: 06/17/2026\n\nVerify tape display. Check in with Roberto Garcia at Tres Compadres Taqueria.",
-    "prospect_name": "",
-    "phone": "",
-    "address": "",
-    "store": "Safeway Safeway-0186, Kingston",
-    "rep": "Tyler VanSant",
-    "attendees": [
-      {
-        "email": "tyler.vansant@indoormedia.com",
-        "name": "",
-        "status": "needsAction"
-      }
-    ],
-    "is_prospect_visit": false,
-    "creator": "tyler.vansant@indoormedia.com"
-  },
-  {
     "event_id": "_8d13ihhk8l336b9h74p38b9k8opk2ba27534ab9k71142cpl6kqjgh9j70_20261225T040000Z",
     "title": "Take out garbage - STOP what I\u2019m doing or I will forget",
     "start": "2026-12-24T20:00:00-08:00",
@@ -257,28 +87,6 @@
     "creator": "tyler.vansant@indoormedia.com"
   },
   {
-    "event_id": "tv0cidut81j25929h3v80lv9sc",
-    "title": "\ud83d\udd0d Audit #2: Fred Meyer, Brookings, Fred Meyer-0030 \u2014 check in w/ Jude Hodge/RE/MAX Coast & Country - Jude",
-    "start": "2026-12-25T09:00:00-08:00",
-    "end": "2026-12-25T09:45:00-08:00",
-    "location": "",
-    "description": "AUDIT & CHECK-IN #2 (135 days in)\nContract: J433820E\nBusiness: RE/MAX Coast & Country - Jude\nCustomer: Jude Hodge\nRep: Tyler VanSant\nStore: Fred Meyer Fred Meyer-0030, Brookings\nEst. Start: 09/17/2026\nTerm: 8Q (24 months)\n\nVerify tape display. Check in with Jude Hodge at RE/MAX Coast & Country - Jude.",
-    "prospect_name": "",
-    "phone": "",
-    "address": "",
-    "store": "Fred Meyer Fred Meyer-0030, Brookings",
-    "rep": "Tyler VanSant",
-    "attendees": [
-      {
-        "email": "tyler.vansant@indoormedia.com",
-        "name": "",
-        "status": "needsAction"
-      }
-    ],
-    "is_prospect_visit": false,
-    "creator": "tyler.vansant@indoormedia.com"
-  },
-  {
     "event_id": "2l9pvdgu8di9elp8ku90411ajs",
     "title": "\ud83d\udd0d Audit #3: Ridleys, Morgan, Ridleys-1161 \u2014 check in w/ Rudy Cordeiro/Morgan valley music",
     "start": "2026-12-25T10:00:00-08:00",
@@ -323,28 +131,6 @@
     "creator": "tyler.vansant@indoormedia.com"
   },
   {
-    "event_id": "sgpq2snniek6b75htgfb0d27s4",
-    "title": "\ud83d\udd0d Audit #2: Fred Meyer, Lacey, Fred Meyer-0186 \u2014 check in w/ Keli Coleman/Insert Coin WA LLC",
-    "start": "2026-12-25T10:00:00-08:00",
-    "end": "2026-12-25T10:45:00-08:00",
-    "location": "",
-    "description": "AUDIT & CHECK-IN #2 (135 days in)\nContract: J433990E\nBusiness: Insert Coin WA LLC\nCustomer: Keli Coleman\nRep: Tyler VanSant\nStore: Fred Meyer Fred Meyer-0186, Lacey\nEst. Start: 09/17/2026\nTerm: 4Q (12 months)\n\nVerify tape display. Check in with Keli Coleman at Insert Coin WA LLC.",
-    "prospect_name": "",
-    "phone": "",
-    "address": "",
-    "store": "Fred Meyer Fred Meyer-0186, Lacey",
-    "rep": "Tyler VanSant",
-    "attendees": [
-      {
-        "email": "tyler.vansant@indoormedia.com",
-        "name": "",
-        "status": "needsAction"
-      }
-    ],
-    "is_prospect_visit": false,
-    "creator": "tyler.vansant@indoormedia.com"
-  },
-  {
     "event_id": "74nrl1ka8k2c6j8kho5v4cfmeo",
     "title": "\ud83d\udd0d Audit #3: Smiths, Magna, Smiths-0068 \u2014 check in w/ Jordan bateman/Bubba b\u2019s barbershop",
     "start": "2026-12-25T11:00:00-08:00",
@@ -359,28 +145,6 @@
     "attendees": [
       {
         "email": "cameron.gould@indoormedia.com",
-        "name": "",
-        "status": "needsAction"
-      }
-    ],
-    "is_prospect_visit": false,
-    "creator": "tyler.vansant@indoormedia.com"
-  },
-  {
-    "event_id": "4q9g51ei0785g7tpo7f0sg7nrk",
-    "title": "\ud83d\udd0d Audit #2: Safeway, Salem, Safeway-1935 \u2014 check in w/ Cory Flickinger/John's Car Wash",
-    "start": "2026-12-25T11:00:00-08:00",
-    "end": "2026-12-25T11:45:00-08:00",
-    "location": "",
-    "description": "AUDIT & CHECK-IN #2 (135 days in)\nContract: J434018E\nBusiness: John's Car Wash\nCustomer: Cory Flickinger\nRep: Tyler VanSant\nStore: Safeway Safeway-1935, Salem\nEst. Start: 09/17/2026\nTerm: 4Q (12 months)\n\nVerify tape display. Check in with Cory Flickinger at John's Car Wash.",
-    "prospect_name": "",
-    "phone": "",
-    "address": "",
-    "store": "Safeway Safeway-1935, Salem",
-    "rep": "Tyler VanSant",
-    "attendees": [
-      {
-        "email": "tyler.vansant@indoormedia.com",
         "name": "",
         "status": "needsAction"
       }
@@ -459,28 +223,6 @@
         "email": "tyler.vansant@indoormedia.com",
         "name": "",
         "status": "accepted"
-      }
-    ],
-    "is_prospect_visit": false,
-    "creator": "tyler.vansant@indoormedia.com"
-  },
-  {
-    "event_id": "6anc5rofu4p5ku23640anjh5ok",
-    "title": "\ud83d\udd0d Audit #2: Safeway, Tacoma, Safeway-1978 \u2014 check in w/ Sandra Pinedo/Welcome Restaurant & Bar",
-    "start": "2026-12-28T09:00:00-08:00",
-    "end": "2026-12-28T09:45:00-08:00",
-    "location": "",
-    "description": "AUDIT & CHECK-IN #2 (135 days in)\nContract: J434323E\nBusiness: Welcome Restaurant & Bar\nCustomer: Sandra Pinedo\nRep: Tyler VanSant\nStore: Safeway Safeway-1978, Tacoma\nEst. Start: 09/17/2026\nTerm: 4Q (12 months)\n\nVerify tape display. Check in with Sandra Pinedo at Welcome Restaurant & Bar.",
-    "prospect_name": "",
-    "phone": "",
-    "address": "",
-    "store": "Safeway Safeway-1978, Tacoma",
-    "rep": "Tyler VanSant",
-    "attendees": [
-      {
-        "email": "tyler.vansant@indoormedia.com",
-        "name": "",
-        "status": "needsAction"
       }
     ],
     "is_prospect_visit": false,
@@ -1487,6 +1229,28 @@
     "creator": "tyler.vansant@indoormedia.com"
   },
   {
+    "event_id": "1pqfogk0k6nt515pitgfv7o444",
+    "title": "\ud83d\udce6 Install Q4: Autotek International LLC at Quality Food Center, Portland, Quality Food Center-0206",
+    "start": "2027-01-04T09:00:00-08:00",
+    "end": "2027-01-04T09:45:00-08:00",
+    "location": "",
+    "description": "INSTALL QUARTER 4 (270 days in)\nContract: J426747E\nBusiness: Autotek International LLC\nCustomer: Zack Hager\nRep: Tyler VanSant\nStore: Quality Food Center Quality Food Center-0206, Portland\nEst. Start: 04/17/2026\n\nInstall tape at Autotek International LLC.",
+    "prospect_name": "",
+    "phone": "",
+    "address": "",
+    "store": "Quality Food Center Quality Food Center-0206, Portland",
+    "rep": "Tyler VanSant",
+    "attendees": [
+      {
+        "email": "tyler.vansant@indoormedia.com",
+        "name": "",
+        "status": "needsAction"
+      }
+    ],
+    "is_prospect_visit": true,
+    "creator": "tyler.vansant@indoormedia.com"
+  },
+  {
     "event_id": "6mbufkftemulcp27pba5ebcpks",
     "title": "\ud83d\udce6 Install Q4: Crazy Sushi Shoten at Fred Meyer, Beaverton, Fred Meyer-0482",
     "start": "2027-01-04T09:00:00-08:00",
@@ -1916,6 +1680,28 @@
     "creator": "tyler.vansant@indoormedia.com"
   },
   {
+    "event_id": "6nupn8au0kdrn6tb3dmsqnjnh8",
+    "title": "\ud83d\udce6 Install Q3: Ginn Imm at Safeway, Silverdale, Safeway-1680",
+    "start": "2027-01-04T10:00:00-08:00",
+    "end": "2027-01-04T10:45:00-08:00",
+    "location": "",
+    "description": "INSTALL QUARTER 3 (180 days in)\nContract: J430678E\nBusiness: Ginn Imm\nCustomer: Jirawat Wichyasomboon\nRep: Tyler VanSant\nStore: Safeway Safeway-1680, Silverdale\nEst. Start: 07/17/2026\n\nInstall tape at Ginn Imm.",
+    "prospect_name": "",
+    "phone": "",
+    "address": "",
+    "store": "Safeway Safeway-1680, Silverdale",
+    "rep": "Tyler VanSant",
+    "attendees": [
+      {
+        "email": "tyler.vansant@indoormedia.com",
+        "name": "",
+        "status": "needsAction"
+      }
+    ],
+    "is_prospect_visit": true,
+    "creator": "tyler.vansant@indoormedia.com"
+  },
+  {
     "event_id": "9opa6rrnt0m8lgmf9p1hg0hf5g",
     "title": "\ud83d\udce6 Install Q3: Snap Fitness at Safeway, Poulsbo, Safeway-3148",
     "start": "2027-01-04T10:00:00-08:00",
@@ -2180,6 +1966,28 @@
     "creator": "tyler.vansant@indoormedia.com"
   },
   {
+    "event_id": "hrq961qrige4mgh993dndgf4dk",
+    "title": "\ud83d\udce6 Install Q2: Spray N shine Car Wash at Safeway, Dallas, Safeway-4404",
+    "start": "2027-01-04T11:00:00-08:00",
+    "end": "2027-01-04T11:45:00-08:00",
+    "location": "",
+    "description": "INSTALL QUARTER 2 (90 days in)\nContract: J438286E\nBusiness: Spray N shine Car Wash\nCustomer: Clyde King\nRep: Tyler VanSant\nStore: Safeway Safeway-4404, Dallas\nEst. Start: 10/17/2026\nTerm: 4Q (12 months)\n\nInstall tape at Spray N shine Car Wash.",
+    "prospect_name": "",
+    "phone": "",
+    "address": "",
+    "store": "Safeway Safeway-4404, Dallas",
+    "rep": "Tyler VanSant",
+    "attendees": [
+      {
+        "email": "tyler.vansant@indoormedia.com",
+        "name": "",
+        "status": "needsAction"
+      }
+    ],
+    "is_prospect_visit": true,
+    "creator": "tyler.vansant@indoormedia.com"
+  },
+  {
     "event_id": "24usip30e0ad8hr6ckearcjguo",
     "title": "\ud83d\udd0d Audit #3: Safeway, West Linn, Safeway-1713 \u2014 check in w/ Calvin Krech/Cal's Moving & Storage",
     "start": "2027-01-04T11:00:00-08:00",
@@ -2350,6 +2158,28 @@
     "creator": "tyler.vansant@indoormedia.com"
   },
   {
+    "event_id": "cgk7glb9d73k762r2t6bdnfu6s",
+    "title": "\ud83d\udce6 Install Q1: Pro Prick Body Piercing at Albertsons, Tacoma, Albertsons-0493",
+    "start": "2027-01-05T09:00:00-08:00",
+    "end": "2027-01-05T09:45:00-08:00",
+    "location": "",
+    "description": "INSTALL QUARTER 1 (0 days in)\nContract: J442607E\nBusiness: Pro Prick Body Piercing\nCustomer: Maxwell Dannen\nRep: Tyler VanSant\nStore: Albertsons Albertsons-0493, Tacoma\nEst. Start: 01/17/2027\nTerm: 4Q (12 months)\n\nInstall tape at Pro Prick Body Piercing.",
+    "prospect_name": "",
+    "phone": "",
+    "address": "",
+    "store": "Albertsons Albertsons-0493, Tacoma",
+    "rep": "Tyler VanSant",
+    "attendees": [
+      {
+        "email": "tyler.vansant@indoormedia.com",
+        "name": "",
+        "status": "needsAction"
+      }
+    ],
+    "is_prospect_visit": true,
+    "creator": "tyler.vansant@indoormedia.com"
+  },
+  {
     "event_id": "9ao9v2lk3ual0hit9qn4g9a7fg",
     "title": "\ud83d\udd0d Audit #3: Safeway, Milwaukie, Safeway-2696 \u2014 check in w/ Hector Sanchez/Green Bee's Landscaping",
     "start": "2027-01-05T09:00:00-08:00",
@@ -2438,6 +2268,28 @@
     "creator": "tyler.vansant@indoormedia.com"
   },
   {
+    "event_id": "5f7d05t6egul2vr1jglcjkicdk",
+    "title": "\ud83d\udd0d Audit #3: Safeway, Kingston, Safeway-0186 \u2014 check in w/ Toni Houck/Toni\u2019s Ponies",
+    "start": "2027-01-05T10:00:00-08:00",
+    "end": "2027-01-05T10:45:00-08:00",
+    "location": "",
+    "description": "AUDIT & CHECK-IN #3 (225 days in)\nContract: J430393E\nBusiness: Toni\u2019s Ponies\nCustomer: Toni Houck\nRep: Tyler VanSant\nStore: Safeway Safeway-0186, Kingston\nEst. Start: 06/17/2026\n\nVerify tape display. Check in with Toni Houck at Toni\u2019s Ponies.",
+    "prospect_name": "",
+    "phone": "",
+    "address": "",
+    "store": "Safeway Safeway-0186, Kingston",
+    "rep": "Tyler VanSant",
+    "attendees": [
+      {
+        "email": "tyler.vansant@indoormedia.com",
+        "name": "",
+        "status": "needsAction"
+      }
+    ],
+    "is_prospect_visit": false,
+    "creator": "tyler.vansant@indoormedia.com"
+  },
+  {
     "event_id": "biicinpa3r8cipujlqsiqr4llo",
     "title": "\ud83d\udd0d Audit #3: Safeway, Vancouver, Safeway-0400 \u2014 check in w/ Jose Vazquez/Restaurant Taqueria Don Jose",
     "start": "2027-01-05T10:00:00-08:00",
@@ -2452,6 +2304,28 @@
     "attendees": [
       {
         "email": "dave.boring@indoormedia.com",
+        "name": "",
+        "status": "needsAction"
+      }
+    ],
+    "is_prospect_visit": false,
+    "creator": "tyler.vansant@indoormedia.com"
+  },
+  {
+    "event_id": "mt301g3lc2h7udurtupgaohmgk",
+    "title": "\ud83d\udd0d Audit #3: Safeway, Kingston, Safeway-0186 \u2014 check in w/ Roberto Garcia/Tres Compadres Taqueria",
+    "start": "2027-01-05T10:00:00-08:00",
+    "end": "2027-01-05T10:45:00-08:00",
+    "location": "",
+    "description": "AUDIT & CHECK-IN #3 (225 days in)\nContract: J430429E\nBusiness: Tres Compadres Taqueria\nCustomer: Roberto Garcia\nRep: Tyler VanSant\nStore: Safeway Safeway-0186, Kingston\nEst. Start: 06/17/2026\n\nVerify tape display. Check in with Roberto Garcia at Tres Compadres Taqueria.",
+    "prospect_name": "",
+    "phone": "",
+    "address": "",
+    "store": "Safeway Safeway-0186, Kingston",
+    "rep": "Tyler VanSant",
+    "attendees": [
+      {
+        "email": "tyler.vansant@indoormedia.com",
         "name": "",
         "status": "needsAction"
       }
@@ -2548,6 +2422,28 @@
     "creator": "tyler.vansant@indoormedia.com"
   },
   {
+    "event_id": "tv0cidut81j25929h3v80lv9sc",
+    "title": "\ud83d\udd0d Audit #2: Fred Meyer, Brookings, Fred Meyer-0030 \u2014 check in w/ Jude Hodge/RE/MAX Coast & Country - Jude",
+    "start": "2027-01-05T11:00:00-08:00",
+    "end": "2027-01-05T11:45:00-08:00",
+    "location": "",
+    "description": "AUDIT & CHECK-IN #2 (135 days in)\nContract: J433820E\nBusiness: RE/MAX Coast & Country - Jude\nCustomer: Jude Hodge\nRep: Tyler VanSant\nStore: Fred Meyer Fred Meyer-0030, Brookings\nEst. Start: 09/17/2026\nTerm: 8Q (24 months)\n\nVerify tape display. Check in with Jude Hodge at RE/MAX Coast & Country - Jude.",
+    "prospect_name": "",
+    "phone": "",
+    "address": "",
+    "store": "Fred Meyer Fred Meyer-0030, Brookings",
+    "rep": "Tyler VanSant",
+    "attendees": [
+      {
+        "email": "tyler.vansant@indoormedia.com",
+        "name": "",
+        "status": "needsAction"
+      }
+    ],
+    "is_prospect_visit": false,
+    "creator": "tyler.vansant@indoormedia.com"
+  },
+  {
     "event_id": "_60qjichg8h336b9o84sjcb9k6kpjeb9p61346b9i6l2k6dhk74q46gq36o_20270106T020000Z",
     "title": "Basketball practice",
     "start": "2027-01-05T18:00:00-08:00",
@@ -2608,6 +2504,28 @@
     "creator": "tyler.vansant@indoormedia.com"
   },
   {
+    "event_id": "sgpq2snniek6b75htgfb0d27s4",
+    "title": "\ud83d\udd0d Audit #2: Fred Meyer, Lacey, Fred Meyer-0186 \u2014 check in w/ Keli Coleman/Insert Coin WA LLC",
+    "start": "2027-01-06T09:00:00-08:00",
+    "end": "2027-01-06T09:45:00-08:00",
+    "location": "",
+    "description": "AUDIT & CHECK-IN #2 (135 days in)\nContract: J433990E\nBusiness: Insert Coin WA LLC\nCustomer: Keli Coleman\nRep: Tyler VanSant\nStore: Fred Meyer Fred Meyer-0186, Lacey\nEst. Start: 09/17/2026\nTerm: 4Q (12 months)\n\nVerify tape display. Check in with Keli Coleman at Insert Coin WA LLC.",
+    "prospect_name": "",
+    "phone": "",
+    "address": "",
+    "store": "Fred Meyer Fred Meyer-0186, Lacey",
+    "rep": "Tyler VanSant",
+    "attendees": [
+      {
+        "email": "tyler.vansant@indoormedia.com",
+        "name": "",
+        "status": "needsAction"
+      }
+    ],
+    "is_prospect_visit": false,
+    "creator": "tyler.vansant@indoormedia.com"
+  },
+  {
     "event_id": "5gr4e3oubvi99e0829dmfk6190",
     "title": "\ud83d\udce6 Install Q2: ETECH at Safeway, Vancouver, Safeway-1704",
     "start": "2027-01-06T10:00:00-08:00",
@@ -2652,6 +2570,28 @@
     "creator": "tyler.vansant@indoormedia.com"
   },
   {
+    "event_id": "4q9g51ei0785g7tpo7f0sg7nrk",
+    "title": "\ud83d\udd0d Audit #2: Safeway, Salem, Safeway-1935 \u2014 check in w/ Cory Flickinger/John's Car Wash",
+    "start": "2027-01-06T10:00:00-08:00",
+    "end": "2027-01-06T10:45:00-08:00",
+    "location": "",
+    "description": "AUDIT & CHECK-IN #2 (135 days in)\nContract: J434018E\nBusiness: John's Car Wash\nCustomer: Cory Flickinger\nRep: Tyler VanSant\nStore: Safeway Safeway-1935, Salem\nEst. Start: 09/17/2026\nTerm: 4Q (12 months)\n\nVerify tape display. Check in with Cory Flickinger at John's Car Wash.",
+    "prospect_name": "",
+    "phone": "",
+    "address": "",
+    "store": "Safeway Safeway-1935, Salem",
+    "rep": "Tyler VanSant",
+    "attendees": [
+      {
+        "email": "tyler.vansant@indoormedia.com",
+        "name": "",
+        "status": "needsAction"
+      }
+    ],
+    "is_prospect_visit": false,
+    "creator": "tyler.vansant@indoormedia.com"
+  },
+  {
     "event_id": "a7mvjsaogdgehdg3jqjmikgg7c",
     "title": "\ud83d\udce6 Install Q2: Faded Habits at Safeway, Kelso, Safeway-2637",
     "start": "2027-01-06T11:00:00-08:00",
@@ -2688,6 +2628,28 @@
     "attendees": [
       {
         "email": "matthew.boozer@indoormedia.com",
+        "name": "",
+        "status": "needsAction"
+      }
+    ],
+    "is_prospect_visit": false,
+    "creator": "tyler.vansant@indoormedia.com"
+  },
+  {
+    "event_id": "6anc5rofu4p5ku23640anjh5ok",
+    "title": "\ud83d\udd0d Audit #2: Safeway, Tacoma, Safeway-1978 \u2014 check in w/ Sandra Pinedo/Welcome Restaurant & Bar",
+    "start": "2027-01-06T11:00:00-08:00",
+    "end": "2027-01-06T11:45:00-08:00",
+    "location": "",
+    "description": "AUDIT & CHECK-IN #2 (135 days in)\nContract: J434323E\nBusiness: Welcome Restaurant & Bar\nCustomer: Sandra Pinedo\nRep: Tyler VanSant\nStore: Safeway Safeway-1978, Tacoma\nEst. Start: 09/17/2026\nTerm: 4Q (12 months)\n\nVerify tape display. Check in with Sandra Pinedo at Welcome Restaurant & Bar.",
+    "prospect_name": "",
+    "phone": "",
+    "address": "",
+    "store": "Safeway Safeway-1978, Tacoma",
+    "rep": "Tyler VanSant",
+    "attendees": [
+      {
+        "email": "tyler.vansant@indoormedia.com",
         "name": "",
         "status": "needsAction"
       }
@@ -4055,6 +4017,22 @@
     "title": "Take out garbage - STOP what I\u2019m doing or I will forget",
     "start": "2027-01-21T20:00:00-08:00",
     "end": "2027-01-21T21:00:00-08:00",
+    "location": "",
+    "description": "",
+    "prospect_name": "",
+    "phone": "",
+    "address": "",
+    "store": "",
+    "rep": "Tyler VanSant",
+    "attendees": [],
+    "is_prospect_visit": false,
+    "creator": "tyler.vansant@indoormedia.com"
+  },
+  {
+    "event_id": "vhphrkfnf8t30rr3fuo5nui0k0_20270122",
+    "title": "Buddy Higgins's birthday",
+    "start": "2027-01-22",
+    "end": "2027-01-23",
     "location": "",
     "description": "",
     "prospect_name": "",
