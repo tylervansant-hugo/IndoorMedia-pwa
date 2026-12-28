@@ -29,8 +29,8 @@
   {
     "event_id": "69u2hcvge0c1bpcu4m13p42r2a_20261228T173000Z",
     "title": "Weekly 7Y & 7Z Oregon/Washington Team Kick-Off",
-    "start": "2026-12-28T09:30:00-08:00",
-    "end": "2026-12-28T10:00:00-08:00",
+    "start": "2026-12-29T09:00:00-08:00",
+    "end": "2026-12-29T09:30:00-08:00",
     "location": "",
     "description": "This will be our once a week opportunity to meet as a team to sharpen our skills, discuss what we are working on, and collaborate with each other",
     "prospect_name": "",
@@ -62,15 +62,10 @@
       {
         "email": "anthony.eng@indoormedia.com",
         "name": "",
-        "status": "accepted"
+        "status": "needsAction"
       },
       {
         "email": "matthew.boozer@indoormedia.com",
-        "name": "",
-        "status": "declined"
-      },
-      {
-        "email": "adan.ramos@indoormedia.com",
         "name": "",
         "status": "needsAction"
       },
@@ -90,7 +85,7 @@
         "status": "needsAction"
       },
       {
-        "email": "tony.ortega@rtui.com",
+        "email": "johnna.wesley@indoormedia.com",
         "name": "",
         "status": "needsAction"
       }
@@ -1317,11 +1312,6 @@
         "status": "declined"
       },
       {
-        "email": "adan.ramos@indoormedia.com",
-        "name": "",
-        "status": "needsAction"
-      },
-      {
         "email": "megan.wink@indoormedia.com",
         "name": "",
         "status": "needsAction"
@@ -1337,7 +1327,7 @@
         "status": "needsAction"
       },
       {
-        "email": "tony.ortega@rtui.com",
+        "email": "johnna.wesley@indoormedia.com",
         "name": "",
         "status": "needsAction"
       }
@@ -3366,11 +3356,6 @@
         "status": "declined"
       },
       {
-        "email": "adan.ramos@indoormedia.com",
-        "name": "",
-        "status": "needsAction"
-      },
-      {
         "email": "megan.wink@indoormedia.com",
         "name": "",
         "status": "needsAction"
@@ -3386,7 +3371,7 @@
         "status": "needsAction"
       },
       {
-        "email": "tony.ortega@rtui.com",
+        "email": "johnna.wesley@indoormedia.com",
         "name": "",
         "status": "needsAction"
       }
@@ -3623,11 +3608,6 @@
         "status": "declined"
       },
       {
-        "email": "adan.ramos@indoormedia.com",
-        "name": "",
-        "status": "needsAction"
-      },
-      {
         "email": "megan.wink@indoormedia.com",
         "name": "",
         "status": "needsAction"
@@ -3643,7 +3623,7 @@
         "status": "needsAction"
       },
       {
-        "email": "tony.ortega@rtui.com",
+        "email": "johnna.wesley@indoormedia.com",
         "name": "",
         "status": "needsAction"
       }
@@ -3995,11 +3975,6 @@
         "status": "declined"
       },
       {
-        "email": "adan.ramos@indoormedia.com",
-        "name": "",
-        "status": "needsAction"
-      },
-      {
         "email": "megan.wink@indoormedia.com",
         "name": "",
         "status": "needsAction"
@@ -4015,7 +3990,7 @@
         "status": "needsAction"
       },
       {
-        "email": "tony.ortega@rtui.com",
+        "email": "johnna.wesley@indoormedia.com",
         "name": "",
         "status": "needsAction"
       }
