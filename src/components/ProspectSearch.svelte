@@ -1605,6 +1605,43 @@
 
   };
 
+  // Emoji icon for each subcategory. Keyed on the plain subcategory string so
+  // CATEGORY_KEYWORDS/search lookups stay intact; the icon is prefixed only at
+  // render time. Any subcategory missing here falls back to its parent
+  // category's emoji (see subcatIcon()).
+  const SUBCAT_ICONS = {
+    // Automotive
+    'Auto Parts': '🔩', 'Auto Repair': '🔧', 'Body Shop': '🚗', 'Brakes/Mufflers': '🛑', 'Car Dealer': '🏷️', 'Car Wash': '🚿', 'Detailing': '✨', 'Glass Repair': '🪟', 'Motorcycle/Powersports': '🏍️', 'Oil Change': '🛢️', 'RV/Trailer': '🚐', 'Tires': '🛞', 'Towing': '🚛', 'Transmission': '⚙️', 'Window Tint': '🕶️',
+    // Beauty & Wellness
+    'Barber': '💈', 'Cryotherapy/Recovery': '🧊', 'Float Spa': '🛁', 'Gym': '🏋️', 'Hair Salon': '💇', 'IV Therapy': '💉', 'Lashes/Brows': '👁️', 'Massage': '💆', 'Med Spa': '💎', 'Nails': '💅', 'Permanent Makeup': '💄', 'Pilates': '🤸', 'Spa': '🧖', 'Tanning': '🌞', 'Tattoo/Piercing': '🎨', 'Waxing': '🕯️', 'Weight Loss': '⚖️', 'Wellness Center': '🌿', 'Yoga': '🧘',
+    // Care Centers
+    'Adult Care': '🧑‍🦽', 'After School': '🎒', 'Assisted Living': '🏘️', 'Daycare': '🧸', 'Home Care': '🏡', 'Memory Care': '🧠', 'Preschool': '🖍️', 'Senior Living': '👵',
+    // Family Entertainment
+    'Amusement/Theme Park': '🎢', 'Aquarium/Zoo': '🐠', 'Arcade/FEC': '🕹️', 'Axe Throwing/Bar Games': '🪓', 'Bounce/Play Center': '🤾', 'Bowling': '🎳', 'Climbing Gym': '🧗', 'Escape Room': '🔐', 'Go-Karts/Fun Center': '🏎️', 'Golf Courses': '⛳', 'Golf/Driving Range': '🏌️', 'Indoor Water Park Resort': '🏨', 'Laser Tag': '🔫', 'Mini Golf': '🏌️', 'Movie Theater': '🎬', 'Museum/Kids Museum': '🏛️', 'Party/Event Venue': '🎉', 'Skating Rink': '⛸️', 'Sports Complex': '🏟️', 'Trampoline Park': '🤸', 'Water Park': '🌊',
+    // Health/Medical
+    'Chiropractor': '🦴', 'Dentist': '🦷', 'Dermatologist': '🧴', 'Eye Care': '👓', 'Fertility/OBGYN': '🤰', 'Hearing Aid': '👂', 'Mental Health': '🧠', 'Orthodontist': '😬', 'Pediatrician': '🧒', 'Pharmacy': '💊', 'Physical Therapy': '🤕', 'Podiatrist': '🦶', 'Primary Care': '🩺', 'Urgent Care': '🚑', 'Vet': '🐾',
+    // Home Services
+    'Appliance Repair': '🔌', 'Cleaning': '🧹', 'Concrete/Paving': '🧱', 'Contractor': '👷', 'Electrician': '⚡', 'Fencing': '🪵', 'Flooring': '🪟', 'Garage Door': '🚪', 'Gutters': '🌧️', 'Handyman': '🔨', 'HVAC': '❄️', 'Junk Removal': '🗑️', 'Kitchen/Bath Remodel': '🛁', 'Landscaping': '🌳', 'Locksmith': '🔑', 'Moving': '📦', 'Painting': '🎨', 'Pest Control': '🐜', 'Plumber': '🚰', 'Pool/Spa Service': '🏊', 'Pressure Washing': '💦', 'Roofing': '🏠', 'Security/Alarm': '🚨', 'Solar': '☀️', 'Tree Service': '🌲', 'Windows/Doors': '🪟',
+    // Kids & Tutoring
+    'Camps': '🏕️', 'Cheer/Gymnastics': '🤸', 'Dance': '💃', 'Learning Center': '📚', 'Martial Arts': '🥋', 'Music': '🎵', 'STEM/Coding': '💻', 'Sports': '⚽', 'Swim Lessons': '🏊', 'Tutoring': '✏️', 'General': '🎓',
+    // Pet Services
+    'Boarding/Kennel': '🏠', 'Dog Training': '🦮', 'Doggy Daycare': '🐕', 'Grooming': '✂️', 'Mobile Grooming': '🚐', 'Pet Sitting': '🐈', 'Pet Store': '🦴',
+    // Professionals
+    'Accountant': '📊', 'Bookkeeping': '📒', 'Estate Planning': '📜', 'Financial': '💰', 'Insurance': '🛡️', 'IT Services': '💻', 'Lawyer': '⚖️', 'Marketing/Web': '📣', 'Mortgage': '🏦', 'Notary': '🖊️', 'Payroll/HR': '👥', 'Printing/Signs': '🖨️', 'Property Management': '🏢', 'Real Estate': '🏡', 'Staffing/Recruiting': '🤝', 'Tax Prep': '🧾', 'Title/Escrow': '📑',
+    // Restaurants
+    'American/Diner': '🍳', 'Bakery': '🥐', 'Bar/Pub': '🍺', 'BBQ': '🍖', 'Bistro/Fine Dining': '🍷', 'Boba/Tea': '🧋', 'Breakfast/Brunch': '🥞', 'Brewery/Taproom': '🍻', 'Buffet': '🍽️', 'Burgers': '🍔', 'Cajun/Creole': '🦞', 'Catering': '🎪', 'Chicken': '🍗', 'Chinese': '🥡', 'Cocktail Lounge': '🍸', 'Coffee': '☕', 'Deli': '🥪', 'Dessert/Bakery': '🧁', 'Donut Shop': '🍩', 'Fast Food': '🍟', 'Filipino': '🍲', 'Food Truck': '🚚', 'Greek': '🥙', 'Hawaiian/Poke': '🍍', 'Hot Dog': '🌭', 'Ice Cream/Dessert': '🍦', 'Indian': '🍛', 'Italian': '🍝', 'Japanese': '🍱', 'Juice/Smoothie': '🥤', 'Korean': '🍚', 'Mediterranean': '🫒', 'Mexican': '🌮', 'Middle Eastern': '🧆', 'Pho/Noodles': '🍜', 'Pizza': '🍕', 'Ramen': '🍥', 'Salad/Healthy': '🥗', 'Sandwich Shop': '🥪', 'Seafood': '🦐', 'Southern/Soul': '🍗', 'Steakhouse': '🥩', 'Sushi': '🍣', 'Taco Shop': '🌮', 'Thai': '🍲', 'Vegan/Vegetarian': '🥦', 'Vietnamese': '🍜', 'Winery': '🍇', 'Wings': '🍗', 'All': '🍴',
+    // Retail
+    'Antiques': '🕰️', 'Appliance Store': '🔌', 'Bike Shop': '🚲', 'Bookstore': '📖', 'Cell Phone': '📱', 'Clothing': '👗', 'Consignment': '👚', 'Craft/Hobby': '🧵', 'Dispensary': '🌿', 'Dry Cleaning': '👔', 'Florist': '💐', 'Furniture': '🛋️', 'Gift Shop': '🎁', 'Grocery/Market': '🛒', 'Hardware': '🔨', 'Health/Supplements': '💊', 'Jewelry': '💍', 'Liquor': '🍾', 'Mattress': '🛏️', 'Nutrition/Vitamins': '🥛', 'Pawn Shop': '💵', 'Shoe Store': '👟', 'Smoke Shop': '🚬', 'Sporting Goods': '🏈', 'Thrift/Consignment': '♻️', 'Toy Store': '🧸', 'Vape Shop': '💨',
+  };
+
+  // Resolve a subcategory's icon, falling back to the parent category's emoji
+  // (first glyph of the CATEGORIES key) when no specific icon exists.
+  function subcatIcon(sub, parentCat) {
+    if (SUBCAT_ICONS[sub]) return SUBCAT_ICONS[sub];
+    const m = (parentCat || '').match(/^(\p{Emoji}\uFE0F?(?:\u200D\p{Emoji})*)/u);
+    return m ? m[1] : '📍';
+  }
+
   const CATEGORY_KEYWORDS = {
     'Mexican': 'mexican restaurant',
     'Pizza': 'pizza restaurant',
@@ -5067,7 +5104,7 @@ IndoorMedia`
     <div class="subcat-grid">
       {#each CATEGORIES[selectedCategory] as subcat}
         <button class="subcat-btn" on:click={() => selectSubcategory(subcat)}>
-          {subcat}
+          <span class="subcat-ico">{subcatIcon(subcat, selectedCategory)}</span> {subcat}
         </button>
       {/each}
     </div>
@@ -7610,6 +7647,8 @@ IndoorMedia`
     border-color: #cc0000;
     background: rgba(204, 0, 0, 0.05);
   }
+
+  .subcat-ico { font-size: 1.15em; margin-right: 2px; line-height: 1; }
 
   .prospect-toolbar { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0; justify-content: space-between; align-items: center; }
   .sort-bar { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
