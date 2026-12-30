@@ -1,318 +1,5 @@
 [
   {
-    "event_id": "69u2hcvge0c1bpcu4m13p42r2a_20261228T173000Z",
-    "title": "Weekly 7Y & 7Z Oregon/Washington Team Kick-Off",
-    "start": "2026-12-29T09:00:00-08:00",
-    "end": "2026-12-29T09:30:00-08:00",
-    "location": "",
-    "description": "This will be our once a week opportunity to meet as a team to sharpen our skills, discuss what we are working on, and collaborate with each other",
-    "prospect_name": "",
-    "phone": "",
-    "address": "",
-    "store": "",
-    "rep": "Tyler VanSant",
-    "attendees": [
-      {
-        "email": "dave.boring@indoormedia.com",
-        "name": "",
-        "status": "needsAction"
-      },
-      {
-        "email": "tyler.vansant@indoormedia.com",
-        "name": "",
-        "status": "accepted"
-      },
-      {
-        "email": "jan.banks@indoormedia.com",
-        "name": "",
-        "status": "needsAction"
-      },
-      {
-        "email": "amy.dixon@rtui.com",
-        "name": "",
-        "status": "needsAction"
-      },
-      {
-        "email": "anthony.eng@indoormedia.com",
-        "name": "",
-        "status": "needsAction"
-      },
-      {
-        "email": "matthew.boozer@indoormedia.com",
-        "name": "",
-        "status": "accepted"
-      },
-      {
-        "email": "megan.wink@indoormedia.com",
-        "name": "",
-        "status": "needsAction"
-      },
-      {
-        "email": "dawna.henehan@indoormedia.com",
-        "name": "",
-        "status": "needsAction"
-      },
-      {
-        "email": "daniel.barchini@indoormedia.com",
-        "name": "",
-        "status": "accepted"
-      },
-      {
-        "email": "estevan.aguirre@indoormedia.com",
-        "name": "",
-        "status": "needsAction"
-      },
-      {
-        "email": "johnna.wesley@indoormedia.com",
-        "name": "",
-        "status": "accepted"
-      },
-      {
-        "email": "ryan.rohner-talton@indoormedia.com",
-        "name": "",
-        "status": "needsAction"
-      }
-    ],
-    "is_prospect_visit": false,
-    "creator": "tyler.vansant@indoormedia.com"
-  },
-  {
-    "event_id": "ehjn91o4djpv63vh5f8ic91ijk",
-    "title": "\ud83d\udd0d Audit #1: Ridleys, Tremonton, Ridleys-1151 \u2014 check in w/ Mike duncan/Duncanz farm llc",
-    "start": "2026-12-29T09:00:00-08:00",
-    "end": "2026-12-29T09:45:00-08:00",
-    "location": "",
-    "description": "AUDIT & CHECK-IN #1 (45 days in)\nContract: J418070E\nBusiness: Duncanz farm llc\nCustomer: Mike duncan\nRep: Cameron Gould\nStore: Ridleys Ridleys-1151, Tremonton\nEst. Start: 11/24/2026\nTerm: 4Q (12 months)\n\nVerify tape display. Check in with Mike duncan at Duncanz farm llc.",
-    "prospect_name": "",
-    "phone": "",
-    "address": "",
-    "store": "Ridleys Ridleys-1151, Tremonton",
-    "rep": "Cameron Gould",
-    "attendees": [
-      {
-        "email": "cameron.gould@indoormedia.com",
-        "name": "",
-        "status": "needsAction"
-      }
-    ],
-    "is_prospect_visit": false,
-    "creator": "tyler.vansant@indoormedia.com"
-  },
-  {
-    "event_id": "947ni6qd00efptpcs2a8aim4rc",
-    "title": "\ud83d\udce6 Install Q4: Papa murphys at Smiths, Sunset, Smiths-0140",
-    "start": "2026-12-29T10:00:00-08:00",
-    "end": "2026-12-29T10:45:00-08:00",
-    "location": "",
-    "description": "INSTALL QUARTER 4 (270 days in)\nContract: J425572E\nBusiness: Papa murphys\nCustomer: Casey kauer\nRep: Cameron Gould\nStore: Smiths Smiths-0140, Sunset\nEst. Start: 04/24/2026\nTerm: 4Q (12 months)\n\nInstall tape at Papa murphys.",
-    "prospect_name": "",
-    "phone": "",
-    "address": "",
-    "store": "Smiths Smiths-0140, Sunset",
-    "rep": "Cameron Gould",
-    "attendees": [
-      {
-        "email": "cameron.gould@indoormedia.com",
-        "name": "",
-        "status": "needsAction"
-      }
-    ],
-    "is_prospect_visit": true,
-    "creator": "tyler.vansant@indoormedia.com"
-  },
-  {
-    "event_id": "eiv4cjpde98dg3n8q3aqehcm58",
-    "title": "\ud83d\udce6 Install Q4: Masterclass at Smiths, Sunset, Smiths-0140",
-    "start": "2026-12-29T10:00:00-08:00",
-    "end": "2026-12-29T10:45:00-08:00",
-    "location": "",
-    "description": "INSTALL QUARTER 4 (270 days in)\nContract: J426887E\nBusiness: Masterclass\nCustomer: Parker nichols\nRep: Cameron Gould\nStore: Smiths Smiths-0140, Sunset\nEst. Start: 04/24/2026\nTerm: 4Q (12 months)\n\nInstall tape at Masterclass.",
-    "prospect_name": "",
-    "phone": "",
-    "address": "",
-    "store": "Smiths Smiths-0140, Sunset",
-    "rep": "Cameron Gould",
-    "attendees": [
-      {
-        "email": "cameron.gould@indoormedia.com",
-        "name": "",
-        "status": "needsAction"
-      }
-    ],
-    "is_prospect_visit": true,
-    "creator": "tyler.vansant@indoormedia.com"
-  },
-  {
-    "event_id": "9f7i1ol2jkcticsermebfg4eno",
-    "title": "\ud83d\udce6 Install Q4: Solasta at Smiths, Syracuse, Smiths-0142",
-    "start": "2026-12-29T11:00:00-08:00",
-    "end": "2026-12-29T11:45:00-08:00",
-    "location": "",
-    "description": "INSTALL QUARTER 4 (270 days in)\nContract: J427280E\nBusiness: Solasta\nCustomer: Jamie maredith\nRep: Cameron Gould\nStore: Smiths Smiths-0142, Syracuse\nEst. Start: 04/24/2026\nTerm: 4Q (12 months)\n\nInstall tape at Solasta.",
-    "prospect_name": "",
-    "phone": "",
-    "address": "",
-    "store": "Smiths Smiths-0142, Syracuse",
-    "rep": "Cameron Gould",
-    "attendees": [
-      {
-        "email": "cameron.gould@indoormedia.com",
-        "name": "",
-        "status": "needsAction"
-      }
-    ],
-    "is_prospect_visit": true,
-    "creator": "tyler.vansant@indoormedia.com"
-  },
-  {
-    "event_id": "_60qjichg8h336b9o84sjcb9k6kpjeb9p61346b9i6l2k6dhk74q46gq36o_20261230T020000Z",
-    "title": "Basketball practice",
-    "start": "2026-12-29T18:00:00-08:00",
-    "end": "2026-12-29T19:00:00-08:00",
-    "location": "",
-    "description": "",
-    "prospect_name": "",
-    "phone": "",
-    "address": "",
-    "store": "",
-    "rep": "Tyler VanSant",
-    "attendees": [],
-    "is_prospect_visit": false,
-    "creator": "tyler.vansant@indoormedia.com"
-  },
-  {
-    "event_id": "0jiopep9o8db3ek48j1m7evh2o",
-    "title": "\ud83d\udce6 Install Q4: J and D's at Smiths, Brigham City, Smiths-0178",
-    "start": "2026-12-30T09:00:00-08:00",
-    "end": "2026-12-30T09:45:00-08:00",
-    "location": "",
-    "description": "INSTALL QUARTER 4 (270 days in)\nContract: J428039E\nBusiness: J and D's\nCustomer: Meggan london\nRep: Cameron Gould\nStore: Smiths Smiths-0178, Brigham City\nEst. Start: 04/24/2026\nTerm: 4Q (12 months)\n\nInstall tape at J and D's.",
-    "prospect_name": "",
-    "phone": "",
-    "address": "",
-    "store": "Smiths Smiths-0178, Brigham City",
-    "rep": "Cameron Gould",
-    "attendees": [
-      {
-        "email": "cameron.gould@indoormedia.com",
-        "name": "",
-        "status": "needsAction"
-      }
-    ],
-    "is_prospect_visit": true,
-    "creator": "tyler.vansant@indoormedia.com"
-  },
-  {
-    "event_id": "7dll7aq3129dvstfubjkbbf34s",
-    "title": "\ud83d\udce6 Install Q4: Tropical smoothie cafe at Smiths, Brigham City, Smiths-0178",
-    "start": "2026-12-30T09:00:00-08:00",
-    "end": "2026-12-30T09:45:00-08:00",
-    "location": "",
-    "description": "INSTALL QUARTER 4 (270 days in)\nContract: J427400E\nBusiness: Tropical smoothie cafe\nCustomer: Bryce Mortenson\nRep: Cameron Gould\nStore: Smiths Smiths-0178, Brigham City\nEst. Start: 04/24/2026\nTerm: 4Q (12 months)\n\nInstall tape at Tropical smoothie cafe.",
-    "prospect_name": "",
-    "phone": "",
-    "address": "",
-    "store": "Smiths Smiths-0178, Brigham City",
-    "rep": "Cameron Gould",
-    "attendees": [
-      {
-        "email": "cameron.gould@indoormedia.com",
-        "name": "",
-        "status": "needsAction"
-      }
-    ],
-    "is_prospect_visit": true,
-    "creator": "tyler.vansant@indoormedia.com"
-  },
-  {
-    "event_id": "a1elv8fof6nivkgg5k8t09jalc",
-    "title": "\ud83d\udce6 Install Q4: Wash pros at Smiths, Brigham City, Smiths-0178",
-    "start": "2026-12-30T09:00:00-08:00",
-    "end": "2026-12-30T09:45:00-08:00",
-    "location": "",
-    "description": "INSTALL QUARTER 4 (270 days in)\nContract: J428360E\nBusiness: Wash pros\nCustomer: Kc Anderson\nRep: Cameron Gould\nStore: Smiths Smiths-0178, Brigham City\nEst. Start: 04/24/2026\nTerm: 4Q (12 months)\n\nInstall tape at Wash pros.",
-    "prospect_name": "",
-    "phone": "",
-    "address": "",
-    "store": "Smiths Smiths-0178, Brigham City",
-    "rep": "Cameron Gould",
-    "attendees": [
-      {
-        "email": "cameron.gould@indoormedia.com",
-        "name": "",
-        "status": "needsAction"
-      }
-    ],
-    "is_prospect_visit": true,
-    "creator": "tyler.vansant@indoormedia.com"
-  },
-  {
-    "event_id": "gkj8vvtfmu29fc9699u8tou82k",
-    "title": "\ud83d\udce6 Install Q4: Papa Murphys at Smiths, Brigham City, Smiths-0178",
-    "start": "2026-12-30T09:00:00-08:00",
-    "end": "2026-12-30T09:45:00-08:00",
-    "location": "",
-    "description": "INSTALL QUARTER 4 (270 days in)\nContract: J426659E\nBusiness: Papa Murphys\nCustomer: Robyn Rawlins\nRep: Cameron Gould\nStore: Smiths Smiths-0178, Brigham City\nEst. Start: 04/24/2026\nTerm: 4Q (12 months)\n\nInstall tape at Papa Murphys.",
-    "prospect_name": "",
-    "phone": "",
-    "address": "",
-    "store": "Smiths Smiths-0178, Brigham City",
-    "rep": "Cameron Gould",
-    "attendees": [
-      {
-        "email": "cameron.gould@indoormedia.com",
-        "name": "",
-        "status": "needsAction"
-      }
-    ],
-    "is_prospect_visit": true,
-    "creator": "tyler.vansant@indoormedia.com"
-  },
-  {
-    "event_id": "c4h0rpll7bvi0s8hhu7v64mii4",
-    "title": "\ud83d\udce6 Install Q4: RLB HOLDING at Smiths, Bountiful, Smiths-0444",
-    "start": "2026-12-30T10:00:00-08:00",
-    "end": "2026-12-30T10:45:00-08:00",
-    "location": "",
-    "description": "INSTALL QUARTER 4 (270 days in)\nContract: J422483E\nBusiness: RLB HOLDING\nCustomer: Bryce beatie\nRep: Cameron Gould\nStore: Smiths Smiths-0444, Bountiful\nEst. Start: 04/24/2026\nTerm: 4Q (12 months)\n\nInstall tape at RLB HOLDING.",
-    "prospect_name": "",
-    "phone": "",
-    "address": "",
-    "store": "Smiths Smiths-0444, Bountiful",
-    "rep": "Cameron Gould",
-    "attendees": [
-      {
-        "email": "cameron.gould@indoormedia.com",
-        "name": "",
-        "status": "needsAction"
-      }
-    ],
-    "is_prospect_visit": true,
-    "creator": "tyler.vansant@indoormedia.com"
-  },
-  {
-    "event_id": "0mc2jh54iot5er8mj01l49nv3s",
-    "title": "\ud83d\udce6 Install Q3: Chou Chou Teas at Fresh Market, Ogden, Fresh Market-2388",
-    "start": "2026-12-30T11:00:00-08:00",
-    "end": "2026-12-30T11:45:00-08:00",
-    "location": "",
-    "description": "INSTALL QUARTER 3 (180 days in)\nContract: J430502E\nBusiness: Chou Chou Teas\nCustomer: Tan Pham\nRep: Cameron Gould\nStore: Fresh Market Fresh Market-2388, Ogden\nEst. Start: 07/24/2026\nTerm: 4Q (12 months)\n\nInstall tape at Chou Chou Teas.",
-    "prospect_name": "",
-    "phone": "",
-    "address": "",
-    "store": "Fresh Market Fresh Market-2388, Ogden",
-    "rep": "Cameron Gould",
-    "attendees": [
-      {
-        "email": "cameron.gould@indoormedia.com",
-        "name": "",
-        "status": "needsAction"
-      }
-    ],
-    "is_prospect_visit": true,
-    "creator": "tyler.vansant@indoormedia.com"
-  },
-  {
     "event_id": "_70sk2g9p8p23ib9l6p1jgb9k8op30ba160qkab9n852j8ga660rj0ghj6k_20261231T020000Z",
     "title": "Basketball practice",
     "start": "2026-12-30T18:00:00-08:00",
@@ -326,138 +13,6 @@
     "rep": "Tyler VanSant",
     "attendees": [],
     "is_prospect_visit": false,
-    "creator": "tyler.vansant@indoormedia.com"
-  },
-  {
-    "event_id": "umjme24saubufg6gk329303d58",
-    "title": "\ud83d\udce6 Install Q3: ChouChou Tea at Smiths, Ogden, Smiths-0030",
-    "start": "2026-12-31T09:00:00-08:00",
-    "end": "2026-12-31T09:45:00-08:00",
-    "location": "",
-    "description": "INSTALL QUARTER 3 (180 days in)\nContract: J430503E\nBusiness: ChouChou Tea\nCustomer: Tan Pham\nRep: Cameron Gould\nStore: Smiths Smiths-0030, Ogden\nEst. Start: 07/24/2026\nTerm: 12Q (36 months)\n\nInstall tape at ChouChou Tea.",
-    "prospect_name": "",
-    "phone": "",
-    "address": "",
-    "store": "Smiths Smiths-0030, Ogden",
-    "rep": "Cameron Gould",
-    "attendees": [
-      {
-        "email": "cameron.gould@indoormedia.com",
-        "name": "",
-        "status": "needsAction"
-      }
-    ],
-    "is_prospect_visit": true,
-    "creator": "tyler.vansant@indoormedia.com"
-  },
-  {
-    "event_id": "cl63sif7nr6ar9kq718b9o5ib8",
-    "title": "\ud83d\udce6 Install Q3: Ally\u2019s pizza at Smiths, Sunset, Smiths-0140",
-    "start": "2026-12-31T10:00:00-08:00",
-    "end": "2026-12-31T10:45:00-08:00",
-    "location": "",
-    "description": "INSTALL QUARTER 3 (180 days in)\nContract: J432151E\nBusiness: Ally\u2019s pizza\nCustomer: James Westley steel\nRep: Cameron Gould\nStore: Smiths Smiths-0140, Sunset\nEst. Start: 07/24/2026\nTerm: 4Q (12 months)\n\nInstall tape at Ally\u2019s pizza.",
-    "prospect_name": "",
-    "phone": "",
-    "address": "",
-    "store": "Smiths Smiths-0140, Sunset",
-    "rep": "Cameron Gould",
-    "attendees": [
-      {
-        "email": "cameron.gould@indoormedia.com",
-        "name": "",
-        "status": "needsAction"
-      }
-    ],
-    "is_prospect_visit": true,
-    "creator": "tyler.vansant@indoormedia.com"
-  },
-  {
-    "event_id": "p5ojebp9e83eps70efo8aid4a8",
-    "title": "\ud83d\udce6 Install Q3: Nestor\u2019s auto repair at Smiths, Sunset, Smiths-0140",
-    "start": "2026-12-31T10:00:00-08:00",
-    "end": "2026-12-31T10:45:00-08:00",
-    "location": "",
-    "description": "INSTALL QUARTER 3 (180 days in)\nContract: J430556E\nBusiness: Nestor\u2019s auto repair\nCustomer: Pablo Nestor\nRep: Cameron Gould\nStore: Smiths Smiths-0140, Sunset\nEst. Start: 07/24/2026\nTerm: 4Q (12 months)\n\nInstall tape at Nestor\u2019s auto repair.",
-    "prospect_name": "",
-    "phone": "",
-    "address": "",
-    "store": "Smiths Smiths-0140, Sunset",
-    "rep": "Cameron Gould",
-    "attendees": [
-      {
-        "email": "cameron.gould@indoormedia.com",
-        "name": "",
-        "status": "needsAction"
-      }
-    ],
-    "is_prospect_visit": true,
-    "creator": "tyler.vansant@indoormedia.com"
-  },
-  {
-    "event_id": "s89facsvtrm809ub8gesnjoesg",
-    "title": "\ud83d\udce6 Install Q3: Trove of collectibles at Smiths, Sunset, Smiths-0140",
-    "start": "2026-12-31T10:00:00-08:00",
-    "end": "2026-12-31T10:45:00-08:00",
-    "location": "",
-    "description": "INSTALL QUARTER 3 (180 days in)\nContract: J431958E\nBusiness: Trove of collectibles\nCustomer: Ben groat\nRep: Cameron Gould\nStore: Smiths Smiths-0140, Sunset\nEst. Start: 07/24/2026\nTerm: 4Q (12 months)\n\nInstall tape at Trove of collectibles.",
-    "prospect_name": "",
-    "phone": "",
-    "address": "",
-    "store": "Smiths Smiths-0140, Sunset",
-    "rep": "Cameron Gould",
-    "attendees": [
-      {
-        "email": "cameron.gould@indoormedia.com",
-        "name": "",
-        "status": "needsAction"
-      }
-    ],
-    "is_prospect_visit": true,
-    "creator": "tyler.vansant@indoormedia.com"
-  },
-  {
-    "event_id": "3ktk5kfj8t2lvq6isqdjbrq6m0",
-    "title": "\ud83d\udce6 Install Q3: Xeriscape at Smiths, West Point, Smiths-0272",
-    "start": "2026-12-31T11:00:00-08:00",
-    "end": "2026-12-31T11:45:00-08:00",
-    "location": "",
-    "description": "INSTALL QUARTER 3 (180 days in)\nContract: J432002E\nBusiness: Xeriscape\nCustomer: Eastlin kielsmeier\nRep: Cameron Gould\nStore: Smiths Smiths-0272, West Point\nEst. Start: 07/24/2026\nTerm: 4Q (12 months)\n\nInstall tape at Xeriscape.",
-    "prospect_name": "",
-    "phone": "",
-    "address": "",
-    "store": "Smiths Smiths-0272, West Point",
-    "rep": "Cameron Gould",
-    "attendees": [
-      {
-        "email": "cameron.gould@indoormedia.com",
-        "name": "",
-        "status": "needsAction"
-      }
-    ],
-    "is_prospect_visit": true,
-    "creator": "tyler.vansant@indoormedia.com"
-  },
-  {
-    "event_id": "95nentphjc8ivk4f5mdehieccg",
-    "title": "\ud83d\udce6 Install Q3: Xeriscapes of Utah at Smiths, West Point, Smiths-0272",
-    "start": "2026-12-31T11:00:00-08:00",
-    "end": "2026-12-31T11:45:00-08:00",
-    "location": "",
-    "description": "INSTALL QUARTER 3 (180 days in)\nContract: J432141E\nBusiness: Xeriscapes of Utah\nCustomer: Eastlin kielsmeier\nRep: Cameron Gould\nStore: Smiths Smiths-0272, West Point\nEst. Start: 07/24/2026\nTerm: 4Q (12 months)\n\nInstall tape at Xeriscapes of Utah.",
-    "prospect_name": "",
-    "phone": "",
-    "address": "",
-    "store": "Smiths Smiths-0272, West Point",
-    "rep": "Cameron Gould",
-    "attendees": [
-      {
-        "email": "cameron.gould@indoormedia.com",
-        "name": "",
-        "status": "needsAction"
-      }
-    ],
-    "is_prospect_visit": true,
     "creator": "tyler.vansant@indoormedia.com"
   },
   {
@@ -513,138 +68,6 @@
     "attendees": [
       {
         "email": "dave.boring@indoormedia.com",
-        "name": "",
-        "status": "needsAction"
-      }
-    ],
-    "is_prospect_visit": false,
-    "creator": "tyler.vansant@indoormedia.com"
-  },
-  {
-    "event_id": "1el0tn4dtlj1qnc9lm2lrcsvs4",
-    "title": "\ud83d\udce6 Install Q1: Bottom line book keeping at Smiths, Salt Lake City, Smiths-0133",
-    "start": "2027-01-01T09:00:00-08:00",
-    "end": "2027-01-01T09:45:00-08:00",
-    "location": "",
-    "description": "INSTALL QUARTER 1 (0 days in)\nContract: J430438E\nBusiness: Bottom line book keeping\nCustomer: Randy Hamilton\nRep: Cameron Gould\nStore: Smiths Smiths-0133, Salt Lake City\nEst. Start: 01/24/2027\nTerm: 1Q (3 months)\n\nInstall tape at Bottom line book keeping.",
-    "prospect_name": "",
-    "phone": "",
-    "address": "",
-    "store": "Smiths Smiths-0133, Salt Lake City",
-    "rep": "Cameron Gould",
-    "attendees": [
-      {
-        "email": "cameron.gould@indoormedia.com",
-        "name": "",
-        "status": "needsAction"
-      }
-    ],
-    "is_prospect_visit": true,
-    "creator": "tyler.vansant@indoormedia.com"
-  },
-  {
-    "event_id": "5ci7nvpune0qm4au11gfq286ig",
-    "title": "\ud83d\udd0d Audit #4: Fresh Market, Layton, Fresh Market-2377 \u2014 check in w/ Simon brewer/Twice built",
-    "start": "2027-01-01T10:00:00-08:00",
-    "end": "2027-01-01T10:45:00-08:00",
-    "location": "",
-    "description": "AUDIT & CHECK-IN #4 (315 days in)\nContract: J424545E\nBusiness: Twice built\nCustomer: Simon brewer\nRep: Cameron Gould\nStore: Fresh Market Fresh Market-2377, Layton\nEst. Start: 03/24/2026\nTerm: 4Q (12 months)\n\nVerify tape display. Check in with Simon brewer at Twice built.",
-    "prospect_name": "",
-    "phone": "",
-    "address": "",
-    "store": "Fresh Market Fresh Market-2377, Layton",
-    "rep": "Cameron Gould",
-    "attendees": [
-      {
-        "email": "cameron.gould@indoormedia.com",
-        "name": "",
-        "status": "needsAction"
-      }
-    ],
-    "is_prospect_visit": false,
-    "creator": "tyler.vansant@indoormedia.com"
-  },
-  {
-    "event_id": "626hdrkfhd8aao7g195kq1g7c8",
-    "title": "\ud83d\udd0d Audit #4: Fresh Market, Layton, Fresh Market-2377 \u2014 check in w/ Janet Clark/Pizza pie cafe Layton",
-    "start": "2027-01-01T10:00:00-08:00",
-    "end": "2027-01-01T10:45:00-08:00",
-    "location": "",
-    "description": "AUDIT & CHECK-IN #4 (315 days in)\nContract: J425415E\nBusiness: Pizza pie cafe Layton\nCustomer: Janet Clark\nRep: Cameron Gould\nStore: Fresh Market Fresh Market-2377, Layton\nEst. Start: 03/24/2026\nTerm: 4Q (12 months)\n\nVerify tape display. Check in with Janet Clark at Pizza pie cafe Layton.",
-    "prospect_name": "",
-    "phone": "",
-    "address": "",
-    "store": "Fresh Market Fresh Market-2377, Layton",
-    "rep": "Cameron Gould",
-    "attendees": [
-      {
-        "email": "cameron.gould@indoormedia.com",
-        "name": "",
-        "status": "needsAction"
-      }
-    ],
-    "is_prospect_visit": false,
-    "creator": "tyler.vansant@indoormedia.com"
-  },
-  {
-    "event_id": "t6ah1fphq5qa7r766i7pvegu9c",
-    "title": "\ud83d\udd0d Audit #4: Fresh Market, Layton, Fresh Market-2377 \u2014 check in w/ Adam dowden/Good ol boys LLC",
-    "start": "2027-01-01T10:00:00-08:00",
-    "end": "2027-01-01T10:45:00-08:00",
-    "location": "",
-    "description": "AUDIT & CHECK-IN #4 (315 days in)\nContract: J425515E\nBusiness: Good ol boys LLC\nCustomer: Adam dowden\nRep: Cameron Gould\nStore: Fresh Market Fresh Market-2377, Layton\nEst. Start: 03/24/2026\nTerm: 4Q (12 months)\n\nVerify tape display. Check in with Adam dowden at Good ol boys LLC.",
-    "prospect_name": "",
-    "phone": "",
-    "address": "",
-    "store": "Fresh Market Fresh Market-2377, Layton",
-    "rep": "Cameron Gould",
-    "attendees": [
-      {
-        "email": "cameron.gould@indoormedia.com",
-        "name": "",
-        "status": "needsAction"
-      }
-    ],
-    "is_prospect_visit": false,
-    "creator": "tyler.vansant@indoormedia.com"
-  },
-  {
-    "event_id": "01kncnfm5vsb2e0bvdpav4cr4c",
-    "title": "\ud83d\udd0d Audit #4: Smiths, Layton, Smiths-0149 \u2014 check in w/ Bob Harvey/Bob Harvey Roofing Inc",
-    "start": "2027-01-01T11:00:00-08:00",
-    "end": "2027-01-01T11:45:00-08:00",
-    "location": "",
-    "description": "AUDIT & CHECK-IN #4 (315 days in)\nContract: J425261E\nBusiness: Bob Harvey Roofing Inc\nCustomer: Bob Harvey\nRep: Cameron Gould\nStore: Smiths Smiths-0149, Layton\nEst. Start: 03/24/2026\nTerm: 4Q (12 months)\n\nVerify tape display. Check in with Bob Harvey at Bob Harvey Roofing Inc.",
-    "prospect_name": "",
-    "phone": "",
-    "address": "",
-    "store": "Smiths Smiths-0149, Layton",
-    "rep": "Cameron Gould",
-    "attendees": [
-      {
-        "email": "cameron.gould@indoormedia.com",
-        "name": "",
-        "status": "needsAction"
-      }
-    ],
-    "is_prospect_visit": false,
-    "creator": "tyler.vansant@indoormedia.com"
-  },
-  {
-    "event_id": "ulp6nloh6qam8gdsgt61f7edds",
-    "title": "\ud83d\udd0d Audit #4: Smiths, Layton, Smiths-0149 \u2014 check in w/ Braedyn Kidd/Culver\u2019s",
-    "start": "2027-01-01T11:00:00-08:00",
-    "end": "2027-01-01T11:45:00-08:00",
-    "location": "",
-    "description": "AUDIT & CHECK-IN #4 (315 days in)\nContract: J421362E\nBusiness: Culver\u2019s\nCustomer: Braedyn Kidd\nRep: Cameron Gould\nStore: Smiths Smiths-0149, Layton\nEst. Start: 03/24/2026\nTerm: 4Q (12 months)\n\nVerify tape display. Check in with Braedyn Kidd at Culver\u2019s.",
-    "prospect_name": "",
-    "phone": "",
-    "address": "",
-    "store": "Smiths Smiths-0149, Layton",
-    "rep": "Cameron Gould",
-    "attendees": [
-      {
-        "email": "cameron.gould@indoormedia.com",
         "name": "",
         "status": "needsAction"
       }
@@ -1224,28 +647,6 @@
         "email": "tyler.vansant@indoormedia.com",
         "name": "",
         "status": "accepted"
-      }
-    ],
-    "is_prospect_visit": false,
-    "creator": "tyler.vansant@indoormedia.com"
-  },
-  {
-    "event_id": "i0l70or9vjpc2o2knt5r8rg038",
-    "title": "\ud83d\udd0d Audit #3: Maceys, Salt Lake City, Maceys-1058 \u2014 check in w/ Dave Hoggan/Children\u2019s cottage",
-    "start": "2027-01-04T09:00:00-08:00",
-    "end": "2027-01-04T09:45:00-08:00",
-    "location": "",
-    "description": "AUDIT & CHECK-IN #3 (225 days in)\nContract: J430504E\nBusiness: Children\u2019s cottage\nCustomer: Dave Hoggan\nRep: Cameron Gould\nStore: Maceys Maceys-1058, Salt Lake City\nEst. Start: 06/24/2026\nTerm: 4Q (12 months)\n\nVerify tape display. Check in with Dave Hoggan at Children\u2019s cottage.",
-    "prospect_name": "",
-    "phone": "",
-    "address": "",
-    "store": "Maceys Maceys-1058, Salt Lake City",
-    "rep": "Cameron Gould",
-    "attendees": [
-      {
-        "email": "cameron.gould@indoormedia.com",
-        "name": "",
-        "status": "needsAction"
       }
     ],
     "is_prospect_visit": false,
@@ -3247,6 +2648,50 @@
     "creator": "tyler.vansant@indoormedia.com"
   },
   {
+    "event_id": "947ni6qd00efptpcs2a8aim4rc",
+    "title": "\ud83d\udce6 Install Q4: Papa murphys at Smiths, Sunset, Smiths-0140",
+    "start": "2027-01-11T09:00:00-08:00",
+    "end": "2027-01-11T09:45:00-08:00",
+    "location": "",
+    "description": "INSTALL QUARTER 4 (270 days in)\nContract: J425572E\nBusiness: Papa murphys\nCustomer: Casey kauer\nRep: Cameron Gould\nStore: Smiths Smiths-0140, Sunset\nEst. Start: 04/24/2026\nTerm: 4Q (12 months)\n\nInstall tape at Papa murphys.",
+    "prospect_name": "",
+    "phone": "",
+    "address": "",
+    "store": "Smiths Smiths-0140, Sunset",
+    "rep": "Cameron Gould",
+    "attendees": [
+      {
+        "email": "cameron.gould@indoormedia.com",
+        "name": "",
+        "status": "needsAction"
+      }
+    ],
+    "is_prospect_visit": true,
+    "creator": "tyler.vansant@indoormedia.com"
+  },
+  {
+    "event_id": "eiv4cjpde98dg3n8q3aqehcm58",
+    "title": "\ud83d\udce6 Install Q4: Masterclass at Smiths, Sunset, Smiths-0140",
+    "start": "2027-01-11T09:00:00-08:00",
+    "end": "2027-01-11T09:45:00-08:00",
+    "location": "",
+    "description": "INSTALL QUARTER 4 (270 days in)\nContract: J426887E\nBusiness: Masterclass\nCustomer: Parker nichols\nRep: Cameron Gould\nStore: Smiths Smiths-0140, Sunset\nEst. Start: 04/24/2026\nTerm: 4Q (12 months)\n\nInstall tape at Masterclass.",
+    "prospect_name": "",
+    "phone": "",
+    "address": "",
+    "store": "Smiths Smiths-0140, Sunset",
+    "rep": "Cameron Gould",
+    "attendees": [
+      {
+        "email": "cameron.gould@indoormedia.com",
+        "name": "",
+        "status": "needsAction"
+      }
+    ],
+    "is_prospect_visit": true,
+    "creator": "tyler.vansant@indoormedia.com"
+  },
+  {
     "event_id": "4a2735ne6kjo5pbiaigsim6cok_20270111T170000Z",
     "title": "Check Aging Report",
     "start": "2027-01-11T09:00:00-08:00",
@@ -3363,6 +2808,28 @@
     "creator": "tyler.vansant@indoormedia.com"
   },
   {
+    "event_id": "9f7i1ol2jkcticsermebfg4eno",
+    "title": "\ud83d\udce6 Install Q4: Solasta at Smiths, Syracuse, Smiths-0142",
+    "start": "2027-01-11T10:00:00-08:00",
+    "end": "2027-01-11T10:45:00-08:00",
+    "location": "",
+    "description": "INSTALL QUARTER 4 (270 days in)\nContract: J427280E\nBusiness: Solasta\nCustomer: Jamie maredith\nRep: Cameron Gould\nStore: Smiths Smiths-0142, Syracuse\nEst. Start: 04/24/2026\nTerm: 4Q (12 months)\n\nInstall tape at Solasta.",
+    "prospect_name": "",
+    "phone": "",
+    "address": "",
+    "store": "Smiths Smiths-0142, Syracuse",
+    "rep": "Cameron Gould",
+    "attendees": [
+      {
+        "email": "cameron.gould@indoormedia.com",
+        "name": "",
+        "status": "needsAction"
+      }
+    ],
+    "is_prospect_visit": true,
+    "creator": "tyler.vansant@indoormedia.com"
+  },
+  {
     "event_id": "vqabagn3s38fgbha5hv1s7r9o8",
     "title": "\ud83d\udd0d Audit #2: Safeway, Salem, Safeway-0412 \u2014 check in w/ Kurtis Kent/Jiffy Lube Multicare",
     "start": "2027-01-11T10:00:00-08:00",
@@ -3382,6 +2849,94 @@
       }
     ],
     "is_prospect_visit": false,
+    "creator": "tyler.vansant@indoormedia.com"
+  },
+  {
+    "event_id": "0jiopep9o8db3ek48j1m7evh2o",
+    "title": "\ud83d\udce6 Install Q4: J and D's at Smiths, Brigham City, Smiths-0178",
+    "start": "2027-01-11T11:00:00-08:00",
+    "end": "2027-01-11T11:45:00-08:00",
+    "location": "",
+    "description": "INSTALL QUARTER 4 (270 days in)\nContract: J428039E\nBusiness: J and D's\nCustomer: Meggan london\nRep: Cameron Gould\nStore: Smiths Smiths-0178, Brigham City\nEst. Start: 04/24/2026\nTerm: 4Q (12 months)\n\nInstall tape at J and D's.",
+    "prospect_name": "",
+    "phone": "",
+    "address": "",
+    "store": "Smiths Smiths-0178, Brigham City",
+    "rep": "Cameron Gould",
+    "attendees": [
+      {
+        "email": "cameron.gould@indoormedia.com",
+        "name": "",
+        "status": "needsAction"
+      }
+    ],
+    "is_prospect_visit": true,
+    "creator": "tyler.vansant@indoormedia.com"
+  },
+  {
+    "event_id": "7dll7aq3129dvstfubjkbbf34s",
+    "title": "\ud83d\udce6 Install Q4: Tropical smoothie cafe at Smiths, Brigham City, Smiths-0178",
+    "start": "2027-01-11T11:00:00-08:00",
+    "end": "2027-01-11T11:45:00-08:00",
+    "location": "",
+    "description": "INSTALL QUARTER 4 (270 days in)\nContract: J427400E\nBusiness: Tropical smoothie cafe\nCustomer: Bryce Mortenson\nRep: Cameron Gould\nStore: Smiths Smiths-0178, Brigham City\nEst. Start: 04/24/2026\nTerm: 4Q (12 months)\n\nInstall tape at Tropical smoothie cafe.",
+    "prospect_name": "",
+    "phone": "",
+    "address": "",
+    "store": "Smiths Smiths-0178, Brigham City",
+    "rep": "Cameron Gould",
+    "attendees": [
+      {
+        "email": "cameron.gould@indoormedia.com",
+        "name": "",
+        "status": "needsAction"
+      }
+    ],
+    "is_prospect_visit": true,
+    "creator": "tyler.vansant@indoormedia.com"
+  },
+  {
+    "event_id": "a1elv8fof6nivkgg5k8t09jalc",
+    "title": "\ud83d\udce6 Install Q4: Wash pros at Smiths, Brigham City, Smiths-0178",
+    "start": "2027-01-11T11:00:00-08:00",
+    "end": "2027-01-11T11:45:00-08:00",
+    "location": "",
+    "description": "INSTALL QUARTER 4 (270 days in)\nContract: J428360E\nBusiness: Wash pros\nCustomer: Kc Anderson\nRep: Cameron Gould\nStore: Smiths Smiths-0178, Brigham City\nEst. Start: 04/24/2026\nTerm: 4Q (12 months)\n\nInstall tape at Wash pros.",
+    "prospect_name": "",
+    "phone": "",
+    "address": "",
+    "store": "Smiths Smiths-0178, Brigham City",
+    "rep": "Cameron Gould",
+    "attendees": [
+      {
+        "email": "cameron.gould@indoormedia.com",
+        "name": "",
+        "status": "needsAction"
+      }
+    ],
+    "is_prospect_visit": true,
+    "creator": "tyler.vansant@indoormedia.com"
+  },
+  {
+    "event_id": "gkj8vvtfmu29fc9699u8tou82k",
+    "title": "\ud83d\udce6 Install Q4: Papa Murphys at Smiths, Brigham City, Smiths-0178",
+    "start": "2027-01-11T11:00:00-08:00",
+    "end": "2027-01-11T11:45:00-08:00",
+    "location": "",
+    "description": "INSTALL QUARTER 4 (270 days in)\nContract: J426659E\nBusiness: Papa Murphys\nCustomer: Robyn Rawlins\nRep: Cameron Gould\nStore: Smiths Smiths-0178, Brigham City\nEst. Start: 04/24/2026\nTerm: 4Q (12 months)\n\nInstall tape at Papa Murphys.",
+    "prospect_name": "",
+    "phone": "",
+    "address": "",
+    "store": "Smiths Smiths-0178, Brigham City",
+    "rep": "Cameron Gould",
+    "attendees": [
+      {
+        "email": "cameron.gould@indoormedia.com",
+        "name": "",
+        "status": "needsAction"
+      }
+    ],
+    "is_prospect_visit": true,
     "creator": "tyler.vansant@indoormedia.com"
   },
   {
@@ -3407,6 +2962,28 @@
     "creator": "tyler.vansant@indoormedia.com"
   },
   {
+    "event_id": "c4h0rpll7bvi0s8hhu7v64mii4",
+    "title": "\ud83d\udce6 Install Q4: RLB HOLDING at Smiths, Bountiful, Smiths-0444",
+    "start": "2027-01-12T09:00:00-08:00",
+    "end": "2027-01-12T09:45:00-08:00",
+    "location": "",
+    "description": "INSTALL QUARTER 4 (270 days in)\nContract: J422483E\nBusiness: RLB HOLDING\nCustomer: Bryce beatie\nRep: Cameron Gould\nStore: Smiths Smiths-0444, Bountiful\nEst. Start: 04/24/2026\nTerm: 4Q (12 months)\n\nInstall tape at RLB HOLDING.",
+    "prospect_name": "",
+    "phone": "",
+    "address": "",
+    "store": "Smiths Smiths-0444, Bountiful",
+    "rep": "Cameron Gould",
+    "attendees": [
+      {
+        "email": "cameron.gould@indoormedia.com",
+        "name": "",
+        "status": "needsAction"
+      }
+    ],
+    "is_prospect_visit": true,
+    "creator": "tyler.vansant@indoormedia.com"
+  },
+  {
     "event_id": "nspvv23ubl9l5uj7p6obmg54fk",
     "title": "\ud83d\udd0d Audit #2: Safeway, Portland, Safeway-1447 \u2014 check in w/ Megan E Pecoraro/Walt\u2019s Barbershop",
     "start": "2027-01-12T09:00:00-08:00",
@@ -3426,6 +3003,28 @@
       }
     ],
     "is_prospect_visit": false,
+    "creator": "tyler.vansant@indoormedia.com"
+  },
+  {
+    "event_id": "0mc2jh54iot5er8mj01l49nv3s",
+    "title": "\ud83d\udce6 Install Q3: Chou Chou Teas at Fresh Market, Ogden, Fresh Market-2388",
+    "start": "2027-01-12T10:00:00-08:00",
+    "end": "2027-01-12T10:45:00-08:00",
+    "location": "",
+    "description": "INSTALL QUARTER 3 (180 days in)\nContract: J430502E\nBusiness: Chou Chou Teas\nCustomer: Tan Pham\nRep: Cameron Gould\nStore: Fresh Market Fresh Market-2388, Ogden\nEst. Start: 07/24/2026\nTerm: 4Q (12 months)\n\nInstall tape at Chou Chou Teas.",
+    "prospect_name": "",
+    "phone": "",
+    "address": "",
+    "store": "Fresh Market Fresh Market-2388, Ogden",
+    "rep": "Cameron Gould",
+    "attendees": [
+      {
+        "email": "cameron.gould@indoormedia.com",
+        "name": "",
+        "status": "needsAction"
+      }
+    ],
+    "is_prospect_visit": true,
     "creator": "tyler.vansant@indoormedia.com"
   },
   {
@@ -3451,6 +3050,28 @@
     "creator": "tyler.vansant@indoormedia.com"
   },
   {
+    "event_id": "umjme24saubufg6gk329303d58",
+    "title": "\ud83d\udce6 Install Q3: ChouChou Tea at Smiths, Ogden, Smiths-0030",
+    "start": "2027-01-12T11:00:00-08:00",
+    "end": "2027-01-12T11:45:00-08:00",
+    "location": "",
+    "description": "INSTALL QUARTER 3 (180 days in)\nContract: J430503E\nBusiness: ChouChou Tea\nCustomer: Tan Pham\nRep: Cameron Gould\nStore: Smiths Smiths-0030, Ogden\nEst. Start: 07/24/2026\nTerm: 12Q (36 months)\n\nInstall tape at ChouChou Tea.",
+    "prospect_name": "",
+    "phone": "",
+    "address": "",
+    "store": "Smiths Smiths-0030, Ogden",
+    "rep": "Cameron Gould",
+    "attendees": [
+      {
+        "email": "cameron.gould@indoormedia.com",
+        "name": "",
+        "status": "needsAction"
+      }
+    ],
+    "is_prospect_visit": true,
+    "creator": "tyler.vansant@indoormedia.com"
+  },
+  {
     "event_id": "_60qjichg8h336b9o84sjcb9k6kpjeb9p61346b9i6l2k6dhk74q46gq36o_20270113T020000Z",
     "title": "Basketball practice",
     "start": "2027-01-12T18:00:00-08:00",
@@ -3464,6 +3085,138 @@
     "rep": "Tyler VanSant",
     "attendees": [],
     "is_prospect_visit": false,
+    "creator": "tyler.vansant@indoormedia.com"
+  },
+  {
+    "event_id": "cl63sif7nr6ar9kq718b9o5ib8",
+    "title": "\ud83d\udce6 Install Q3: Ally\u2019s pizza at Smiths, Sunset, Smiths-0140",
+    "start": "2027-01-13T09:00:00-08:00",
+    "end": "2027-01-13T09:45:00-08:00",
+    "location": "",
+    "description": "INSTALL QUARTER 3 (180 days in)\nContract: J432151E\nBusiness: Ally\u2019s pizza\nCustomer: James Westley steel\nRep: Cameron Gould\nStore: Smiths Smiths-0140, Sunset\nEst. Start: 07/24/2026\nTerm: 4Q (12 months)\n\nInstall tape at Ally\u2019s pizza.",
+    "prospect_name": "",
+    "phone": "",
+    "address": "",
+    "store": "Smiths Smiths-0140, Sunset",
+    "rep": "Cameron Gould",
+    "attendees": [
+      {
+        "email": "cameron.gould@indoormedia.com",
+        "name": "",
+        "status": "needsAction"
+      }
+    ],
+    "is_prospect_visit": true,
+    "creator": "tyler.vansant@indoormedia.com"
+  },
+  {
+    "event_id": "p5ojebp9e83eps70efo8aid4a8",
+    "title": "\ud83d\udce6 Install Q3: Nestor\u2019s auto repair at Smiths, Sunset, Smiths-0140",
+    "start": "2027-01-13T09:00:00-08:00",
+    "end": "2027-01-13T09:45:00-08:00",
+    "location": "",
+    "description": "INSTALL QUARTER 3 (180 days in)\nContract: J430556E\nBusiness: Nestor\u2019s auto repair\nCustomer: Pablo Nestor\nRep: Cameron Gould\nStore: Smiths Smiths-0140, Sunset\nEst. Start: 07/24/2026\nTerm: 4Q (12 months)\n\nInstall tape at Nestor\u2019s auto repair.",
+    "prospect_name": "",
+    "phone": "",
+    "address": "",
+    "store": "Smiths Smiths-0140, Sunset",
+    "rep": "Cameron Gould",
+    "attendees": [
+      {
+        "email": "cameron.gould@indoormedia.com",
+        "name": "",
+        "status": "needsAction"
+      }
+    ],
+    "is_prospect_visit": true,
+    "creator": "tyler.vansant@indoormedia.com"
+  },
+  {
+    "event_id": "s89facsvtrm809ub8gesnjoesg",
+    "title": "\ud83d\udce6 Install Q3: Trove of collectibles at Smiths, Sunset, Smiths-0140",
+    "start": "2027-01-13T09:00:00-08:00",
+    "end": "2027-01-13T09:45:00-08:00",
+    "location": "",
+    "description": "INSTALL QUARTER 3 (180 days in)\nContract: J431958E\nBusiness: Trove of collectibles\nCustomer: Ben groat\nRep: Cameron Gould\nStore: Smiths Smiths-0140, Sunset\nEst. Start: 07/24/2026\nTerm: 4Q (12 months)\n\nInstall tape at Trove of collectibles.",
+    "prospect_name": "",
+    "phone": "",
+    "address": "",
+    "store": "Smiths Smiths-0140, Sunset",
+    "rep": "Cameron Gould",
+    "attendees": [
+      {
+        "email": "cameron.gould@indoormedia.com",
+        "name": "",
+        "status": "needsAction"
+      }
+    ],
+    "is_prospect_visit": true,
+    "creator": "tyler.vansant@indoormedia.com"
+  },
+  {
+    "event_id": "3ktk5kfj8t2lvq6isqdjbrq6m0",
+    "title": "\ud83d\udce6 Install Q3: Xeriscape at Smiths, West Point, Smiths-0272",
+    "start": "2027-01-13T10:00:00-08:00",
+    "end": "2027-01-13T10:45:00-08:00",
+    "location": "",
+    "description": "INSTALL QUARTER 3 (180 days in)\nContract: J432002E\nBusiness: Xeriscape\nCustomer: Eastlin kielsmeier\nRep: Cameron Gould\nStore: Smiths Smiths-0272, West Point\nEst. Start: 07/24/2026\nTerm: 4Q (12 months)\n\nInstall tape at Xeriscape.",
+    "prospect_name": "",
+    "phone": "",
+    "address": "",
+    "store": "Smiths Smiths-0272, West Point",
+    "rep": "Cameron Gould",
+    "attendees": [
+      {
+        "email": "cameron.gould@indoormedia.com",
+        "name": "",
+        "status": "needsAction"
+      }
+    ],
+    "is_prospect_visit": true,
+    "creator": "tyler.vansant@indoormedia.com"
+  },
+  {
+    "event_id": "95nentphjc8ivk4f5mdehieccg",
+    "title": "\ud83d\udce6 Install Q3: Xeriscapes of Utah at Smiths, West Point, Smiths-0272",
+    "start": "2027-01-13T10:00:00-08:00",
+    "end": "2027-01-13T10:45:00-08:00",
+    "location": "",
+    "description": "INSTALL QUARTER 3 (180 days in)\nContract: J432141E\nBusiness: Xeriscapes of Utah\nCustomer: Eastlin kielsmeier\nRep: Cameron Gould\nStore: Smiths Smiths-0272, West Point\nEst. Start: 07/24/2026\nTerm: 4Q (12 months)\n\nInstall tape at Xeriscapes of Utah.",
+    "prospect_name": "",
+    "phone": "",
+    "address": "",
+    "store": "Smiths Smiths-0272, West Point",
+    "rep": "Cameron Gould",
+    "attendees": [
+      {
+        "email": "cameron.gould@indoormedia.com",
+        "name": "",
+        "status": "needsAction"
+      }
+    ],
+    "is_prospect_visit": true,
+    "creator": "tyler.vansant@indoormedia.com"
+  },
+  {
+    "event_id": "1el0tn4dtlj1qnc9lm2lrcsvs4",
+    "title": "\ud83d\udce6 Install Q1: Bottom line book keeping at Smiths, Salt Lake City, Smiths-0133",
+    "start": "2027-01-13T11:00:00-08:00",
+    "end": "2027-01-13T11:45:00-08:00",
+    "location": "",
+    "description": "INSTALL QUARTER 1 (0 days in)\nContract: J430438E\nBusiness: Bottom line book keeping\nCustomer: Randy Hamilton\nRep: Cameron Gould\nStore: Smiths Smiths-0133, Salt Lake City\nEst. Start: 01/24/2027\nTerm: 1Q (3 months)\n\nInstall tape at Bottom line book keeping.",
+    "prospect_name": "",
+    "phone": "",
+    "address": "",
+    "store": "Smiths Smiths-0133, Salt Lake City",
+    "rep": "Cameron Gould",
+    "attendees": [
+      {
+        "email": "cameron.gould@indoormedia.com",
+        "name": "",
+        "status": "needsAction"
+      }
+    ],
+    "is_prospect_visit": true,
     "creator": "tyler.vansant@indoormedia.com"
   },
   {
@@ -3483,6 +3236,138 @@
     "creator": "tyler.vansant@indoormedia.com"
   },
   {
+    "event_id": "5ci7nvpune0qm4au11gfq286ig",
+    "title": "\ud83d\udd0d Audit #4: Fresh Market, Layton, Fresh Market-2377 \u2014 check in w/ Simon brewer/Twice built",
+    "start": "2027-01-14T09:00:00-08:00",
+    "end": "2027-01-14T09:45:00-08:00",
+    "location": "",
+    "description": "AUDIT & CHECK-IN #4 (315 days in)\nContract: J424545E\nBusiness: Twice built\nCustomer: Simon brewer\nRep: Cameron Gould\nStore: Fresh Market Fresh Market-2377, Layton\nEst. Start: 03/24/2026\nTerm: 4Q (12 months)\n\nVerify tape display. Check in with Simon brewer at Twice built.",
+    "prospect_name": "",
+    "phone": "",
+    "address": "",
+    "store": "Fresh Market Fresh Market-2377, Layton",
+    "rep": "Cameron Gould",
+    "attendees": [
+      {
+        "email": "cameron.gould@indoormedia.com",
+        "name": "",
+        "status": "needsAction"
+      }
+    ],
+    "is_prospect_visit": false,
+    "creator": "tyler.vansant@indoormedia.com"
+  },
+  {
+    "event_id": "626hdrkfhd8aao7g195kq1g7c8",
+    "title": "\ud83d\udd0d Audit #4: Fresh Market, Layton, Fresh Market-2377 \u2014 check in w/ Janet Clark/Pizza pie cafe Layton",
+    "start": "2027-01-14T09:00:00-08:00",
+    "end": "2027-01-14T09:45:00-08:00",
+    "location": "",
+    "description": "AUDIT & CHECK-IN #4 (315 days in)\nContract: J425415E\nBusiness: Pizza pie cafe Layton\nCustomer: Janet Clark\nRep: Cameron Gould\nStore: Fresh Market Fresh Market-2377, Layton\nEst. Start: 03/24/2026\nTerm: 4Q (12 months)\n\nVerify tape display. Check in with Janet Clark at Pizza pie cafe Layton.",
+    "prospect_name": "",
+    "phone": "",
+    "address": "",
+    "store": "Fresh Market Fresh Market-2377, Layton",
+    "rep": "Cameron Gould",
+    "attendees": [
+      {
+        "email": "cameron.gould@indoormedia.com",
+        "name": "",
+        "status": "needsAction"
+      }
+    ],
+    "is_prospect_visit": false,
+    "creator": "tyler.vansant@indoormedia.com"
+  },
+  {
+    "event_id": "t6ah1fphq5qa7r766i7pvegu9c",
+    "title": "\ud83d\udd0d Audit #4: Fresh Market, Layton, Fresh Market-2377 \u2014 check in w/ Adam dowden/Good ol boys LLC",
+    "start": "2027-01-14T09:00:00-08:00",
+    "end": "2027-01-14T09:45:00-08:00",
+    "location": "",
+    "description": "AUDIT & CHECK-IN #4 (315 days in)\nContract: J425515E\nBusiness: Good ol boys LLC\nCustomer: Adam dowden\nRep: Cameron Gould\nStore: Fresh Market Fresh Market-2377, Layton\nEst. Start: 03/24/2026\nTerm: 4Q (12 months)\n\nVerify tape display. Check in with Adam dowden at Good ol boys LLC.",
+    "prospect_name": "",
+    "phone": "",
+    "address": "",
+    "store": "Fresh Market Fresh Market-2377, Layton",
+    "rep": "Cameron Gould",
+    "attendees": [
+      {
+        "email": "cameron.gould@indoormedia.com",
+        "name": "",
+        "status": "needsAction"
+      }
+    ],
+    "is_prospect_visit": false,
+    "creator": "tyler.vansant@indoormedia.com"
+  },
+  {
+    "event_id": "01kncnfm5vsb2e0bvdpav4cr4c",
+    "title": "\ud83d\udd0d Audit #4: Smiths, Layton, Smiths-0149 \u2014 check in w/ Bob Harvey/Bob Harvey Roofing Inc",
+    "start": "2027-01-14T10:00:00-08:00",
+    "end": "2027-01-14T10:45:00-08:00",
+    "location": "",
+    "description": "AUDIT & CHECK-IN #4 (315 days in)\nContract: J425261E\nBusiness: Bob Harvey Roofing Inc\nCustomer: Bob Harvey\nRep: Cameron Gould\nStore: Smiths Smiths-0149, Layton\nEst. Start: 03/24/2026\nTerm: 4Q (12 months)\n\nVerify tape display. Check in with Bob Harvey at Bob Harvey Roofing Inc.",
+    "prospect_name": "",
+    "phone": "",
+    "address": "",
+    "store": "Smiths Smiths-0149, Layton",
+    "rep": "Cameron Gould",
+    "attendees": [
+      {
+        "email": "cameron.gould@indoormedia.com",
+        "name": "",
+        "status": "needsAction"
+      }
+    ],
+    "is_prospect_visit": false,
+    "creator": "tyler.vansant@indoormedia.com"
+  },
+  {
+    "event_id": "ulp6nloh6qam8gdsgt61f7edds",
+    "title": "\ud83d\udd0d Audit #4: Smiths, Layton, Smiths-0149 \u2014 check in w/ Braedyn Kidd/Culver\u2019s",
+    "start": "2027-01-14T10:00:00-08:00",
+    "end": "2027-01-14T10:45:00-08:00",
+    "location": "",
+    "description": "AUDIT & CHECK-IN #4 (315 days in)\nContract: J421362E\nBusiness: Culver\u2019s\nCustomer: Braedyn Kidd\nRep: Cameron Gould\nStore: Smiths Smiths-0149, Layton\nEst. Start: 03/24/2026\nTerm: 4Q (12 months)\n\nVerify tape display. Check in with Braedyn Kidd at Culver\u2019s.",
+    "prospect_name": "",
+    "phone": "",
+    "address": "",
+    "store": "Smiths Smiths-0149, Layton",
+    "rep": "Cameron Gould",
+    "attendees": [
+      {
+        "email": "cameron.gould@indoormedia.com",
+        "name": "",
+        "status": "needsAction"
+      }
+    ],
+    "is_prospect_visit": false,
+    "creator": "tyler.vansant@indoormedia.com"
+  },
+  {
+    "event_id": "i0l70or9vjpc2o2knt5r8rg038",
+    "title": "\ud83d\udd0d Audit #3: Maceys, Salt Lake City, Maceys-1058 \u2014 check in w/ Dave Hoggan/Children\u2019s cottage",
+    "start": "2027-01-14T11:00:00-08:00",
+    "end": "2027-01-14T11:45:00-08:00",
+    "location": "",
+    "description": "AUDIT & CHECK-IN #3 (225 days in)\nContract: J430504E\nBusiness: Children\u2019s cottage\nCustomer: Dave Hoggan\nRep: Cameron Gould\nStore: Maceys Maceys-1058, Salt Lake City\nEst. Start: 06/24/2026\nTerm: 4Q (12 months)\n\nVerify tape display. Check in with Dave Hoggan at Children\u2019s cottage.",
+    "prospect_name": "",
+    "phone": "",
+    "address": "",
+    "store": "Maceys Maceys-1058, Salt Lake City",
+    "rep": "Cameron Gould",
+    "attendees": [
+      {
+        "email": "cameron.gould@indoormedia.com",
+        "name": "",
+        "status": "needsAction"
+      }
+    ],
+    "is_prospect_visit": false,
+    "creator": "tyler.vansant@indoormedia.com"
+  },
+  {
     "event_id": "_8d13ihhk8l336b9h74p38b9k8opk2ba27534ab9k71142cpl6kqjgh9j70_20270115T040000Z",
     "title": "Take out garbage - STOP what I\u2019m doing or I will forget",
     "start": "2027-01-14T20:00:00-08:00",
@@ -3495,6 +3380,28 @@
     "store": "",
     "rep": "Tyler VanSant",
     "attendees": [],
+    "is_prospect_visit": false,
+    "creator": "tyler.vansant@indoormedia.com"
+  },
+  {
+    "event_id": "iphofv8u9099f7fhclfgaap9fg",
+    "title": "\ud83d\udd0d Audit #1: Maceys, Salt Lake City, Maceys-1058 \u2014 check in w/ Randy Hamilton/Bottom Line Bookkeeping and",
+    "start": "2027-01-15T09:00:00-08:00",
+    "end": "2027-01-15T09:45:00-08:00",
+    "location": "",
+    "description": "AUDIT & CHECK-IN #1 (45 days in)\nContract: J429769E\nBusiness: Bottom Line Bookkeeping and\nCustomer: Randy Hamilton\nRep: Cameron Gould\nStore: Maceys Maceys-1058, Salt Lake City\nEst. Start: 12/24/2026\nTerm: 1Q (3 months)\n\nVerify tape display. Check in with Randy Hamilton at Bottom Line Bookkeeping and.",
+    "prospect_name": "",
+    "phone": "",
+    "address": "",
+    "store": "Maceys Maceys-1058, Salt Lake City",
+    "rep": "Cameron Gould",
+    "attendees": [
+      {
+        "email": "cameron.gould@indoormedia.com",
+        "name": "",
+        "status": "needsAction"
+      }
+    ],
     "is_prospect_visit": false,
     "creator": "tyler.vansant@indoormedia.com"
   },
@@ -4029,6 +3936,22 @@
     "title": "Basketball practice",
     "start": "2027-01-27T18:00:00-08:00",
     "end": "2027-01-27T19:00:00-08:00",
+    "location": "",
+    "description": "",
+    "prospect_name": "",
+    "phone": "",
+    "address": "",
+    "store": "",
+    "rep": "Tyler VanSant",
+    "attendees": [],
+    "is_prospect_visit": false,
+    "creator": "tyler.vansant@indoormedia.com"
+  },
+  {
+    "event_id": "_8d13ihhk8l336b9h74p38b9k8opk2ba27534ab9k71142cpl6kqjgh9j70_20270129T040000Z",
+    "title": "Take out garbage - STOP what I\u2019m doing or I will forget",
+    "start": "2027-01-28T20:00:00-08:00",
+    "end": "2027-01-28T21:00:00-08:00",
     "location": "",
     "description": "",
     "prospect_name": "",
