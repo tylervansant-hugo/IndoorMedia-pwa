@@ -1,5 +1,40 @@
 [
   {
+    "message_id": "1a2c868ff45bcfd2",
+    "date": "2026-12-30 11:23",
+    "from": "Zone 07Z - Sydney Miller <zone.07z@indoormedia.com>",
+    "subject": "Re: Ad Proof from IndoorMedia , Insert Coin WA LLC [07Z - B1 - J438349E]",
+    "client_name": "Insert Coin WA LLC",
+    "contact_name": "will see a new proof email as soon as it becomes available*",
+    "client_email": "insertcoinwa@gmail.com",
+    "location": "",
+    "zone": "07Z",
+    "cycle": "B1",
+    "contract_number": "J438349E",
+    "store": "> Tape Ad at Albertsons 3417, 3520 Pacific Ave S E, Olympia, WA",
+    "ad_size": "Single",
+    "install_month": "",
+    "run_months": "",
+    "image_url": "https://lh3.googleusercontent.com/d/11Vnkt-DNlXKJ1_w4okpRsLl_JXbrwXxX",
+    "review_deadline": "12/31/2026",
+    "recipients": [
+      "tyler.vansant@rtui.com",
+      "insertcoinwa@gmail.com",
+      "richard.leibowitz@rtui.com",
+      "tyler.vansant@indoormedia.com"
+    ],
+    "reps": [
+      {
+        "email": "tyler.vansant@rtui.com",
+        "name": "Tyler Van Sant"
+      },
+      {
+        "email": "tyler.vansant@indoormedia.com",
+        "name": "Tyler Van Sant"
+      }
+    ]
+  },
+  {
     "message_id": "1a2c38988b97909f",
     "date": "2026-12-29 12:41",
     "from": "Sydney Miller <Zone.07Z@indoormedia.com>",
