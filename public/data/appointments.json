@@ -1138,6 +1138,33 @@
     "creator": "tyler.vansant@indoormedia.com"
   },
   {
+    "event_id": "cgo6aor16sojab9k68q64b9kckpj0bb1c8p3ebb36os30e9h60pj2d346k",
+    "title": "Lancaster Drive Northeast Safeway Featuring Best Friends Pet Salon to Their Shoppers Kristin & Kathy",
+    "start": "2027-01-04T11:00:00-08:00",
+    "end": "2027-01-04T12:00:00-08:00",
+    "location": "1987 Lancaster Dr NE, Salem, OR 97305, USA",
+    "description": "Prospect: Best Friends Pet Salon\nAddress: 1987 Lancaster Dr NE, Salem, OR 97305, USA\nBusiness Phone: (503) 362-3260\nWebsite: https://bestfriendspetsalon.com/\nOwner/Decision Maker: Kristin & Kathy owners\nStore: Safeway SAF07Y-0429\nRep: Megan Wink",
+    "prospect_name": "Best Friends Pet Salon",
+    "phone": "",
+    "address": "1987 Lancaster Dr NE, Salem, OR 97305, USA",
+    "store": "Safeway SAF07Y-0429",
+    "rep": "Megan Wink",
+    "attendees": [
+      {
+        "email": "megan.wink@indoormedia.com",
+        "name": "",
+        "status": "accepted"
+      },
+      {
+        "email": "tyler.vansant@indoormedia.com",
+        "name": "",
+        "status": "needsAction"
+      }
+    ],
+    "is_prospect_visit": false,
+    "creator": "megan.wink@indoormedia.com"
+  },
+  {
     "event_id": "f77cve266n4hm856rdj6mi3pr4",
     "title": "\ud83d\udce6 Install Q2: Taqueria Chanita Mexican Food at Safeway, Poulsbo, Safeway-3148",
     "start": "2027-01-04T11:00:00-08:00",
