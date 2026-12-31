@@ -12277,6 +12277,50 @@
       "start_date": "2027-02-17 00:00"
     },
     {
+      "contract_number": "J443501E",
+      "date": "2027-02-17 00:00",
+      "business_name": "Vijay Gopalswamy",
+      "contact_name": "Vijay Gopalswamy",
+      "contact_email": "vijay@vijayrealtygroup.com",
+      "contact_phone": "(503) 481-7555",
+      "sales_rep": "Tyler VanSant",
+      "store_name": "Quality Food Center",
+      "store_number": "0201",
+      "zone": "07Y",
+      "product_description": "Single Ad",
+      "total_amount": 3100.0,
+      "payment_date": "12/22/2026",
+      "address": "4756 Northwest Bethany Boulevard, Portland, 97229",
+      "extracted_at": "2026-12-30T20:00:34.929835",
+      "quarters": 4,
+      "term_months": 12,
+      "is_renewal": true,
+      "paid_in_full": true,
+      "start_date": "2027-02-17 00:00"
+    },
+    {
+      "contract_number": "J443501E",
+      "date": "2028-02-17 00:00",
+      "business_name": "Vijay Gopalswamy",
+      "contact_name": "Vijay Gopalswamy",
+      "contact_email": "vijay@vijayrealtygroup.com",
+      "contact_phone": "(503) 481-7555",
+      "sales_rep": "Tyler VanSant",
+      "store_name": "Quality Food Center",
+      "store_number": "0201",
+      "zone": "07Y",
+      "product_description": "Single Ad",
+      "total_amount": 0.0,
+      "payment_date": "12/22/2026",
+      "address": "4756 Northwest Bethany Boulevard, Portland, 97229",
+      "extracted_at": "2026-12-30T20:00:34.929849",
+      "quarters": 1,
+      "term_months": 3,
+      "is_renewal": true,
+      "paid_in_full": true,
+      "start_date": "2028-02-17 00:00"
+    },
+    {
       "contract_number": "J443656E",
       "date": "2028-02-17 00:00",
       "business_name": "Eaton's Tire & Auto",
@@ -20456,5 +20500,5 @@
       "years_with_company": "3"
     }
   ],
-  "last_scan": "2026-12-29T20:00:41.733263"
+  "last_scan": "2026-12-30T20:00:34.974894"
 }
