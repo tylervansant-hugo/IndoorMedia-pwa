@@ -1,21 +1,5 @@
 [
   {
-    "event_id": "_8d13ihhk8l336b9h74p38b9k8opk2ba27534ab9k71142cpl6kqjgh9j70_20270101T040000Z",
-    "title": "Take out garbage - STOP what I\u2019m doing or I will forget",
-    "start": "2026-12-31T20:00:00-08:00",
-    "end": "2026-12-31T21:00:00-08:00",
-    "location": "",
-    "description": "",
-    "prospect_name": "",
-    "phone": "",
-    "address": "",
-    "store": "",
-    "rep": "Tyler VanSant",
-    "attendees": [],
-    "is_prospect_visit": false,
-    "creator": "tyler.vansant@indoormedia.com"
-  },
-  {
     "event_id": "1dkr0bhhd0svtfb0diqka94qoo",
     "title": "\u267b\ufe0f Renewal Conversation #2: Fred Meyer, Houston, Fred Meyer-0093 \u2014 Jeanene Dunham/Childs Play Learning Center",
     "start": "2027-01-01T09:00:00-08:00",
@@ -3971,6 +3955,50 @@
     "store": "",
     "rep": "Tyler VanSant",
     "attendees": [],
+    "is_prospect_visit": false,
+    "creator": "tyler.vansant@indoormedia.com"
+  },
+  {
+    "event_id": "sb9dlicbr7l5k5ae69rc2e6bu4",
+    "title": "Flight to Denver (UA 1698)",
+    "start": "2027-01-30T10:15:00-08:00",
+    "end": "2027-01-30T16:49:00-08:00",
+    "location": "Punta Cana PUJ",
+    "description": "To see detailed information for automatically created events like this one, use the official Google Calendar app. https://g.co/calendar\n\nThis event was created from an email you received in Gmail. https://mail.google.com/mail?extsrc=cal&plid=ACUX6DNlGNh-cAJKzJBYFEidzeUM18sI7BU86kM\n",
+    "prospect_name": "",
+    "phone": "",
+    "address": "",
+    "store": "",
+    "rep": "Tyler VanSant",
+    "attendees": [
+      {
+        "email": "tyler.vansant@indoormedia.com",
+        "name": "",
+        "status": "accepted"
+      }
+    ],
+    "is_prospect_visit": false,
+    "creator": "tyler.vansant@indoormedia.com"
+  },
+  {
+    "event_id": "sj3f4l4ck2uttnnd320r92cit0",
+    "title": "Flight to Portland (UA 498)",
+    "start": "2027-01-30T18:15:00-08:00",
+    "end": "2027-01-30T21:15:00-08:00",
+    "location": "Denver DEN",
+    "description": "To see detailed information for automatically created events like this one, use the official Google Calendar app. https://g.co/calendar\n\nThis event was created from an email you received in Gmail. https://mail.google.com/mail?extsrc=cal&plid=ACUX6DNlGNh-cAJKzJBYFEidzeUM18sI7BU86kM\n",
+    "prospect_name": "",
+    "phone": "",
+    "address": "",
+    "store": "",
+    "rep": "Tyler VanSant",
+    "attendees": [
+      {
+        "email": "tyler.vansant@indoormedia.com",
+        "name": "",
+        "status": "accepted"
+      }
+    ],
     "is_prospect_visit": false,
     "creator": "tyler.vansant@indoormedia.com"
   }
