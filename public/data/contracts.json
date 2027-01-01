@@ -12255,6 +12255,28 @@
       "start_date": "2027-01-17 00:00"
     },
     {
+      "contract_number": "J443399E",
+      "date": "2027-03-17 00:00",
+      "business_name": "Craig Ronne Golf",
+      "contact_name": "Craig Ronne",
+      "contact_email": "Craigronne13@gmail.com",
+      "contact_phone": "(541) 810-3255",
+      "sales_rep": "Matthew Boozer",
+      "store_name": "Safeway",
+      "store_number": "0420",
+      "zone": "07Y",
+      "product_description": "Single Ad",
+      "total_amount": 4072.0,
+      "payment_date": "12/31/2026",
+      "address": "1500 Coburg Rd, Eugene, 97401",
+      "extracted_at": "2026-12-31T20:00:58.370527",
+      "quarters": 4,
+      "term_months": 12,
+      "is_renewal": false,
+      "paid_in_full": true,
+      "start_date": "2027-03-17 00:00"
+    },
+    {
       "contract_number": "J443401E",
       "date": "2027-02-17 00:00",
       "business_name": "Eaton's Tire & Auto",
@@ -12341,6 +12363,28 @@
       "is_renewal": false,
       "paid_in_full": true,
       "start_date": "2028-02-17 00:00"
+    },
+    {
+      "contract_number": "J443740E",
+      "date": "2027-04-17 00:00",
+      "business_name": "Beerfield llc",
+      "contact_name": "Gary & Mandy Kaur",
+      "contact_email": "Mnu_mandy@yahoo.com",
+      "contact_phone": "(360) 910-0779",
+      "sales_rep": "Matthew Boozer",
+      "store_name": "Albertsons",
+      "store_number": "0574",
+      "zone": "07Y",
+      "product_description": "Single Ad",
+      "total_amount": 4342.0,
+      "payment_date": "12/31/2026",
+      "address": "5755 Main St, Springfield, 97478",
+      "extracted_at": "2026-12-31T20:00:58.427488",
+      "quarters": 4,
+      "term_months": 12,
+      "is_renewal": false,
+      "paid_in_full": false,
+      "start_date": "2027-04-17 00:00"
     },
     {
       "contract_number": "N433325E",
@@ -20500,5 +20544,5 @@
       "years_with_company": "3"
     }
   ],
-  "last_scan": "2026-12-30T20:00:34.974894"
+  "last_scan": "2026-12-31T20:00:58.457779"
 }
