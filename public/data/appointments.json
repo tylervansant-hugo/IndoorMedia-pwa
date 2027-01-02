@@ -1,49 +1,5 @@
 [
   {
-    "event_id": "1dkr0bhhd0svtfb0diqka94qoo",
-    "title": "\u267b\ufe0f Renewal Conversation #2: Fred Meyer, Houston, Fred Meyer-0093 \u2014 Jeanene Dunham/Childs Play Learning Center",
-    "start": "2027-01-01T09:00:00-08:00",
-    "end": "2027-01-01T10:00:00-08:00",
-    "location": "",
-    "description": "RENEWAL CONVERSATION #2 (300 days in)\nContract: J426022E\nBusiness: Childs Play Learning Center\nCustomer: Jeanene Dunham\nRep: Megan Wink\nStore: Fred Meyer Fred Meyer-0093, Houston\nEst. Start: 03/17/2026\n\nDiscuss renewal options with Jeanene Dunham at Childs Play Learning Center.",
-    "prospect_name": "",
-    "phone": "",
-    "address": "",
-    "store": "Fred Meyer Fred Meyer-0093, Houston",
-    "rep": "Megan Wink",
-    "attendees": [
-      {
-        "email": "megan.wink@indoormedia.com",
-        "name": "",
-        "status": "needsAction"
-      }
-    ],
-    "is_prospect_visit": false,
-    "creator": "tyler.vansant@indoormedia.com"
-  },
-  {
-    "event_id": "8ev40c0151aqk9sso79fbhhl6o",
-    "title": "\u267b\ufe0f Renewal Conversation #2: Fred Meyer, Portland, Fred Meyer-0360 \u2014 Eleazar Gonzalez/Los Bros Taco Shop",
-    "start": "2027-01-01T09:00:00-08:00",
-    "end": "2027-01-01T10:00:00-08:00",
-    "location": "",
-    "description": "RENEWAL CONVERSATION #2 (300 days in)\nContract: J426204E\nBusiness: Los Bros Taco Shop\nCustomer: Eleazar Gonzalez\nRep: Dave Boring\nStore: Fred Meyer Fred Meyer-0360, Portland\nEst. Start: 03/17/2026\n\nDiscuss renewal options with Eleazar Gonzalez at Los Bros Taco Shop.",
-    "prospect_name": "",
-    "phone": "",
-    "address": "",
-    "store": "Fred Meyer Fred Meyer-0360, Portland",
-    "rep": "Dave Boring",
-    "attendees": [
-      {
-        "email": "dave.boring@indoormedia.com",
-        "name": "",
-        "status": "needsAction"
-      }
-    ],
-    "is_prospect_visit": false,
-    "creator": "tyler.vansant@indoormedia.com"
-  },
-  {
     "event_id": "07l1s8hp74unlir073ojnq1fhk",
     "title": "\u267b\ufe0f Renewal Conversation #1: Fred Meyer, Vancouver, Fred Meyer-0208 \u2014 Kemran Khalilow/Dadash Grill Turkish Cuisine",
     "start": "2027-01-02T09:00:00-08:00",
@@ -3997,6 +3953,50 @@
         "email": "tyler.vansant@indoormedia.com",
         "name": "",
         "status": "accepted"
+      }
+    ],
+    "is_prospect_visit": false,
+    "creator": "tyler.vansant@indoormedia.com"
+  },
+  {
+    "event_id": "71pr5cphl2rm0comd8304ceenk",
+    "title": "\u267b\ufe0f Renewal Conversation #3: Fred Meyer, Houston, Fred Meyer-0093 \u2014 Jeanene Dunham/Childs Play Learning Center",
+    "start": "2027-01-31T09:00:00-08:00",
+    "end": "2027-01-31T10:00:00-08:00",
+    "location": "",
+    "description": "RENEWAL CONVERSATION #3 (330 days in)\nContract: J426022E\nBusiness: Childs Play Learning Center\nCustomer: Jeanene Dunham\nRep: Megan Wink\nStore: Fred Meyer Fred Meyer-0093, Houston\nEst. Start: 03/17/2026\n\nDiscuss renewal options with Jeanene Dunham at Childs Play Learning Center.",
+    "prospect_name": "",
+    "phone": "",
+    "address": "",
+    "store": "Fred Meyer Fred Meyer-0093, Houston",
+    "rep": "Megan Wink",
+    "attendees": [
+      {
+        "email": "megan.wink@indoormedia.com",
+        "name": "",
+        "status": "needsAction"
+      }
+    ],
+    "is_prospect_visit": false,
+    "creator": "tyler.vansant@indoormedia.com"
+  },
+  {
+    "event_id": "kl40l3ua3s665iq0i6v3s3lhhg",
+    "title": "\u267b\ufe0f Renewal Conversation #3: Fred Meyer, Portland, Fred Meyer-0360 \u2014 Eleazar Gonzalez/Los Bros Taco Shop",
+    "start": "2027-01-31T09:00:00-08:00",
+    "end": "2027-01-31T10:00:00-08:00",
+    "location": "",
+    "description": "RENEWAL CONVERSATION #3 (330 days in)\nContract: J426204E\nBusiness: Los Bros Taco Shop\nCustomer: Eleazar Gonzalez\nRep: Dave Boring\nStore: Fred Meyer Fred Meyer-0360, Portland\nEst. Start: 03/17/2026\n\nDiscuss renewal options with Eleazar Gonzalez at Los Bros Taco Shop.",
+    "prospect_name": "",
+    "phone": "",
+    "address": "",
+    "store": "Fred Meyer Fred Meyer-0360, Portland",
+    "rep": "Dave Boring",
+    "attendees": [
+      {
+        "email": "dave.boring@indoormedia.com",
+        "name": "",
+        "status": "needsAction"
       }
     ],
     "is_prospect_visit": false,
